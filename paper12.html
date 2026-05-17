@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 12 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+       <div class="question" data-answer="D">
+    <p>1. What is the approximate nominal GDP of India estimated for the year 2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $3.85 trillion</li>
+        <li onclick="check(this, 'B')">B. $4.12 trillion</li>
+        <li onclick="check(this, 'C')">C. $5.00 trillion</li>
+        <li onclick="check(this, 'D')">D. $4.51 trillion</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>2. Which country officially surpassed Burkina Faso to rank number one with the highest impact of terrorism in the Global Terrorism Index (GTI) 2025?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Afghanistan</li>
+        <li onclick="check(this, 'B')">B. Pakistan</li>
+        <li onclick="check(this, 'C')">C. Syria</li>
+        <li onclick="check(this, 'D')">D. Somalia</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>3. Who is the current Chief of the Army Staff in India as of early 2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. General Upendra Dwivedi</li>
+        <li onclick="check(this, 'B')">B. General Manoj Pande</li>
+        <li onclick="check(this, 'C')">C. General Anil Chauhan</li>
+        <li onclick="check(this, 'D')">D. General Upendra Singh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>4. India ranked at which position globally in the Global Terrorism Index (GTI) 2026 report?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 10th</li>
+        <li onclick="check(this, 'B')">B. 11th</li>
+        <li onclick="check(this, 'C')">C. 13th</li>
+        <li onclick="check(this, 'D')">D. 15th</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>5. Which country topped the Corruption Perceptions Index (CPI) 2025 with the highest score of 89?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Finland</li>
+        <li onclick="check(this, 'B')">B. Denmark</li>
+        <li onclick="check(this, 'C')">C. New Zealand</li>
+        <li onclick="check(this, 'D')">D. Singapore</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>6. India ranked at which position globally on the Corruption Perceptions Index (CPI) 2025, scoring 39 out of 100?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 85th</li>
+        <li onclick="check(this, 'B')">B. 93rd</li>
+        <li onclick="check(this, 'C')">C. 80th</li>
+        <li onclick="check(this, 'D')">D. 91st</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>7. What risk topped the list as the most significant immediate-term risk globally according to the WEF Global Risks Report 2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Geoeconomic confrontation</li>
+        <li onclick="check(this, 'B')">B. Cyber insecurity</li>
+        <li onclick="check(this, 'C')">C. Extreme weather events</li>
+        <li onclick="check(this, 'D')">D. Asset price collapse</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>8. According to the WEF Global Risks Report 2026, which threat has been identified as the major long-term risk for India up to 2036?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Inflation</li>
+        <li onclick="check(this, 'B')">B. Infrastructure deficit</li>
+        <li onclick="check(this, 'C')">C. Cyber insecurity</li>
+        <li onclick="check(this, 'D')">D. Water scarcity</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>9. In the Climate Change Performance Index (CCPI) 2026, which country led the index at the 4th position with 80.52 points?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sweden</li>
+        <li onclick="check(this, 'B')">B. Denmark</li>
+        <li onclick="check(this, 'C')">C. Norway</li>
+        <li onclick="check(this, 'D')">D. Germany</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>10. Who is the current Chief of the Naval Staff in India as of early 2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Admiral R. Hari Kumar</li>
+        <li onclick="check(this, 'B')">B. Admiral Karambir Singh</li>
+        <li onclick="check(this, 'C')">C. Admiral Robin K. Dhowan</li>
+        <li onclick="check(this, 'D')">D. Admiral Dinesh Kumar Tripathi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>11. According to the Global Gender Gap Report 2025 published by WEF, which nation retained its spot as the world's most gender-equal economy for the 16th consecutive year?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Iceland</li>
+        <li onclick="check(this, 'B')">B. Norway</li>
+        <li onclick="check(this, 'C')">C. Finland</li>
+        <li onclick="check(this, 'D')">D. Sweden</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>12. India slipped two places to rank at which position out of 148 countries in the Global Gender Gap Report 2025?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 127th</li>
+        <li onclick="check(this, 'B')">B. 129th</li>
+        <li onclick="check(this, 'C')">C. 131st</li>
+        <li onclick="check(this, 'D')">D. 135th</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>13. Which organization released the second edition of the Fiscal Health Index (FHI) 2026 to assess state-level fiscal sustainability in India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ministry of Finance</li>
+        <li onclick="check(this, 'B')">B. NITI Aayog</li>
+        <li onclick="check(this, 'C')">C. Reserve Bank of India</li>
+        <li onclick="check(this, 'D')">D. Finance Commission</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>14. Who is the current Chief of the Air Staff in India as of early 2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Air Chief Marshal Amar Preet Singh</li>
+        <li onclick="check(this, 'B')">B. Air Chief Marshal Vivek Ram Chaudhari</li>
+        <li onclick="check(this, 'C')">C. Air Chief Marshal Rakesh Kumar Singh Bhadauria</li>
+        <li onclick="check(this, 'D')">D. Air Chief Marshal Birender Singh Dhanoa</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>15. What is the target infrastructure completion year set under the National Rail Plan (NRP) formulated by Indian Railways to create a "future-ready" system?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 2028</li>
+        <li onclick="check(this, 'B')">B. 2029</li>
+        <li onclick="check(this, 'C')">C. 2030</li>
+        <li onclick="check(this, 'D')">D. 2035</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>16. The Indian government recently approved a comprehensive Free Trade Agreement (FTA) with which major European nation in late 2025?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. France</li>
+        <li onclick="check(this, 'B')">B. Germany</li>
+        <li onclick="check(this, 'C')">C. Italy</li>
+        <li onclick="check(this, 'D')">D. United Kingdom</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>17. Who authored the book "Apnapan," launched in May 2026, chronicling a 35-year association with PM Narendra Modi starting from the 1991 Ekta Yatra?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Amit Shah</li>
+        <li onclick="check(this, 'B')">B. Union Agriculture Minister</li>
+        <li onclick="check(this, 'C')">C. S. Jaishankar</li>
+        <li onclick="check(this, 'D')">D. J.P. Nadda</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>18. Which state received 1,243 electric vehicle (EV) charging stations under the central government's PM E-Drive scheme in May 2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Karnataka</li>
+        <li onclick="check(this, 'B')">B. Maharashtra</li>
+        <li onclick="check(this, 'C')">C. Tamil Nadu</li>
+        <li onclick="check(this, 'D')">D. Gujarat</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>19. During PM Modi's bilateral visit to the UAE in May 2026, the UAE committed how much financial outlay for investments targeting Indian infrastructure assets?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $2 billion</li>
+        <li onclick="check(this, 'B')">B. $3 billion</li>
+        <li onclick="check(this, 'C')">C. $5 billion</li>
+        <li onclick="check(this, 'D')">D. $10 billion</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>20. As per the framework agreements signed between India and the UAE in May 2026, a brand-new maritime ship repair cluster is scheduled to be set up at which location?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kandla, Gujarat</li>
+        <li onclick="check(this, 'B')">B. Mumbai, Maharashtra</li>
+        <li onclick="check(this, 'C')">C. Kochi, Kerala</li>
+        <li onclick="check(this, 'D')">D. Vadinar, Gujarat</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>21. Which bank became the very first Taiwanese financial entity to inaugurate an operational physical branch branch office at GIFT City, Gujarat in May 2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. CTBC Bank</li>
+        <li onclick="check(this, 'B')">B. Bank of Taiwan</li>
+        <li onclick="check(this, 'C')">C. Cathay United Bank</li>
+        <li onclick="check(this, 'D')">D. Fubon Bank</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>22. Which entity passed the structured legal blueprint known as the "Genius Act" to comprehensively regulate dollar-based stablecoins?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. United Kingdom Parliament</li>
+        <li onclick="check(this, 'B')">B. European Parliament</li>
+        <li onclick="check(this, 'C')">C. United States Congress</li>
+        <li onclick="check(this, 'D')">D. Japanese Diet</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>23. According to India Ratings and Research projections, what is the projected real GDP growth rate for India in the financial year 2026 (FY26)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 6.1%</li>
+        <li onclick="check(this, 'B')">B. 6.5%</li>
+        <li onclick="check(this, 'C')">C. 6.8%</li>
+        <li onclick="check(this, 'D')">D. 6.3%</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>24. Which Indian city has been formally proposed by the Indian government to host the prestigious Summer Olympic and Paralympic Games in 2036?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. New Delhi</li>
+        <li onclick="check(this, 'B')">B. Ahmedabad, Gujarat</li>
+        <li onclick="check(this, 'C')">C. Mumbai, Maharashtra</li>
+        <li onclick="check(this, 'D')">D. Bengaluru, Karnataka</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>25. Under the National Food Security Act (NFSA), the Indian government extended the free food grains distribution scheme 'Pradhan Mantri Garib Kalyan Anna Yojana' (PMGKAY) up to which year?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 2028</li>
+        <li onclick="check(this, 'B')">B. 2027</li>
+        <li onclick="check(this, 'C')">C. 2026</li>
+        <li onclick="check(this, 'D')">D. 2030</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>26. Who is the current serving Union Minister of Railways in India as of mid-2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Piyush Goyal</li>
+        <li onclick="check(this, 'B')">B. Ashwini Vaishnaw</li>
+        <li onclick="check(this, 'C')">C. Nitin Gadkari</li>
+        <li onclick="check(this, 'D')">D. Hardeep Singh Puri</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>27. Which dynamic political bloc or alliance officially introduced a highly strict artificial intelligence regulatory framework across its member territories in 2025-2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. G20 Consortium</li>
+        <li onclick="check(this, 'B')">B. ASEAN Group</li>
+        <li onclick="check(this, 'C')">C. European Union</li>
+        <li onclick="check(this, 'D')">D. BRICS Union</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>28. The comprehensive joint military bilateral exercise framework named "DUSTLIK 2026" was conducted between India and which partner country?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Uzbekistan</li>
+        <li onclick="check(this, 'B')">B. Kazakhstan</li>
+        <li onclick="check(this, 'C')">C. Kyrgyzstan</li>
+        <li onclick="check(this, 'D')">D. Tajikistan</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>29. Which authority regulates the Trade Receivables Discounting System (TReDS) online invoice platforms in India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. SEBI</li>
+        <li onclick="check(this, 'B')">B. Ministry of Corporate Affairs</li>
+        <li onclick="check(this, 'C')">C. NPCI</li>
+        <li onclick="check(this, 'D')">D. Reserve Bank of India (RBI)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>30. The "Nari Shakti Vandan Run" fitness initiative was curated and organized across multiple regional zones by which Union Ministry?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ministry of Women and Child Development</li>
+        <li onclick="check(this, 'B')">B. Ministry of Youth Affairs and Sports</li>
+        <li onclick="check(this, 'C')">C. Ministry of Home Affairs</li>
+        <li onclick="check(this, 'D')">D. Ministry of Defence</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>31. The advanced environmental research satellite configuration designated as the "PACE satellite mission" was engineered and launched into space orbit by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. ISRO</li>
+        <li onclick="check(this, 'B')">B. ESA</li>
+        <li onclick="check(this, 'C')">C. NASA</li>
+        <li onclick="check(this, 'D')">D. JAXA</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>32. The specialized military defensive asset "ALH Mk III" is an advanced custom variant of which indigenous helicopter model line?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dhruv</li>
+        <li onclick="check(this, 'B')">B. Prachand</li>
+        <li onclick="check(this, 'C')">C. Cheetah</li>
+        <li onclick="check(this, 'D')">D. Rudra</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>33. Who was appointed as the new Managing Director & Chief Executive Officer (MD & CEO) of the Open Network for Digital Commerce (ONDC)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. T. Koshy</li>
+        <li onclick="check(this, 'B')">B. Vibhor Jain</li>
+        <li onclick="check(this, 'C')">C. Manoj Mittal</li>
+        <li onclick="check(this, 'D')">D. Ritesh Tiwari</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>34. The "Astra Mark-2" beyond-visual-range air-to-air missile framework is designed and developed completely by which defense organization?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. HAL</li>
+        <li onclick="check(this, 'B')">B. Bharat Electronics Limited</li>
+        <li onclick="check(this, 'C')">C. ISRO</li>
+        <li onclick="check(this, 'D')">D. DRDO</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>35. The state administration of Gujarat finalized blueprint maps to develop an integrated high-tech 'Indo-Taiwan Industrial Park' inside which specific region?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sanand-Dholera region</li>
+        <li onclick="check(this, 'B')">B. Vadodara manufacturing belt</li>
+        <li onclick="check(this, 'C')">C. Surat diamond hub</li>
+        <li onclick="check(this, 'D')">D. Kandla economic zone</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>36. Which state became the very first in India to officially roll out a comprehensive Marine Spatial Plan (MSP) for sustainable coastal management?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kerala</li>
+        <li onclick="check(this, 'B')">B. Tamil Nadu</li>
+        <li onclick="check(this, 'C')">C. Odisha</li>
+        <li onclick="check(this, 'D')">D. Gujarat</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>37. The national industrial engineering and metallurgy layout event 'Bharat Steel 2026 Summit' was organized and hosted in which city?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mumbai</li>
+        <li onclick="check(this, 'B')">B. New Delhi</li>
+        <li onclick="check(this, 'C')">C. Kolkata</li>
+        <li onclick="check(this, 'D')">D. Jamshedpur</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>38. The bilateral air combat simulation framework titled "Exercise Desert Tiger 2026" was held between the Indian Air Force and which nation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. United Arab Emirates (UAE)</li>
+        <li onclick="check(this, 'B')">B. France</li>
+        <li onclick="check(this, 'C')">C. Saudi Arabia</li>
+        <li onclick="check(this, 'D')">D. Oman</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>39. Which state government formally authorized and implemented the state's first unified "Green Hydrogen Policy 2026"?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Rajasthan</li>
+        <li onclick="check(this, 'B')">B. Maharashtra</li>
+        <li onclick="check(this, 'C')">C. Uttar Pradesh</li>
+        <li onclick="check(this, 'D')">D. Gujarat</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>40. The structural economic evaluation dossier named the "Global Economic Outlook 2026" was compiled and published by which body?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. World Bank</li>
+        <li onclick="check(this, 'B')">B. World Trade Organization</li>
+        <li onclick="check(this, 'C')">C. International Monetary Fund (IMF)</li>
+        <li onclick="check(this, 'D')">D. WEF</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>41. The collaborative "Exercise Varuna 2026" is a premium bilateral naval defense exercise conducted periodically between India and which maritime nation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Russia</li>
+        <li onclick="check(this, 'B')">B. France</li>
+        <li onclick="check(this, 'C')">C. United States</li>
+        <li onclick="check(this, 'D')">D. Japan</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>42. Which country successfully executed operational test flights for its indigenously built hypersonic cruise missile technology platform in April 2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. India</li>
+        <li onclick="check(this, 'B')">B. Russia</li>
+        <li onclick="check(this, 'C')">C. China</li>
+        <li onclick="check(this, 'D')">D. United States</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>43. The extensive public education layout project titled the "Digital India Literacy Mission 2026" was introduced by which central ministry?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ministry of Education</li>
+        <li onclick="check(this, 'B')">B. Ministry of Communications</li>
+        <li onclick="check(this, 'C')">C. Ministry of Home Affairs</li>
+        <li onclick="check(this, 'D')">D. Ministry of Electronics and Information Technology (MeitY)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>44. The tactical anti-ship asset known as the "CM-302 missile system" was engineered and introduced into regional security spheres by which nation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Russia</li>
+        <li onclick="check(this, 'B')">B. India</li>
+        <li onclick="check(this, 'C')">C. China</li>
+        <li onclick="check(this, 'D')">D. North Korea</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>45. What is the fundamental name of the core indigenous automatic train protection system architecture currently being scaled across Indian Railways networks?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kavach</li>
+        <li onclick="check(this, 'B')">B. Rakshak</li>
+        <li onclick="check(this, 'C')">C. RailShield</li>
+        <li onclick="check(this, 'D')">D. GatiNet</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>46. The highly integrated "Amrit Bharat Station Scheme" launched across the country focuses on the complete modernization of which infrastructure?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. High-speed highway logistics corridors</li>
+        <li onclick="check(this, 'B')">B. Indian Railways network stations</li>
+        <li onclick="check(this, 'C')">C. Regional flight connectivity airports</li>
+        <li onclick="check(this, 'D')">D. Inland waterways container ports</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>47. What is the name of the newly launched digital SuperApp engineered by the Centre for Railway Information Systems (CRIS) for seamless passenger tracking?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. RailYatri Plus</li>
+        <li onclick="check(this, 'B')">B. IRCTC Connect</li>
+        <li onclick="check(this, 'C')">C. GatiSangam</li>
+        <li onclick="check(this, 'D')">D. RailOne</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>48. The Indian Railways administration introduced the modernized "e-Railway Claims Tribunal" (e-RCT) software platform under which administrative reform model?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 52 Reforms in 52 Weeks</li>
+        <li onclick="check(this, 'B')">B. Digital Rail Transit Phase II</li>
+        <li onclick="check(this, 'C')">C. Mission Shanti-Yatra 2026</li>
+        <li onclick="check(this, 'D')">D. Viksit Rail Infrastructure layout</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>49. Which regulatory policy framework was rolled out by Indian Railways to systematically incubate advanced technology solutions and deep-tech startup ecosystems?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. RailInnovation Scheme</li>
+        <li onclick="check(this, 'B')">B. Digital Engine Policy</li>
+        <li onclick="check(this, 'C')">C. RailTech Policy</li>
+        <li onclick="check(this, 'D')">D. Kavach-X Project</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>50. The theme-based cultural and heritage circuit tourism trains run across regional sectors under which specific policy guidelines?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Amrit Bharat Circuit</li>
+        <li onclick="check(this, 'B')">B. Bharat Gaurav Policy</li>
+        <li onclick="check(this, 'C')">C. Dekho Apna Desh Yojana</li>
+        <li onclick="check(this, 'D')">D. Swadesh Darshan Rail</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>51. The prestigious Indian Railways Institute of Transport Management (IRITM) is situated inside which city?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vadodara, Gujarat</li>
+        <li onclick="check(this, 'B')">B. Secunderabad, Telangana</li>
+        <li onclick="check(this, 'C')">C. Lucknow, Uttar Pradesh</li>
+        <li onclick="check(this, 'D')">D. New Delhi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>52. Indian Railways successfully commissioned its first commercial Liquefied Natural Gas (LNG)–Diesel dual-fuel DEMU train fleet configuration at which station yard?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sabarmati, Gujarat</li>
+        <li onclick="check(this, 'B')">B. Pune, Maharashtra</li>
+        <li onclick="check(this, 'C')">C. Chennai, Tamil Nadu</li>
+        <li onclick="check(this, 'D')">D. Asansol, West Bengal</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>53. The regulatory authorities relaxed cross-border Outward Remittance rules for non-bank entities, mandating tracking specifically via which channel group?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. NBFC Micro-finance links</li>
+        <li onclick="check(this, 'B')">B. UPI International Gateways</li>
+        <li onclick="check(this, 'C')">C. Small Finance Banks exclusively</li>
+        <li onclick="check(this, 'D')">D. Authorised Dealer (AD) Category-I banks</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>54. India assumed the prestigious global organizational Chairmanship position of which international electronics security layout body in 2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Global Semiconductor Consortium</li>
+        <li onclick="check(this, 'B')">B. Common Criteria Development Board</li>
+        <li onclick="check(this, 'C')">C. International Cyber Security Alliance</li>
+        <li onclick="check(this, 'D')">D. Safe Network Protocol Forum</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>55. What is the newly flagged off transit path added to the premium Vande Bharat Express high-speed fleet corridor in early 2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mumbai to Goa</li>
+        <li onclick="check(this, 'B')">B. Patna to Ranchi</li>
+        <li onclick="check(this, 'C')">C. Secunderabad to Pune</li>
+        <li onclick="check(this, 'D')">D. New Delhi to Varanasi Expansion</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>56. According to the Global TB Report 2025 published by WHO, India recorded what percentage reduction in new TB incidence cases between 2015 and 2024?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 21%</li>
+        <li onclick="check(this, 'B')">B. 28%</li>
+        <li onclick="check(this, 'C')">C. 35%</li>
+        <li onclick="check(this, 'D')">D. 50%</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>57. The collaborative tech initiative titled "BHASHINI for Seva-Sanchalan" is an advanced language AI infrastructure setup managed by MeitY and which organization?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. PFRDA</li>
+        <li onclick="check(this, 'B')">B. Digital India Division</li>
+        <li onclick="check(this, 'C')">C. NITI Aayog</li>
+        <li onclick="check(this, 'D')">D. National Informatics Centre</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>58. Who among the following notable legal minds was elected to a premium international panel position at the United Nations International Law Commission in late 2025?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bimal Patel</li>
+        <li onclick="check(this, 'B')">B. Harish Salve</li>
+        <li onclick="check(this, 'C')">C. Arvind Panagariya</li>
+        <li onclick="check(this, 'D')">D. Priti Saran</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>59. Who won the prestigious Global Best Magic Creator 2025 award at the international illusions convention?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Suhani Shah</li>
+        <li onclick="check(this, 'B')">B. P.C. Sorcar Jr.</li>
+        <li onclick="check(this, 'C')">C. Dynamo</li>
+        <li onclick="check(this, 'D')">D. David Blaine</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>60. India's first complete structural multi-modal Mining Tourism project framework is scheduled to be launched inside which state?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Odisha</li>
+        <li onclick="check(this, 'B')">B. Chhattisgarh</li>
+        <li onclick="check(this, 'C')">C. Jharkhand</li>
+        <li onclick="check(this, 'D')">D. Madhya Pradesh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>61. Which country passed a landmark legal package known as the "Genius Act" to implement strict transparency logs on global dollar-based stablecoins?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. United Kingdom</li>
+        <li onclick="check(this, 'B')">B. United States</li>
+        <li onclick="check(this, 'C')">C. Japan</li>
+        <li onclick="check(this, 'D')">D. Germany</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>62. Who won the gold medal in the long jump at the World Athletics Portugal Sports Meet 2025?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jeswin Aldrin</li>
+        <li onclick="check(this, 'B')">B. Neeraj Chopra</li>
+        <li onclick="check(this, 'C')">C. Anju Bobby George</li>
+        <li onclick="check(this, 'D')">D. Murali Sreeshankar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>63. A grand replica architectural scale model of the historic Ashoka Pillar was unveiled in which neighboring country in late 2025?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sri Lanka</li>
+        <li onclick="check(this, 'B')">B. Nepal</li>
+        <li onclick="check(this, 'C')">C. Bhutan</li>
+        <li onclick="check(this, 'D')">D. Maldives</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>64. The central government finalized layouts for the world's largest grain storage scheme in the cooperative sector. Which country is implementing this?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. China</li>
+        <li onclick="check(this, 'B')">B. United States</li>
+        <li onclick="check(this, 'C')">C. India</li>
+        <li onclick="check(this, 'D')">D. Brazil</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>65. Which state cabinet approved a progressive 1% stamp duty exemption on property registrations exclusively for women buyers in 2025?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bihar</li>
+        <li onclick="check(this, 'B')">B. Uttar Pradesh</li>
+        <li onclick="check(this, 'C')">C. Rajasthan</li>
+        <li onclick="check(this, 'D')">D. Madhya Pradesh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>66. The Delhi government increased the lump-sum cash prize financial grant for Olympic and Paralympic gold medalists from the state to what absolute amount?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. ₹3 crore</li>
+        <li onclick="check(this, 'B')">B. ₹5 crore</li>
+        <li onclick="check(this, 'C')">C. ₹6 crore</li>
+        <li onclick="check(this, 'D')">D. ₹7 crore</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>67. Who won the prestigious Nobel Prize in Chemistry in 2025 for pioneering work in developing metal-organic frameworks?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Susumu Kitagawa, Richard Robson, and Omar Yaghi</li>
+        <li onclick="check(this, 'B')">B. Moungi Bawendi and Louis Brus</li>
+        <li onclick="check(this, 'C')">C. Carolyn Bertozzi and K. Barry Sharpless</li>
+        <li onclick="check(this, 'D')">D. David Baker and Demis Hassabis</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>68. Which landmark constitutional amendment act implemented the reservation of one-third of all seats for women in the Lok Sabha and state legislative assemblies?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 104th Amendment Act</li>
+        <li onclick="check(this, 'B')">B. 105th Amendment Act</li>
+        <li onclick="check(this, 'C')">C. 106th Amendment Act</li>
+        <li onclick="check(this, 'D')">D. 108th Amendment Act</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>69. What is the fundamental name of India's multi-stage uncrewed orbital space flight testing phase scheduled for extensive runs across 2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chandrayaan-4</li>
+        <li onclick="check(this, 'B')">B. Gaganyaan</li>
+        <li onclick="check(this, 'C')">C. Shukrayaan</li>
+        <li onclick="check(this, 'D')">D. Aditya-L2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>70. The specialized multilateral naval defense exercise framework labeled "Exercise MILAN 2026" was organized along which strategic naval base terminal zone?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mumbai Harbor</li>
+        <li onclick="check(this, 'B')">B. Kochi Terminal</li>
+        <li onclick="check(this, 'C')">C. Chennai Port</li>
+        <li onclick="check(this, 'D')">D. Visakhapatnam Coast Complex</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>71. Who was elected as the new Prime Minister of the United Kingdom following the major general election transitions in late 2024 and active through 2025-2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Keir Starmer</li>
+        <li onclick="check(this, 'B')">B. Rishi Sunak</li>
+        <li onclick="check(this, 'C')">C. Boris Johnson</li>
+        <li onclick="check(this, 'D')">D. Liz Truss</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>72. The central government authorized a mega financial contract with Hindustan Aeronautics Limited (HAL) to procure how many units of the advanced LCA Mk1A aircraft layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 73 units</li>
+        <li onclick="check(this, 'B')">B. 83 units</li>
+        <li onclick="check(this, 'C')">C. 97 units</li>
+        <li onclick="check(this, 'D')">D. 110 units</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>73. Which country hosted the high-level collaborative multination global environment convergence summit COP-29?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. United Arab Emirates</li>
+        <li onclick="check(this, 'B')">B. Azerbaijan</li>
+        <li onclick="check(this, 'C')">C. Brazil</li>
+        <li onclick="check(this, 'D')">D. Egypt</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>74. What structural term defines the specific Multiple Independently Targetable Re-entry Vehicle (MIRV) technology tested under India's Agni-V missile program?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Divya-Chakshu</li>
+        <li onclick="check(this, 'B')">B. Agni-Shield</li>
+        <li onclick="check(this, 'C')">C. Astra-Net</li>
+        <li onclick="check(this, 'D')">D. Divyastra</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>75. According to the data tables of the World Air Quality Report, which specific regional cluster in Bihar recorded intense micro-particle data logs to be named among the most polluted urban setups?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Begusarai</li>
+        <li onclick="check(this, 'B')">B. Patna</li>
+        <li onclick="check(this, 'C')">C. Muzaffarpur</li>
+        <li onclick="check(this, 'D')">D. Gaya</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>76. The Union Ministry recently granted a specialized GI tag to the traditional dynamic handloom silver craft textile layout known as "Rupa Tarakasi." Which region produces it?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Varanasi, Uttar Pradesh</li>
+        <li onclick="check(this, 'B')">B. Pochampally, Telangana</li>
+        <li onclick="check(this, 'C')">C. Cuttack, Odisha</li>
+        <li onclick="check(this, 'D')">D. Murshidabad, West Bengal</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>77. What is the operational range capacity of the newly tested Agni-V missile framework incorporating multi-warhead MIRV configurations?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 3,500 to 4,000 km</li>
+        <li onclick="check(this, 'B')">B. 5,000 to 5,500 km</li>
+        <li onclick="check(this, 'C')">C. 7,000 to 8,000 km</li>
+        <li onclick="check(this, 'D')">D. 2,500 to 3,000 km</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>78. Who has been officially chosen to receive the prestigious 2024-2025 Abel Prize for mathematics for breakthrough research in structural probability theory?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Luis Caffarelli</li>
+        <li onclick="check(this, 'B')">B. Avi Wigderson</li>
+        <li onclick="check(this, 'C')">C. Dennis Sullivan</li>
+        <li onclick="check(this, 'D')">D. Michel Talagrand</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>79. India's first dynamic "National Dolphin Research Centre" (NDRC) was formally structuralized and inaugurated in which city?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Patna, Bihar</li>
+        <li onclick="check(this, 'B')">B. Varanasi, Uttar Pradesh</li>
+        <li onclick="check(this, 'C')">C. Guwahati, Assam</li>
+        <li onclick="check(this, 'D')">D. Bhagalpur, Bihar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>80. Which state government in India recently launched the 'Mahtari Vandan Yojana' to deliver structured financial monthly assistance to married women?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Madhya Pradesh</li>
+        <li onclick="check(this, 'B')">B. Odisha</li>
+        <li onclick="check(this, 'C')">C. Chhattisgarh</li>
+        <li onclick="check(this, 'D')">D. Jharkhand</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>81. Who was honored with the prestigious 58th Jnanpith Award for their monumental contribution to classical and Urdu literature?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Damodar Mauzo</li>
+        <li onclick="check(this, 'B')">B. Gulzar and Jagadguru Rambhadracharya</li>
+        <li onclick="check(this, 'C')">C. Amitav Ghosh</li>
+        <li onclick="check(this, 'D')">D. Nilmani Phookan</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>82. Which country officially joined the North Atlantic Treaty Organization (NATO) as its 32nd alliance member state in early 2024, playing a major role in regional security through 2025-2026?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Finland</li>
+        <li onclick="check(this, 'B')">B. Ukraine</li>
+        <li onclick="check(this, 'C')">C. Austria</li>
+        <li onclick="check(this, 'D')">D. Sweden</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>83. Who was appointed as the new Chairman of the 16th Finance Commission framework of India by the central executive branch?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dr. Arvind Panagariya</li>
+        <li onclick="check(this, 'B')">B. N.K. Singh</li>
+        <li onclick="check(this, 'C')">C. Y.V. Reddy</li>
+        <li onclick="check(this, 'D')">D. Dr. Bibek Debroy</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>84. The Indian Navy formally commissioned its new premium structural base infrastructure layout "INS Jatayu" on which specific island territory group?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Car Nicobar, Andaman Islands</li>
+        <li onclick="check(this, 'B')">B. Diu Island Complex</li>
+        <li onclick="check(this, 'C')">C. Minicoy Island, Lakshadweep</li>
+        <li onclick="check(this, 'D')">D. Kadmat Island setup</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>85. Which major generative AI video foundation platform model was rolled out by OpenAI Corporation to create hyper-realistic cinematic narrative layouts?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lumiere</li>
+        <li onclick="check(this, 'B')">B. Sora</li>
+        <li onclick="check(this, 'C')">C. Gemini Video</li>
+        <li onclick="check(this, 'D')">D. Emu Video</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>86. India signed a historic Trade and Economic Partnership Agreement (TEPA) worth $100 billion with EFTA. Which nation is NOT an active member of EFTA?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Switzerland</li>
+        <li onclick="check(this, 'B')">B. Iceland</li>
+        <li onclick="check(this, 'C')">C. Liechtenstein</li>
+        <li onclick="check(this, 'D')">D. United Kingdom</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>87. The massive "Sudarshan Setu" cable-stayed bridge network, recently dedicated to the nation, links the Okha mainland with which island layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Beyt Dwarka Island</li>
+        <li onclick="check(this, 'B')">B. Diu Island</li>
+        <li onclick="check(this, 'C')">C. Majuli Island</li>
+        <li onclick="check(this, 'D')">D. Elephanta Complex</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>88. According to Bihar's recent state infrastructure layout plans, the spiritual destination "Simaria Dham" is undergoing comprehensive structural development along the banks of which river?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kosi River</li>
+        <li onclick="check(this, 'B')">B. Gandak River</li>
+        <li onclick="check(this, 'C')">C. Ganga River</li>
+        <li onclick="check(this, 'D')">D. Sone River</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>89. Which structural Indian portal framework was deployed by the government to handle registration processes under the Citizenship Amendment Act (CAA)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. CAA-Vahan Portal</li>
+        <li onclick="check(this, 'B')">B. IndianCitizenshipOnline.nic.in</li>
+        <li onclick="check(this, 'C')">C. Pravasi-Registration Engine</li>
+        <li onclick="check(this, 'D')">D. DigitalIndia.gov.in</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>90. What specific rank did India secure within the global analytical index framework of the International Intellectual Property (IP) Index published by the US Chamber of Commerce?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 38th</li>
+        <li onclick="check(this, 'B')">B. 40th</li>
+        <li onclick="check(this, 'C')">C. 45th</li>
+        <li onclick="check(this, 'D')">D. 42nd</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>91. Which state government initialized the first implementation structure of the Uniform Civil Code (UCC) Bill inside its state legislative house?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Uttarakhand</li>
+        <li onclick="check(this, 'B')">B. Goa</li>
+        <li onclick="check(this, 'C')">C. Assam</li>
+        <li onclick="check(this, 'D')">D. Gujarat</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>92. Who among the following dynamic regional personalities was conferred with India's highest civilian honor, the "Bharat Ratna" posthumously?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pranab Mukherjee</li>
+        <li onclick="check(this, 'B')">B. Kalyan Singh</li>
+        <li onclick="check(this, 'C')">C. Karpoori Thakur</li>
+        <li onclick="check(this, 'D')">D. Bhupen Hazarika</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>93. Which dynamic international solar network framework welcomed Malta as its 100th full member state with the ratification of its layout instrument?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. International Solar Alliance (ISA)</li>
+        <li onclick="check(this, 'B')">B. Global Green Energy Grid</li>
+        <li onclick="check(this, 'C')">C. Solar Energy Consortium</li>
+        <li onclick="check(this, 'D')">D. COP Climate Hub</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>94. Which iconic country won the dynamic international cricket challenge trophy 'ICC Under-19 Men's Cricket World Cup' by defeating India in the finals?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. South Africa</li>
+        <li onclick="check(this, 'B')">B. Pakistan</li>
+        <li onclick="check(this, 'C')">C. New Zealand</li>
+        <li onclick="check(this, 'D')">D. Australia</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>95. What is the structural operational goal of India's clean energy scheme framework titled "PM-Surya Ghar: Muft Bijli Yojana"?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Assisting 1 crore households in setting up rooftop solar installations</li>
+        <li onclick="check(this, 'B')">B. Establishing solar microgrids across every rural panchayat layout</li>
+        <li onclick="check(this, 'C')">C. Providing solar water pumps to small farmers</li>
+        <li onclick="check(this, 'D')">D. Deploying solar-wind hybrid setups near border zones</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>96. Who became the first female officer to be appointed to the prestigious operational post of Director General of the Medical Services engine of the Armed Forces (DGMS)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Deepika Misra</li>
+        <li onclick="check(this, 'B')">B. Geeta Rana</li>
+        <li onclick="check(this, 'C')">C. Vice Admiral Arti Sarin</li>
+        <li onclick="check(this, 'D')">D. Shaliza Dhami</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>97. The global structural conservation project designated as the "International Big Cat Alliance" (IBCA) was formally launched by which nation to protect seven major big cat species?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kenya</li>
+        <li onclick="check(this, 'B')">B. India</li>
+        <li onclick="check(this, 'C')">C. South Africa</li>
+        <li onclick="check(this, 'D')">D. Brazil</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>98. Under the Union government's structural 'PM-MITRA' industrial scheme framework, massive integrated production hubs are being established for which sector?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pharmaceutical APIs</li>
+        <li onclick="check(this, 'B')">B. Electric Vehicle Powertrains</li>
+        <li onclick="check(this, 'C')">C. Defense Unmanned Systems</li>
+        <li onclick="check(this, 'D')">D. Mega Textiles and Apparel Garments</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>99. The major environmental wetlands layout site designated as 'Ankasamudra Bird Conservation Reserve' recently achieved international Ramsar classification. Which state houses it?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Karnataka</li>
+        <li onclick="check(this, 'B')">B. Tamil Nadu</li>
+        <li onclick="check(this, 'C')">C. Kerala</li>
+        <li onclick="check(this, 'D')">D. Andhra Pradesh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>100. Who among the following global world leaders was honored with the prestigious premium strategic recognition "Order of the Druk Gyalpo", Bhutan's highest civilian award?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Emmanuel Macron</li>
+        <li onclick="check(this, 'B')">B. Joe Biden</li>
+        <li onclick="check(this, 'C')">C. Narendra Modi</li>
+        <li onclick="check(this, 'D')">D. Fumio Kishida</li>
+    </ul>
+</div>
+       
+
+        
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

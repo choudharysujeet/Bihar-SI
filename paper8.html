@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 8 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+      
+        <div class="question" data-answer="C">
+    <p>1. In which year was the state of Bihar separated from the Bengal Presidency?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1905</li>
+        <li onclick="check(this, 'B')">B. 1911</li>
+        <li onclick="check(this, 'C')">C. 1912</li>
+        <li onclick="check(this, 'D')">D. 1936</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>2. Which of the following Buddhist Councils was held at Rajgriha under the patronage of King Ajatashatru?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Second Buddhist Council</li>
+        <li onclick="check(this, 'B')">B. First Buddhist Council</li>
+        <li onclick="check(this, 'C')">C. Third Buddhist Council</li>
+        <li onclick="check(this, 'D')">D. Fourth Buddhist Council</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>3. The famous dynamic proclamation "Do or Die" was given by Mahatma Gandhi during which major movement?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Quit India Movement</li>
+        <li onclick="check(this, 'B')">B. Non-Cooperation Movement</li>
+        <li onclick="check(this, 'C')">C. Civil Disobedience Movement</li>
+        <li onclick="check(this, 'D')">D. Champaran Satyagraha</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>4. Which Article of the Indian Constitution outlines the structural provisions for the "Joint Sitting" of both Houses of Parliament?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 110</li>
+        <li onclick="check(this, 'B')">B. Article 105</li>
+        <li onclick="check(this, 'C')">C. Article 112</li>
+        <li onclick="check(this, 'D')">D. Article 108</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>5. Which river is widely known as the "Sorrow of Bihar" due to its dynamic and frequent changes in course causing heavy floods?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gandak</li>
+        <li onclick="check(this, 'B')">B. Kosi</li>
+        <li onclick="check(this, 'C')">C. Son</li>
+        <li onclick="check(this, 'D')">D. Ghaghara</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>6. Who was the leader of the structural revolt of 1857 in Jagdispur, Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kunwar Singh</li>
+        <li onclick="check(this, 'B')">B. Nana Sahib</li>
+        <li onclick="check(this, 'C')">C. Amar Singh</li>
+        <li onclick="check(this, 'D')">D. Peer Ali</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>7. The standard scientific unit of dynamic electrical resistance is known as which of the following?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ampere</li>
+        <li onclick="check(this, 'B')">B. Volt</li>
+        <li onclick="check(this, 'C')">C. Ohm</li>
+        <li onclick="check(this, 'D')">D. Joule</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>8. Which structural organelle is commonly referred to as the "Powerhouse of the Cell"?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ribosome</li>
+        <li onclick="check(this, 'B')">B. Mitochondria</li>
+        <li onclick="check(this, 'C')">C. Golgi Apparatus</li>
+        <li onclick="check(this, 'D')">D. Lysosome</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>9. The concept of "Fundamental Duties" in the Indian Constitution was adopted from the constitutional structure of which nation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. USSR (Russia)</li>
+        <li onclick="check(this, 'B')">B. USA</li>
+        <li onclick="check(this, 'C')">C. Australia</li>
+        <li onclick="check(this, 'D')">D. Ireland</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>10. Where is the head office layout of the Reserve Bank of India (RBI) permanently situated?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. New Delhi</li>
+        <li onclick="check(this, 'B')">B. Kolkata</li>
+        <li onclick="check(this, 'C')">C. Chennai</li>
+        <li onclick="check(this, 'D')">D. Mumbai</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>11. Which pass connects Srinagar to Leh in the high-altitude Himalayan structural layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Nathu La</li>
+        <li onclick="check(this, 'B')">B. Shipki La</li>
+        <li onclick="check(this, 'C')">C. Zoji La</li>
+        <li onclick="check(this, 'D')">D. Jelep La</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>12. Who was the founder of the structural Nanda Dynasty in ancient Magadha history?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dhanananda</li>
+        <li onclick="check(this, 'B')">B. Mahapadma Nanda</li>
+        <li onclick="check(this, 'C')">C. Shishunaga</li>
+        <li onclick="check(this, 'D')">D. Bimbisara</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>13. Which schedule of the Indian Constitution deals structural distribution of powers through Union, State, and Concurrent lists?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Seventh Schedule</li>
+        <li onclick="check(this, 'B')">B. Eighth Schedule</li>
+        <li onclick="check(this, 'C')">C. Sixth Schedule</li>
+        <li onclick="check(this, 'D')">D. Ninth Schedule</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>14. What chemical compound is majorly used to add an artificial structural layout of sourness or preservation in dynamic food pickle processing?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Nitric Acid</li>
+        <li onclick="check(this, 'B')">B. Sulphuric Acid</li>
+        <li onclick="check(this, 'C')">C. Formic Acid</li>
+        <li onclick="check(this, 'D')">D. Acetic Acid</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>15. Which dynamic layer of the Earth's atmosphere contains the highly protective ozone configuration layer?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Troposphere</li>
+        <li onclick="check(this, 'B')">B. Mesosphere</li>
+        <li onclick="check(this, 'C')">C. Stratosphere</li>
+        <li onclick="check(this, 'D')">D. Thermosphere</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>16. In which historic session did the Indian National Congress declare the dynamic structural goal of "Purna Swaraj" (Complete Independence)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Surat Session 1907</li>
+        <li onclick="check(this, 'B')">B. Lahore Session 1929</li>
+        <li onclick="check(this, 'C')">C. Calcutta Session 1906</li>
+        <li onclick="check(this, 'D')">D. Karachi Session 1931</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>17. Who acts as the dynamic ex-officio Chairman of the Rajya Sabha within the Indian parliamentary framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vice-President of India</li>
+        <li onclick="check(this, 'B')">B. President of India</li>
+        <li onclick="check(this, 'C')">C. Prime Minister of India</li>
+        <li onclick="check(this, 'D')">D. Speaker of Lok Sabha</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>18. Which structural historical site marks the exact sacred location where Lord Buddha achieved his complete spiritual enlightenment?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sarnath</li>
+        <li onclick="check(this, 'B')">B. Kushinagar</li>
+        <li onclick="check(this, 'C')">C. Bodh Gaya</li>
+        <li onclick="check(this, 'D')">D. Vaishali</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>19. Which element has the highest thermal and dynamic electrical conductivity property among all natural metals?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Iron</li>
+        <li onclick="check(this, 'B')">B. Copper</li>
+        <li onclick="check(this, 'C')">C. Aluminium</li>
+        <li onclick="check(this, 'D')">D. Silver</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>20. What is the total structural number of classical high-altitude Tiger Reserves permanently active inside the geographical boundaries of Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 0</li>
+        <li onclick="check(this, 'B')">B. 1</li>
+        <li onclick="check(this, 'C')">C. 2</li>
+        <li onclick="check(this, 'D')">D. 3</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>21. The permanent structural layout of the permanent settlement system of land revenue was introduced by which Governor-General in 1793?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord Cornwallis</li>
+        <li onclick="check(this, 'B')">B. Warren Hastings</li>
+        <li onclick="check(this, 'C')">C. Lord Wellesley</li>
+        <li onclick="check(this, 'D')">D. Lord Dalhousie</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>22. Which fundamental dynamic property of light causes the structural blue color layout appearance of the clear day sky?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Reflection</li>
+        <li onclick="check(this, 'B')">B. Refraction</li>
+        <li onclick="check(this, 'C')">C. Scattering</li>
+        <li onclick="check(this, 'D')">D. Dispersion</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>23. The structural dynamic system of "Diarchy" was introduced at the provincial administrative levels by which specific British legislative act?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Indian Councils Act 1909</li>
+        <li onclick="check(this, 'B')">B. Government of India Act 1935</li>
+        <li onclick="check(this, 'C')">C. Regulating Act 1773</li>
+        <li onclick="check(this, 'D')">D. Government of India Act 1919</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>24. Where is the standard high-altitude headquarters of the International Court of Justice (ICJ) physically operational?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The Hague</li>
+        <li onclick="check(this, 'B')">B. Geneva</li>
+        <li onclick="check(this, 'C')">C. Paris</li>
+        <li onclick="check(this, 'D')">D. New Delhi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>25. Who authored the historic structural textbook titled "Indica", which highlights the structural city layout of Mauryan Pataliputra?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kautilya</li>
+        <li onclick="check(this, 'B')">B. Megasthenes</li>
+        <li onclick="check(this, 'C')">C. Vishakhadatta</li>
+        <li onclick="check(this, 'D')">D. Pliny</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>26. Which structural biological vitamin deficiency directly results in the dynamic failure of timely blood clotting after an external physical injury?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vitamin A</li>
+        <li onclick="check(this, 'B')">B. Vitamin C</li>
+        <li onclick="check(this, 'C')">C. Vitamin K</li>
+        <li onclick="check(this, 'D')">D. Vitamin E</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>27. The dynamic structural hill configuration of "Barabar Hills", containing ancient rock-cut cave monuments, is located in which district of Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jehanabad</li>
+        <li onclick="check(this, 'B')">B. Gaya</li>
+        <li onclick="check(this, 'C')">C. Nalanda</li>
+        <li onclick="check(this, 'D')">D. Nawada</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>28. Which Constitutional Amendment Act is widely structuralized and acknowledged as the "Mini-Constitution" of India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 44th Amendment Act</li>
+        <li onclick="check(this, 'B')">B. 73rd Amendment Act</li>
+        <li onclick="check(this, 'C')">C. 86th Amendment Act</li>
+        <li onclick="check(this, 'D')">D. 42nd Amendment Act</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>29. What type of dynamic structural mirror layout is universally fitted for rear-view tracking inside modern transport vehicles?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Concave Mirror</li>
+        <li onclick="check(this, 'B')">B. Convex Mirror</li>
+        <li onclick="check(this, 'C')">C. Plane Mirror</li>
+        <li onclick="check(this, 'D')">D. Cylindrical Mirror</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>30. The core scientific engine concept behind the dynamic function of a Nuclear Reactor relies upon which specific process?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Controlled Nuclear Fission</li>
+        <li onclick="check(this, 'B')">B. Uncontrolled Nuclear Fission</li>
+        <li onclick="check(this, 'C')">C. Nuclear Fusion</li>
+        <li onclick="check(this, 'D')">D. Spontaneous Combustion</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>31. Which dynamic socio-religious organization was founded by Raja Ram Mohan Roy in 1828 to reform traditional structural practices?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Arya Samaj</li>
+        <li onclick="check(this, 'B')">B. Prarthana Samaj</li>
+        <li onclick="check(this, 'C')">C. Brahmo Samaj</li>
+        <li onclick="check(this, 'D')">D. Ramakrishna Mission</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>32. Who was the first continuous structural Governor of Bihar post-independence within the sovereign administrative framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Shri Krishna Sinha</li>
+        <li onclick="check(this, 'B')">B. Jairamdas Daulatram</li>
+        <li onclick="check(this, 'C')">C. Anugrah Narayan Sinha</li>
+        <li onclick="check(this, 'D')">D. R. R. Diwakar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>33. Which specific physical layer of soil profile layout is considered most fertile and optimal for structural crop cultivation setups?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Black Soil</li>
+        <li onclick="check(this, 'B')">B. Red Soil</li>
+        <li onclick="check(this, 'C')">C. Laterite Soil</li>
+        <li onclick="check(this, 'D')">D. Alluvial Soil</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>34. Which specialized instrument tracks and creates a structural reading configuration of dynamic earthquake shockwave scales?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Seismograph</li>
+        <li onclick="check(this, 'B')">B. Barometer</li>
+        <li onclick="check(this, 'C')">C. Lactometer</li>
+        <li onclick="check(this, 'D')">D. Thermometer</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>35. The absolute constitutional right to clear property matters was structurally omitted from the Fundamental Rights listing via which amendment?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 42nd Amendment</li>
+        <li onclick="check(this, 'B')">B. 24th Amendment</li>
+        <li onclick="check(this, 'C')">C. 44th Amendment</li>
+        <li onclick="check(this, 'D')">D. 86th Amendment</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>36. What structural dynamic mountain ridge setup functions as the clear physiological divider line between Northern and Southern Indian regions?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Aravali Range</li>
+        <li onclick="check(this, 'B')">B. Vindhya Range</li>
+        <li onclick="check(this, 'C')">C. Satpura Range</li>
+        <li onclick="check(this, 'D')">D. Western Ghats</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>37. Who among the structural dynamic leaders was highly acclaimed and named "Loknayak" across mass public platforms in Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jayaprakash Narayan</li>
+        <li onclick="check(this, 'B')">B. Karpoori Thakur</li>
+        <li onclick="check(this, 'C')">C. Ram Manohar Lohia</li>
+        <li onclick="check(this, 'D')">D. Jagjivan Ram</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>38. What structural gas is predominantly found inside the dynamic chemical configuration layout of natural CNG fuel setups?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Propane</li>
+        <li onclick="check(this, 'B')">B. Butane</li>
+        <li onclick="check(this, 'C')">C. Ethane</li>
+        <li onclick="check(this, 'D')">D. Methane</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>39. Which high-altitude dynastic line laid the basic structural foundation of the world-famous ancient Nalanda University?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Maurya Dynasty</li>
+        <li onclick="check(this, 'B')">B. Pal Dynasty</li>
+        <li onclick="check(this, 'C')">C. Gupta Dynasty</li>
+        <li onclick="check(this, 'D')">D. Kushan Dynasty</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>40. Which vital parameter remains completely constant when a dynamic sound wave propagates across structural media shifts?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Frequency</li>
+        <li onclick="check(this, 'B')">B. Wavelength</li>
+        <li onclick="check(this, 'C')">C. Velocity</li>
+        <li onclick="check(this, 'D')">D. Amplitude</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>41. The first factory layout of the Dutch East India Company in Patna was structurally launched in which historic year?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1620</li>
+        <li onclick="check(this, 'B')">B. 1632</li>
+        <li onclick="check(this, 'C')">C. 1651</li>
+        <li onclick="check(this, 'D')">D. 1774</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>42. Which prominent dynamic component accounts for the largest structural portion of the composition of human blood fluid?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Red Blood Cells</li>
+        <li onclick="check(this, 'B')">B. White Blood Cells</li>
+        <li onclick="check(this, 'C')">C. Plasma</li>
+        <li onclick="check(this, 'D')">D. Platelets</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>43. Which schedule of the Indian Constitution records the complete structural recognition layout for official regional languages?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Seventh Schedule</li>
+        <li onclick="check(this, 'B')">B. Ninth Schedule</li>
+        <li onclick="check(this, 'C')">C. Tenth Schedule</li>
+        <li onclick="check(this, 'D')">D. Eighth Schedule</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>44. What precise historical battle victory structuralized the initial base of absolute British rule over the Bengal and Bihar provinces?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Battle of Buxar (1764)</li>
+        <li onclick="check(this, 'B')">B. Battle of Plassey (1757)</li>
+        <li onclick="check(this, 'C')">C. Third Battle of Panipat (1761)</li>
+        <li onclick="check(this, 'D')">D. Battle of Wandiwash (1760)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>45. Mahatma Gandhi's primary structural leadership drive during the 1917 Champaran Satyagraha fought against which structural layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Salt Tax</li>
+        <li onclick="check(this, 'B')">B. Tinkathia System</li>
+        <li onclick="check(this, 'C')">C. Land Revenue hike</li>
+        <li onclick="check(this, 'D')">D. Rowlatt Act</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>46. The structural financial term "Repo Rate" is dynamically calculated and structuralized across banking channels by which entity?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ministry of Finance</li>
+        <li onclick="check(this, 'B')">B. State Bank of India</li>
+        <li onclick="check(this, 'C')">C. Reserve Bank of India</li>
+        <li onclick="check(this, 'D')">D. NITI Aayog</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>47. Which specific dynamic planet is structuralized and noted across basic astronomy models as the "Twin Planet" of the Earth?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mars</li>
+        <li onclick="check(this, 'B')">B. Mercury</li>
+        <li onclick="check(this, 'C')">C. Jupiter</li>
+        <li onclick="check(this, 'D')">D. Venus</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>48. The permanent high-altitude judicial seat of the Supreme Court of India was structuralized in which city destination?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. New Delhi</li>
+        <li onclick="check(this, 'B')">B. Mumbai</li>
+        <li onclick="check(this, 'C')">C. Kolkata</li>
+        <li onclick="check(this, 'D')">D. Prayagraj</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>49. Which famous dynamic Sikh Guru was born in the historical city layout of Patna Sahib, Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Guru Nanak Dev</li>
+        <li onclick="check(this, 'B')">B. Guru Tegh Bahadur</li>
+        <li onclick="check(this, 'C')">C. Guru Gobind Singh</li>
+        <li onclick="check(this, 'D')">D. Guru Arjun Dev</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>50. What type of physical lens setup correction is required for a patient experiencing dynamic Myopia (Short-sightedness)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A">A. Convex Lens</li>
+        <li onclick="check(this, 'B')">B. Concave Lens</li>
+        <li onclick="check(this, 'C')">C. Cylindrical Lens</li>
+        <li onclick="check(this, 'D')">D. Bifocal Lens</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>51. Under whose structural chairmanship was the historic first Law Commission structuralized during the British East India Company layout rule?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord Macaulay</li>
+        <li onclick="check(this, 'B')">B. Lord Bentinck</li>
+        <li onclick="check(this, 'C')">C. Lord Cornwallis</li>
+        <li onclick="check(this, 'D')">D. Warren Hastings</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>52. Which dynamic biochemical component acts as the main oxygen carrier across human structural circulatory networks?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Plasma</li>
+        <li onclick="check(this, 'B')">B. Insulin</li>
+        <li onclick="check(this, 'C')">C. Melanin</li>
+        <li onclick="check(this, 'D')">D. Hemoglobin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>53. In which district of Bihar is the high-altitude, dynamic wildlife destination "Valmiki National Park" located?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. East Champaran</li>
+        <li onclick="check(this, 'B')">B. Rohtas</li>
+        <li onclick="check(this, 'C')">C. West Champaran</li>
+        <li onclick="check(this, 'D')">D. Gaya</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>54. Which Constitutional Article empowers the President of India to issue dynamic structural ordinances during parliamentary recess?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 110</li>
+        <li onclick="check(this, 'B')">B. Article 123</li>
+        <li onclick="check(this, 'C')">C. Article 213</li>
+        <li onclick="check(this, 'D')">D. Article 356</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>55. The world-famous dynamic battle of Kalinga was fought by Emperor Ashoka in which specific historic year?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 261 BC</li>
+        <li onclick="check(this, 'B')">B. 269 BC</li>
+        <li onclick="check(this, 'C')">C. 326 BC</li>
+        <li onclick="check(this, 'D')">D. 78 AD</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>56. What basic physical quantity is calculated when structural displacement is divided by time taken?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Speed</li>
+        <li onclick="check(this, 'B')">B. Acceleration</li>
+        <li onclick="check(this, 'C')">C. Momentum</li>
+        <li onclick="check(this, 'D')">D. Velocity</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>57. Which dynamic historical personality introduced the absolute layout configuration of the "Grand Trunk Road" across the subcontinent?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Akbar</li>
+        <li onclick="check(this, 'B')">B. Sher Shah Suri</li>
+        <li onclick="check(this, 'C')">C. Chandragupta Maurya</li>
+        <li onclick="check(this, 'D')">D. Alauddin Khalji</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>58. The permanent high-altitude headquarters of the South Asian Association for Regional Cooperation (SAARC) is located in which structural layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. New Delhi</li>
+        <li onclick="check(this, 'B')">B. Dhaka</li>
+        <li onclick="check(this, 'C')">C. Kathmandu</li>
+        <li onclick="check(this, 'D')">D. Colombo</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>59. Which structural part of the Indian Constitution outlines the primary guidelines for Directive Principles of State Policy (DPSP)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Part IV</li>
+        <li onclick="check(this, 'B')">B. Part III</li>
+        <li onclick="check(this, 'C')">C. Part II</li>
+        <li onclick="check(this, 'D')">D. Part V</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>60. What precise gas configuration causes the modern dynamic environmental hazard widely referred to as "Acid Rain"?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Carbon Monoxide and Hydrogen</li>
+        <li onclick="check(this, 'B')">B. Sulphur Dioxide and Nitrogen Oxides</li>
+        <li onclick="check(this, 'C')">C. Methane and Ozone</li>
+        <li onclick="check(this, 'D')">D. Carbon Dioxide and Oxygen</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>61. Who was the chief organizer and structural leader of the Bihar Provincial Kisan Sabha launched in 1929?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Swami Vivekanand</li>
+        <li onclick="check(this, 'B')">B. Rahul Sankrityayan</li>
+        <li onclick="check(this, 'C')">C. Ram Briksh Benipuri</li>
+        <li onclick="check(this, 'D')">D. Swami Sahajanand Saraswati</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>62. Which dynamic gland located inside the human structural setup regulates absolute physical growth and metabolism scales?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Adrenal Gland</li>
+        <li onclick="check(this, 'B')">B. Pancreas</li>
+        <li onclick="check(this, 'C')">C. Thyroid Gland</li>
+        <li onclick="check(this, 'D')">D. Liver</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>63. The fundamental dynamic feature of "Judicial Review" in India was inherited from the constitutional structure of which democratic nation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. USA</li>
+        <li onclick="check(this, 'B')">B. UK</li>
+        <li onclick="check(this, 'C')">C. Canada</li>
+        <li onclick="check(this, 'D')">D. France</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>64. Which specific high-altitude dynamic biosphere reserve layout is famous for the preservation of the One-Horned Rhinoceros configuration?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jim Corbett National Park</li>
+        <li onclick="check(this, 'B')">B. Kaziranga National Park</li>
+        <li onclick="check(this, 'C')">C. Gir National Park</li>
+        <li onclick="check(this, 'D')">D. Sundarbans National Park</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>65. What structural dynastic line followed right after the complete collapse of the Mauryan Empire in ancient Magadha history?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kanva Dynasty</li>
+        <li onclick="check(this, 'B')">B. Gupta Dynasty</li>
+        <li onclick="check(this, 'C')">C. Kushan Dynasty</li>
+        <li onclick="check(this, 'D')">D. Shunga Dynasty</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>66. The fundamental phenomenon of Total Internal Reflection (TIR) serves as the engine mechanism for which structural technology?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Optical Fiber Cables</li>
+        <li onclick="check(this, 'B')">B. Electric Generators</li>
+        <li onclick="check(this, 'C')">C. Solar Panels</li>
+        <li onclick="check(this, 'D')">D. Sonar Devices</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>67. Which major structural river system bounds the historical region of North Bihar from its immediate southern plains layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Yamuna</li>
+        <li onclick="check(this, 'B')">B. Brahmaputra</li>
+        <li onclick="check(this, 'C')">C. Ganga</li>
+        <li onclick="check(this, 'D')">D. Mahanadi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>68. Who structuralized and introduced the dynamic concept of the "Ashtapradhan" council of ministers across administrative history?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Akbar</li>
+        <li onclick="check(this, 'B')">B. Chhatrapati Shivaji Maharaj</li>
+        <li onclick="check(this, 'C')">C. Krishnadeva Raya</li>
+        <li onclick="check(this, 'D')">D. Balaji Baji Rao</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>69. What precise constitutional article ensures the total dynamic structural abolition of untouchability across India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 17</li>
+        <li onclick="check(this, 'B')">B. Article 14</li>
+        <li onclick="check(this, 'C')">C. Article 19</li>
+        <li onclick="check(this, 'D')">D. Article 21</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>70. What basic dynamic metal component is combined along with iron to build rust-free structural Stainless Steel items?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Copper</li>
+        <li onclick="check(this, 'B')">B. Aluminium</li>
+        <li onclick="check(this, 'C')">C. Zinc</li>
+        <li onclick="check(this, 'D')">D. Chromium and Nickel</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>71. The historic dynamic "Kakolat Waterfall" layout configuration is located in which specific district of Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jamui</li>
+        <li onclick="check(this, 'B')">B. Banka</li>
+        <li onclick="check(this, 'C')">C. Nawada</li>
+        <li onclick="check(this, 'D')">D. Rohtas</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>72. Which explicit high-altitude layer of the sun profile configuration is visible to human eyes during a total solar eclipse?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Corona</li>
+        <li onclick="check(this, 'B')">B. Photosphere</li>
+        <li onclick="check(this, 'C')">C. Chromosphere</li>
+        <li onclick="check(this, 'D')">D. Core</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>73. Which dynamic institutional layout replaces the legacy structural planning commission framework from 2015 onwards?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Finance Commission</li>
+        <li onclick="check(this, 'B')">B. NITI Aayog</li>
+        <li onclick="check(this, 'C')">C. National Development Council</li>
+        <li onclick="check(this, 'D')">D. Enforcement Directorate</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>74. Who was the dedicated dynamic editor behind the historical publication layout of the "Harijan" weekly journal setup?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. B. R. Ambedkar</li>
+        <li onclick="check(this, 'B')">B. Jyotirao Phule</li>
+        <li onclick="check(this, 'C')">C. Jawaharlal Nehru</li>
+        <li onclick="check(this, 'D')">D. Mahatma Gandhi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>75. What fundamental type of modern biological cell configuration lacks a well-defined structural nuclear membrane setup?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Prokaryotic Cell</li>
+        <li onclick="check(this, 'B')">B. Eukaryotic Cell</li>
+        <li onclick="check(this, 'C')">C. Animal Cell</li>
+        <li onclick="check(this, 'D')">D. Plant Cell</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>76. The historic "Treaty of Yandabo" signed in 1826 structuralized the end of which major high-altitude war framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. First Anglo-Maratha War</li>
+        <li onclick="check(this, 'B')">B. First Anglo-Sikh War</li>
+        <li onclick="check(this, 'C')">C. First Anglo-Burmese War</li>
+        <li onclick="check(this, 'D')">D. Anglo-Nepal War</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>77. What structural constitutional article permits the dynamic operation of a State Emergency (President's Rule)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 352</li>
+        <li onclick="check(this, 'B')">B. Article 356</li>
+        <li onclick="check(this, 'C')">C. Article 360</li>
+        <li onclick="check(this, 'D')">D. Article 368</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>78. Which dynamic physical property maps the structural dynamic opposition offered by a liquid to its internal layer flow configurations?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Surface Tension</li>
+        <li onclick="check(this, 'B')">B. Buoyancy</li>
+        <li onclick="check(this, 'C')">C. Elasticity</li>
+        <li onclick="check(this, 'D')">D. Viscosity</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>79. Which explicit regional folk art style layout configuration represents the core cultural identity of the Mithila region in Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Madhubani Painting</li>
+        <li onclick="check(this, 'B')">B. Manjusha Painting</li>
+        <li onclick="check(this, 'C')">C. Patna Qalam</li>
+        <li onclick="check(this, 'D')">D. Warli Art</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>80. The high-altitude strategic pass "Nathu La" is structurally positioned across which border state framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Arunachal Pradesh</li>
+        <li onclick="check(this, 'B')">B. Himachal Pradesh</li>
+        <li onclick="check(this, 'C')">C. Sikkim</li>
+        <li onclick="check(this, 'D')">D. Uttarakhand</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>81. Which dynamic sultan structuralized the permanent market dynamic control system during the medieval history period?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Iltutmish</li>
+        <li onclick="check(this, 'B')">B. Alauddin Khalji</li>
+        <li onclick="check(this, 'C')">C. Muhammad bin Tughlaq</li>
+        <li onclick="check(this, 'D')">D. Firoz Shah Tughlaq</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>82. What primary type of modern dynamic interaction is tracked under the standard structural economic index labeled "Gini Coefficient"?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Inflation rate dynamics</li>
+        <li onclick="check(this, 'B')">B. Unemployment distributions</li>
+        <li onclick="check(this, 'C')">C. National Debt scales</li>
+        <li onclick="check(this, 'D')">D. Income Inequality levels</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>83. What structural element configuration forms the core structural composition inside common dynamic cooking LPG cylinders?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Butane and Propane</li>
+        <li onclick="check(this, 'B')">B. Methane and Ethane</li>
+        <li onclick="check(this, 'C')">C. Hydrogen and Acetylene</li>
+        <li onclick="check(this, 'D')">D. Carbon Monoxide and Nitrogen</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>84. Which constitutional body layout monitors and manages the structural distribution scales of finances between the Union and the States?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. GST Council</li>
+        <li onclick="check(this, 'B')">B. Finance Ministry</li>
+        <li onclick="check(this, 'C')">C. Finance Commission</li>
+        <li onclick="check(this, 'D')">D. Comptroller and Auditor General</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>85. The historical ancient capital city layout of the Lichchhavi republic was situated at which location in Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pataliputra</li>
+        <li onclick="check(this, 'B')">B. Vaishali</li>
+        <li onclick="check(this, 'C')">C. Rajgriha</li>
+        <li onclick="check(this, 'D')">D. Champa</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>86. What fundamental dynamic physical phenomenon causes the appearance of optical mirages across hot structural desert landscapes?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Total Internal Reflection</li>
+        <li onclick="check(this, 'B')">B. Light Scatter layouts</li>
+        <li onclick="check(this, 'C')">C. Simple Interference</li>
+        <li onclick="check(this, 'D')">D. Polarisation parameters</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>87. Who was the structural designer behind the permanent operational foundation of the dynamic "Forward Bloc" party framework in 1939?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bhagat Singh</li>
+        <li onclick="check(this, 'B')">B. Chandrashekhar Azad</li>
+        <li onclick="check(this, 'C')">C. Lala Lajpat Rai</li>
+        <li onclick="check(this, 'D')">D. Subhas Chandra Bose</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>88. What primary biological category of dynamic micro-organisms causes the rapid spread of the Malaria disease model?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bacteria</li>
+        <li onclick="check(this, 'B')">B. Virus</li>
+        <li onclick="check(this, 'C')">C. Protozoa</li>
+        <li onclick="check(this, 'D')">D. Fungi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>89. The prominent thermal project facility setup known as "Barauni Thermal Power Station" is located in which district of Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Patna</li>
+        <li onclick="check(this, 'B')">B. Begusarai</li>
+        <li onclick="check(this, 'C')">C. Bhagalpur</li>
+        <li onclick="check(this, 'D')">D. Muzaffarpur</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>90. Which constitutional dynamic tool can be configurationally used by the high-altitude Judiciary to liberate an illegally detained human individual?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Habeas Corpus</li>
+        <li onclick="check(this, 'B')">B. Mandamus</li>
+        <li onclick="check(this, 'C')">C. Quo Warranto</li>
+        <li onclick="check(this, 'D')">D. Certiorari</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>91. What specific historical site configuration tracks the launch location of the historical dynamic Indigo Revolt (1859)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Champaran, Bihar</li>
+        <li onclick="check(this, 'B')">B. Kheda, Gujarat</li>
+        <li onclick="check(this, 'C')">C. Bardoli, Gujarat</li>
+        <li onclick="check(this, 'D')">D. Nadia, West Bengal</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>92. What basic biological component composition acts as the primary structural unit layout inside common modern fingernails?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Melanin</li>
+        <li onclick="check(this, 'B')">B. Collagen</li>
+        <li onclick="check(this, 'C')">C. Keratin</li>
+        <li onclick="check(this, 'D')">D. Fibroin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>93. The high-altitude dynamic mountain range layout known as "Rohtas Plateau" configuration contains rich mineral store deposits of what item?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Limestone</li>
+        <li onclick="check(this, 'B')">B. Copper</li>
+        <li onclick="check(this, 'C')">C. Gold</li>
+        <li onclick="check(this, 'D')">D. Iron Ore</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>94. Which regulatory framework act initiated the first absolute base configuration setup for the Supreme Court at Calcutta during the British administration?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pitts India Act 1784</li>
+        <li onclick="check(this, 'B')">B. Regulating Act 1773</li>
+        <li onclick="check(this, 'C')">C. Charter Act 1813</li>
+        <li onclick="check(this, 'D')">D. Charter Act 1833</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>95. What structural dynamic planet configuration setup exhibits the highest dynamic rotational velocity property around its own operational axis lines?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Earth</li>
+        <li onclick="check(this, 'B')">B. Venus</li>
+        <li onclick="check(this, 'C')">C. Mars</li>
+        <li onclick="check(this, 'D')">D. Jupiter</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>96. The world-famous dynamic ancient architectural university site "Vikramashila University" was founded by which Pal ruler framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dharmapala</li>
+        <li onclick="check(this, 'B')">B. Gopala</li>
+        <li onclick="check(this, 'C')">C. Devapala</li>
+        <li onclick="check(this, 'D')">D. Mahipala</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>97. What precise structural physical law states that dynamic pressure inside an enclosed fluid system spreads equally across all directional bounds?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Archimedes Principle</li>
+        <li onclick="check(this, 'B')">B. Boyles Law</li>
+        <li onclick="check(this, 'C')">C. Pascals Law</li>
+        <li onclick="check(this, 'D')">D. Hookes Law</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>98. Which structural organ configuration within the human digestive channel setup tracks the final absorption layout of liquid water items?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Small Intestine</li>
+        <li onclick="check(this, 'B')">B. Large Intestine</li>
+        <li onclick="check(this, 'C')">C. Stomach</li>
+        <li onclick="check(this, 'D')">D. Esophagus</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>99. The high-altitude structural dynamic "Kaimur Wildlife Sanctuary" configuration layout is situated across which physical area of Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kaimur and Rohtas Districts</li>
+        <li onclick="check(this, 'B')">B. West Champaran District</li>
+        <li onclick="check(this, 'C')">C. Nalanda District</li>
+        <li onclick="check(this, 'D')">D. Munger District</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>100. Which constitutional dynamic article outlines the primary setup layout configurations for the complete management of the Comptroller and Auditor General (CAG) of India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 110</li>
+        <li onclick="check(this, 'B')">B. Article 280</li>
+        <li onclick="check(this, 'C')">C. Article 148</li>
+        <li onclick="check(this, 'D')">D. Article 324</li>
+    </ul>
+</div>
+       
+
+        
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

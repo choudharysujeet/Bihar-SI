@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 2 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+     
+        <div class="question" data-answer="A">
+    <p>101. Who was the first 'Lokayukta' of India state-wise, established in 1971?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Maharashtra</li>
+        <li onclick="check(this, 'B')">B. Bihar</li>
+        <li onclick="check(this, 'C')">C. Rajasthan</li>
+        <li onclick="check(this, 'D')">D. Uttar Pradesh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>102. Which layer of the atmosphere contains the ozone layer that protects Earth from harmful ultraviolet radiation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Troposphere</li>
+        <li onclick="check(this, 'B')">B. Mesosphere</li>
+        <li onclick="check(this, 'C')">C. Stratosphere</li>
+        <li onclick="check(this, 'D')">D. Thermosphere</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>103. In the context of medieval Indian history, what does the term 'Jizya' refer to?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. A tax on agricultural produce</li>
+        <li onclick="check(this, 'B')">B. A religious tax levied on non-Muslim subjects</li>
+        <li onclick="check(this, 'C')">C. A trade duty on imported goods</li>
+        <li onclick="check(this, 'D')">D. Military land grant</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>104. Which of the following cell organelles is known as the "Suicide Bag" of the cell?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lysosome</li>
+        <li onclick="check(this, 'B')">B. Ribosome</li>
+        <li onclick="check(this, 'C')">C. Centrosome</li>
+        <li onclick="check(this, 'D')">D. Peroxisome</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>105. The famous 'Gayatri Mantra' is found in which ancient Indian text?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Samaveda</li>
+        <li onclick="check(this, 'B')">B. Upanishads</li>
+        <li onclick="check(this, 'C')">C. Yajurveda</li>
+        <li onclick="check(this, 'D')">D. Rigveda</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>106. What type of mirror is used by dentists to see a magnified image of a patient's teeth?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Concave mirror</li>
+        <li onclick="check(this, 'B')">B. Convex mirror</li>
+        <li onclick="check(this, 'C')">C. Plane mirror</li>
+        <li onclick="check(this, 'D')">D. Cylindrical mirror</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>107. Which schedule of the Indian Constitution contains provisions regarding the disqualification of members on the ground of defection (Anti-Defection Law)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Seventh Schedule</li>
+        <li onclick="check(this, 'B')">B. Eighth Schedule</li>
+        <li onclick="check(this, 'C')">C. Tenth Schedule</li>
+        <li onclick="check(this, 'D')">D. Twelfth Schedule</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>108. The 'Equator' does not pass through which of the following continents?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. South America</li>
+        <li onclick="check(this, 'B')">B. Europe</li>
+        <li onclick="check(this, 'C')">C. Africa</li>
+        <li onclick="check(this, 'D')">D. Asia</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>109. Which chemical compound is commonly known as 'Baking Soda'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sodium Bicarbonate</li>
+        <li onclick="check(this, 'B')">B. Sodium Carbonate</li>
+        <li onclick="check(this, 'C')">C. Calcium Carbonate</li>
+        <li onclick="check(this, 'D')">D. Sodium Hydroxide</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>110. Who was the first Governor-General of independent India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dr. Rajendra Prasad</li>
+        <li onclick="check(this, 'B')">B. C. Rajagopalachari</li>
+        <li onclick="check(this, 'C')">C. Lord Mountbatten</li>
+        <li onclick="check(this, 'D')">D. Jawaharlal Nehru</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>111. Inflation in an economy typically leads to which of the following outcomes?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Increase in the value of money</li>
+        <li onclick="check(this, 'B')">B. Decrease in the price of commodities</li>
+        <li onclick="check(this, 'C')">C. Universal growth in exports</li>
+        <li onclick="check(this, 'D')">D. Decrease in the purchasing power of money</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>112. Which blood group is universally known as the 'Universal Donor'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. O negative (O-)</li>
+        <li onclick="check(this, 'B')">B. AB positive (AB+)</li>
+        <li onclick="check(this, 'C')">C. O positive (O+)</li>
+        <li onclick="check(this, 'D')">D. A negative (A-)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>113. The standard international border line between India and China is known as the:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Radcliffe Line</li>
+        <li onclick="check(this, 'B')">B. McMahon Line</li>
+        <li onclick="check(this, 'C')">C. Durand Line</li>
+        <li onclick="check(this, 'D')">D. Palk Strait</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>114. Which battle fought in 1757 established British East India Company political supremacy in Bengal?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Battle of Buxar</li>
+        <li onclick="check(this, 'B')">B. Third Battle of Panipat</li>
+        <li onclick="check(this, 'C')">C. Battle of Plassey</li>
+        <li onclick="check(this, 'D')">D. Battle of Wandiwash</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>115. Which planet is closest in size and mass to Earth, making it frequently termed as 'Earth's Twin'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mars</li>
+        <li onclick="check(this, 'B')">B. Mercury</li>
+        <li onclick="check(this, 'C')">C. Neptune</li>
+        <li onclick="check(this, 'D')">D. Venus</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>116. The dynamic physical phenomenon of 'Total Internal Reflection' is the working concept behind which device?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Convex lenses</li>
+        <li onclick="check(this, 'B')">B. Optical Fiber cables</li>
+        <li onclick="check(this, 'C')">C. Astronomical refracting telescope</li>
+        <li onclick="check(this, 'D')">D. Simple microscope</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>117. Under the framework of the Indian Constitution, who has the executive power to declare a financial emergency?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The President of India</li>
+        <li onclick="check(this, 'B')">B. The Prime Minister</li>
+        <li onclick="check(this, 'C')">C. The Union Finance Minister</li>
+        <li onclick="check(this, 'D')">D. The Governor of RBI</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>118. Deficiency of which of the following vitamins causes prolonged blood clotting time and structural hemorrhages?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vitamin K</li>
+        <li onclick="check(this, 'B')">B. Vitamin C</li>
+        <li onclick="check(this, 'C')">C. Vitamin A</li>
+        <li onclick="check(this, 'D')">D. Vitamin E</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>119. Who was the founder of the prominent regional Satavahana Empire in ancient southern India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gautamiputra Satakarni</li>
+        <li onclick="check(this, 'B')">B. Hala</li>
+        <li onclick="check(this, 'C')">C. Simuka</li>
+        <li onclick="check(this, 'D')">D. Pulamavi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>120. The deepest oceanic trench on Earth, the 'Mariana Trench', is located in which ocean?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Atlantic Ocean</li>
+        <li onclick="check(this, 'B')">B. Pacific Ocean</li>
+        <li onclick="check(this, 'C')">C. Indian Ocean</li>
+        <li onclick="check(this, 'D')">D. Arctic Ocean</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>121. In an ecosystem, which organisms occupy the highest trophic level by feeding on decaying organic matter?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Primary Producers</li>
+        <li onclick="check(this, 'B')">B. Herbivores</li>
+        <li onclick="check(this, 'C')">C. Carnivores</li>
+        <li onclick="check(this, 'D')">D. Decomposers / Detritivores</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>122. Which Constitutional Amendment Act lowered the voting age in India from 21 to 18 years?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 61st Amendment Act</li>
+        <li onclick="check(this, 'B')">B. 42nd Amendment Act</li>
+        <li onclick="check(this, 'C')">C. 44th Amendment Act</li>
+        <li onclick="check(this, 'D')">D. 73rd Amendment Act</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>123. Sound waves cannot travel through which of the following mediums?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vacuum</li>
+        <li onclick="check(this, 'B')">B. Water</li>
+        <li onclick="check(this, 'C')">C. Steel rod</li>
+        <li onclick="check(this, 'D')">D. Nitrogen gas</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>124. Who was the final formal ruler of the prominent Mughal Empire in India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Aurangzeb</li>
+        <li onclick="check(this, 'B')">B. Shah Alam II</li>
+        <li onclick="check(this, 'C')">C. Bahadur Shah Zafar</li>
+        <li onclick="check(this, 'D')">D. Bahadur Shah I</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>125. Which parameter represents the value of domestic goods output inside an economy minus environmental capital asset degradation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Nominal GDP</li>
+        <li onclick="check(this, 'B')">B. Green GDP</li>
+        <li onclick="check(this, 'C')">C. Net National Product</li>
+        <li onclick="check(this, 'D')">D. Real Gross Output</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>126. What structural acid is naturally found inside the sting of an ant, causing irritation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Citric Acid</li>
+        <li onclick="check(this, 'B')">B. Tartaric Acid</li>
+        <li onclick="check(this, 'C')">C. Formic Acid (Methanoic Acid)</li>
+        <li onclick="check(this, 'D')">D. Acetic Acid</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>127. The famous 'Sardar Sarovar Dam' is constructed across which major peninsular Indian river?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tapti</li>
+        <li onclick="check(this, 'B')">B. Narmada</li>
+        <li onclick="check(this, 'C')">C. Godavari</li>
+        <li onclick="check(this, 'D')">D. Krishna</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>128. Who chaired the landmark drafting committee of the Indian Constitution?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dr. B.R. Ambedkar</li>
+        <li onclick="check(this, 'B')">B. Dr. Rajendra Prasad</li>
+        <li onclick="check(this, 'C')">C. Jawaharlal Nehru</li>
+        <li onclick="check(this, 'D')">D. Sardar Vallabhbhai Patel</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>129. Which plant hormone is predominantly responsible for fruit ripening processes?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Auxin</li>
+        <li onclick="check(this, 'B')">B. Gibberellin</li>
+        <li onclick="check(this, 'C')">C. Cytokinin</li>
+        <li onclick="check(this, 'D')">D. Ethylene</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>130. The traditional concept of 'Giffen goods' defines commodities that structurally violate which law?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Law of Diminishing returns</li>
+        <li onclick="check(this, 'B')">B. Law of Demand</li>
+        <li onclick="check(this, 'C')">C. Law of Supply</li>
+        <li onclick="check(this, 'D')">D. Engel's Law</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>131. Which city hosted the first official Modern Olympic Games in the year 1896?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Paris</li>
+        <li onclick="check(this, 'B')">B. London</li>
+        <li onclick="check(this, 'C')">C. Athens</li>
+        <li onclick="check(this, 'D')">D. Berlin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>132. The ancient script 'Kharosthi' used in some Ashokan inscriptions was written in which layout style?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. From right to left</li>
+        <li onclick="check(this, 'B')">B. From left to right</li>
+        <li onclick="check(this, 'C')">C. Top to bottom</li>
+        <li onclick="check(this, 'D')">D. Boustrephedon</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>133. What is the main structural constituent of natural gas?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Methane</li>
+        <li onclick="check(this, 'B')">B. Butane</li>
+        <li onclick="check(this, 'C')">C. Propane</li>
+        <li onclick="check(this, 'D')">D. Ethane</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>134. Which constitutional writ is issued by a higher court to command a public authority to perform a mandatory legal duty?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Habeas Corpus</li>
+        <li onclick="check(this, 'B')">B. Quo Warranto</li>
+        <li onclick="check(this, 'C')">C. Mandamus</li>
+        <li onclick="check(this, 'D')">D. Certiorari</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>135. The fundamental primary site of nutrient absorption inside the human digestive tract system is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Stomach</li>
+        <li onclick="check(this, 'B')">B. Large Intestine</li>
+        <li onclick="check(this, 'C')">C. Esophagus</li>
+        <li onclick="check(this, 'D')">D. Small Intestine</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>136. Which high mountain pass connects Srinagar with Leh?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Shipki La</li>
+        <li onclick="check(this, 'B')">B. Zoji La</li>
+        <li onclick="check(this, 'C')">C. Nathu La</li>
+        <li onclick="check(this, 'D')">D. Rohtang Pass</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>137. Who composed the legendary historical biography 'Harshacharita', chronicling King Harshavardhana's reign?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Harisena</li>
+        <li onclick="check(this, 'B')">B. Banabhatta</li>
+        <li onclick="check(this, 'C')">C. Kalhana</li>
+        <li onclick="check(this, 'D')">D. Ravikirti</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>138. An instrument used to measure the specific relative density or purity of milk is called a:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lactometer</li>
+        <li onclick="check(this, 'B')">B. Hydrometer</li>
+        <li onclick="check(this, 'C')">C. Barometer</li>
+        <li onclick="check(this, 'D')">D. Thermometer</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>139. Which of the following is an example of a direct tax collected by the central government in India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Goods and Services Tax (GST)</li>
+        <li onclick="check(this, 'B')">B. Customs Duty</li>
+        <li onclick="check(this, 'C')">C. Corporate Income Tax</li>
+        <li onclick="check(this, 'D')">D. Central Excise</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>140. The iconic 'Buldana district's Lonar Lake' in Maharashtra was formed by which geologic mechanism?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Volcanic eruption subsidence</li>
+        <li onclick="check(this, 'B')">B. Meteorite impact</li>
+        <li onclick="check(this, 'C')">C. Glacial erosion</li>
+        <li onclick="check(this, 'D')">D. Tectonic faulting</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>141. Who holds the ultimate constitutional designation of Supreme Commander of the Defense Forces in India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The Prime Minister of India</li>
+        <li onclick="check(this, 'B')">B. The Chief of Defence Staff</li>
+        <li onclick="check(this, 'C')">C. The Union Defence Minister</li>
+        <li onclick="check(this, 'D')">D. The President of India</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>142. Minamata disease is a clinical neurological syndrome caused by severe chronic poisoning from which heavy metal?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mercury</li>
+        <li onclick="check(this, 'B')">B. Lead</li>
+        <li onclick="check(this, 'C')">C. Cadmium</li>
+        <li onclick="check(this, 'D')">D. Arsenic</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>143. Which viceroy of India announced the formal structural devolution policy of financial resources to provinces in 1870, laying early frameworks for local bodies?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord Lytton</li>
+        <li onclick="check(this, 'B')">B. Lord Ripon</li>
+        <li onclick="check(this, 'C')">C. Lord Mayo</li>
+        <li onclick="check(this, 'D')">D. Lord Dufferin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>144. The fundamental constant velocity of light in a perfect vacuum medium is approximately:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 3 &times; 10<sup>5</sup> m/s</li>
+        <li onclick="check(this, 'B')">B. 3 &times; 10<sup>8</sup> m/s</li>
+        <li onclick="check(this, 'C')">C. 3 &times; 10<sup>10</sup> m/s</li>
+        <li onclick="check(this, 'D')">D. 1.5 &times; 10<sup>8</sup> m/s</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>145. Under the provisions of the Indian Constitution, the functional salaries and structural emoluments of Supreme Court Judges are charged upon:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The Consolidated Fund of India</li>
+        <li onclick="check(this, 'B')">B. The Contingency Fund of India</li>
+        <li onclick="check(this, 'C')">C. Public Accounts of India</li>
+        <li onclick="check(this, 'D')">D. Annual Parliamentary Grants</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>146. Which prominent layer of the internal structure of the Earth lies directly between the crust and the core?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lithosphere</li>
+        <li onclick="check(this, 'B')">B. Inner Core</li>
+        <li onclick="check(this, 'C')">C. Mantle</li>
+        <li onclick="check(this, 'D')">D. Asthenosphere</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>147. Which specialized physiological gland acts as both an exocrine and an endocrine gland inside the human body?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pituitary Gland</li>
+        <li onclick="check(this, 'B')">B. Pancreas</li>
+        <li onclick="check(this, 'C')">C. Thyroid Gland</li>
+        <li onclick="check(this, 'D')">D. Adrenal Gland</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>148. The famous national motto of India, 'Satyamev Jayate', inscribed below the institutional Lion Capital, is extracted from:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mundaka Upanishad</li>
+        <li onclick="check(this, 'B')">B. Katha Upanishad</li>
+        <li onclick="check(this, 'C')">C. Chandogya Upanishad</li>
+        <li onclick="check(this, 'D')">D. Aitareya Upanishad</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>149. The dynamic property of a fluid that provides structural internal resistance to its flow is defined as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Surface Tension</li>
+        <li onclick="check(this, 'B')">B. Buoyancy</li>
+        <li onclick="check(this, 'C')">C. Viscosity</li>
+        <li onclick="check(this, 'D')">D. Capillarity</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>150. In macroeconomic metrics, the core baseline structural definition of 'M1' narrow money includes:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Currency with public + post office savings</li>
+        <li onclick="check(this, 'B')">B. Total time deposits of commercial banks</li>
+        <li onclick="check(this, 'C')">C. Total assets with national financial institutions</li>
+        <li onclick="check(this, 'D')">D. Currency with public + Demand deposits with banks + Other deposits with RBI</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>151. Which specialized dynamic network structure connects bone explicitly to muscle in human anatomical systems?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ligaments</li>
+        <li onclick="check(this, 'B')">B. Tendons</li>
+        <li onclick="check(this, 'C')">C. Cartilage</li>
+        <li onclick="check(this, 'D')">D. Adipose tissue</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>152. In which historical session did the Indian National Congress officially pass the famous 'Purna Swaraj' (Complete Independence) resolution?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1929 Lahore Session</li>
+        <li onclick="check(this, 'B')">B. 1920 Calcutta Session</li>
+        <li onclick="check(this, 'C')">C. 1931 Karachi Session</li>
+        <li onclick="check(this, 'D')">D. 1924 Belgaum Session</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>153. The dynamic chemical formulation commonly called 'Plaster of Paris' is structurally derived from heating which mineral?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Calcite</li>
+        <li onclick="check(this, 'B')">B. Fluorite</li>
+        <li onclick="check(this, 'C')">C. Gypsum</li>
+        <li onclick="check(this, 'D')">D. Talc</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>154. Under the parameters of Article 72, who has the sovereign legal jurisdiction to grant absolute pardons or commute death sentences?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chief Justice of India</li>
+        <li onclick="check(this, 'B')">B. The President of India</li>
+        <li onclick="check(this, 'C')">C. Governor of the state</li>
+        <li onclick="check(this, 'D')">D. Union Law Minister</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>155. Which of the following major global warm ocean currents flows along the eastern coast of North America?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Canary Current</li>
+        <li onclick="check(this, 'B')">B. Labrador Current</li>
+        <li onclick="check(this, 'C')">C. Peru Current</li>
+        <li onclick="check(this, 'D')">D. Gulf Stream</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>156. In the periodic table, elements that occupy the structural 'Group 18' vertical columns are systematically classified as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Noble Gases</li>
+        <li onclick="check(this, 'B')">B. Halogens</li>
+        <li onclick="check(this, 'C')">C. Alkali Metals</li>
+        <li onclick="check(this, 'D')">D. Alkaline Earth Metals</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>157. Which environmental convention focuses directly on the control and regulation of transboundary movements of hazardous waste materials?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kyoto Protocol</li>
+        <li onclick="check(this, 'B')">B. Ramsar Convention</li>
+        <li onclick="check(this, 'C')">C. Basel Convention</li>
+        <li onclick="check(this, 'D')">D. Vienna Convention</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>158. The first census of India was initiated under Lord Mayo's administration in 1872, but the first synchronous census was conducted in which year?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1875</li>
+        <li onclick="check(this, 'B')">B. 1881</li>
+        <li onclick="check(this, 'C')">C. 1891</li>
+        <li onclick="check(this, 'D')">D. 1901</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>159. What standard biological vector organism transmits the protozoan parasite causing Malaria to human subjects?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Aedes aegypti mosquito</li>
+        <li onclick="check(this, 'B')">B. Culex mosquito</li>
+        <li onclick="check(this, 'C')">C. Female Anopheles mosquito</li>
+        <li onclick="check(this, 'D')">D. Tsetse fly</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>160. According to Ohm's Law, if the temperature conditions are held strictly uniform, electrical current is directly proportional to:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Potential Difference (Voltage)</li>
+        <li onclick="check(this, 'B')">B. Resistance</li>
+        <li onclick="check(this, 'C')">C. Material thickness</li>
+        <li onclick="check(this, 'D')">D. Length of conductor</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>161. The standard dynamic legislative term of office for an individual elected to the Rajya Sabha is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 5 years</li>
+        <li onclick="check(this, 'B')">B. 6 years</li>
+        <li onclick="check(this, 'C')">C. 4 years</li>
+        <li onclick="check(this, 'D')">D. Permanent without term limits</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>162. Which geographical pass links the Indian state of Sikkim with Tibet Autonomous Region of China?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bara-lacha La</li>
+        <li onclick="check(this, 'B')">B. Bomdi La</li>
+        <li onclick="check(this, 'C')">C. Nathu La</li>
+        <li onclick="check(this, 'D')">D. Lipulekh Pass</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>163. Who was the editor and pioneer behind the historical nationalist weekly publication named 'Jugantar' inside Bengal?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Barindra Kumar Ghosh (with Bhupendranath Dutt)</li>
+        <li onclick="check(this, 'B')">B. Bipin Chandra Pal</li>
+        <li onclick="check(this, 'C')">C. Aurobindo Ghose</li>
+        <li onclick="check(this, 'D')">D. Surendranath Banerjee</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>164. What chemical element possesses the highest known electrical conductivity structural specification at standard room temperature?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Copper</li>
+        <li onclick="check(this, 'B')">B. Gold</li>
+        <li onclick="check(this, 'C')">C. Aluminum</li>
+        <li onclick="check(this, 'D')">D. Silver</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>165. The regulatory conceptual framework of 'Laffer Curve' shows a mathematical correlation directly between:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Income disparity and capital development</li>
+        <li onclick="check(this, 'B')">B. Tax rates and aggregate tax revenue collected</li>
+        <li onclick="check(this, 'C')">C. Inflation and structural unemployment</li>
+        <li onclick="check(this, 'D')">D. Supply volumes and marginal utilities</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>166. Which cellular structure controls the passage of substances into and out of eukaryotic cells, acting as a selectively permeable barrier?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tonoplast</li>
+        <li onclick="check(this, 'B')">B. Nuclear Envelope</li>
+        <li onclick="check(this, 'C')">C. Plasma Membrane</li>
+        <li onclick="check(this, 'D')">D. Cell Wall</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>167. The critical historic 'Poona Pact' signed in September 1932 was an agreement directly between Mahatma Gandhi and:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dr. B.R. Ambedkar</li>
+        <li onclick="check(this, 'B')">B. Muhammad Ali Jinnah</li>
+        <li onclick="check(this, 'C')">C. Lord Willingdon</li>
+        <li onclick="check(this, 'D')">D. Subhas Chandra Bose</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>168. Which functional article inside the Indian Constitution guarantees protection against arrest and detention in certain cases?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 22</li>
+        <li onclick="check(this, 'B')">B. Article 20</li>
+        <li onclick="check(this, 'C')">C. Article 19</li>
+        <li onclick="check(this, 'D')">D. Article 25</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>169. What is the fundamental functional unit of the human excretory organ system responsible for filtering blood?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Neuron</li>
+        <li onclick="check(this, 'B')">B. Alveolus</li>
+        <li onclick="check(this, 'C')">C. Hepatic cell</li>
+        <li onclick="check(this, 'D')">D. Nephron</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>170. Which of the following spatial planets exhibits a unique structural retrograde axial rotation from East to West?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mars</li>
+        <li onclick="check(this, 'B')">B. Venus</li>
+        <li onclick="check(this, 'C')">C. Jupiter</li>
+        <li onclick="check(this, 'D')">D. Mercury</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>171. The historic 'Ghadar Party' established to overthrow British colonial control in India was founded in 1913 in which global city?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Berlin</li>
+        <li onclick="check(this, 'B')">B. Tokyo</li>
+        <li onclick="check(this, 'C')">C. San Francisco</li>
+        <li onclick="check(this, 'D')">D. London</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>172. When an incident ray of light enters a denser transparent optical medium, it exhibits which refractive behavior?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bends away from the normal line</li>
+        <li onclick="check(this, 'B')">B. Passes straight through completely undeflected</li>
+        <li onclick="check(this, 'C')">C. Bends towards the normal line</li>
+        <li onclick="check(this, 'D')">D. Reflects back perfectly onto its source axis</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>173. The critical financial parameter termed 'Fiscal Deficit' is explicitly defined as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Total expenditure minus (Total revenue receipts + non-debt capital receipts)</li>
+        <li onclick="check(this, 'B')">B. Revenue expenditure minus revenue receipts</li>
+        <li onclick="check(this, 'C')">C. Total borrowings minus interest payments</li>
+        <li onclick="check(this, 'D')">D. Capital expenditure alone</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>174. Which of the following is the largest gland found inside the anatomical system of the human body?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Thyroid</li>
+        <li onclick="check(this, 'B')">B. Liver</li>
+        <li onclick="check(this, 'C')">C. Pancreas</li>
+        <li onclick="check(this, 'D')">D. Pituitary</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>175. The specific legislative resolution to set up the Panchayati Raj framework as a 3-tier decentralized system was first recommended by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ashok Mehta Committee</li>
+        <li onclick="check(this, 'B')">B. Sarkaria Commission</li>
+        <li onclick="check(this, 'C')">C. L.M. Singhvi Committee</li>
+        <li onclick="check(this, 'D')">D. Balwant Rai Mehta Committee</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>176. Which physical concept states that the upward buoyant force exerted on a body immersed in fluid is equal to the weight of fluid displaced?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Archimedes' Principle</li>
+        <li onclick="check(this, 'B')">B. Pascal's Law</li>
+        <li onclick="check(this, 'C')">C. Bernoulli's Principle</li>
+        <li onclick="check(this, 'D')">D. Hooke's Law</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>177. The historic city of Fatehpur Sikri was built during the late 16th century by which Mughal emperor?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Babur</li>
+        <li onclick="check(this, 'B')">B. Akbar</li>
+        <li onclick="check(this, 'C')">C. Shah Jahan</li>
+        <li onclick="check(this, 'D')">D. Jahangir</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>178. What chemical compound is the active element used as a baseline material inside the composition of common bleaching powder?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Calcium Carbonate</li>
+        <li onclick="check(this, 'B')">B. Calcium Hydroxide</li>
+        <li onclick="check(this, 'C')">C. Calcium Oxychloride</li>
+        <li onclick="check(this, 'D')">D. Sodium Chloride</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>179. The vast 'Deccan Trap' geological landscape formation across peninsular India consists primarily of which rock variety?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Basaltic Igneous rock</li>
+        <li onclick="check(this, 'B')">B. Granitic Metamorphic mass</li>
+        <li onclick="check(this, 'C')">C. Sandstone Sedimentary layers</li>
+        <li onclick="check(this, 'D')">D. Limestone deposit</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>180. Which article inside the Indian Constitution authorizes the Supreme Court to issue specific writs for enforcement of Fundamental Rights?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 226</li>
+        <li onclick="check(this, 'B')">B. Article 14</li>
+        <li onclick="check(this, 'C')">C. Article 136</li>
+        <li onclick="check(this, 'D')">D. Article 32</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>181. What functional biological enzyme inside human saliva starts the early chemical breakdown of complex dietary starches?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pepsin</li>
+        <li onclick="check(this, 'B')">B. Salivary Amylase (Ptyalin)</li>
+        <li onclick="check(this, 'C')">C. Trypsin</li>
+        <li onclick="check(this, 'D')">D. Lipase</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>182. The historic execution of Guru Tegh Bahadur, the ninth Sikh Guru, was ordered by which Mughal Emperor?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Aurangzeb</li>
+        <li onclick="check(this, 'B')">B. Jahangir</li>
+        <li onclick="check(this, 'C')">C. Shah Jahan</li>
+        <li onclick="check(this, 'D')">D. Akbar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>183. The dynamic climate mechanism 'El Niño' is structurally characterized by the periodic warming of surface waters in which ocean zone?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Northern Indian Ocean</li>
+        <li onclick="check(this, 'B')">B. Southern Atlantic Ocean</li>
+        <li onclick="check(this, 'C')">C. Central and Eastern Tropical Pacific Ocean</li>
+        <li onclick="check(this, 'D')">D. Arctic Circle basin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>184. What physical phenomenon causes the split of a beam of composite white light into its component colors when passing through a prism?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Internal Reflection</li>
+        <li onclick="check(this, 'B')">B. Polarization</li>
+        <li onclick="check(this, 'C')">C. Dispersion</li>
+        <li onclick="check(this, 'D')">D. Diffraction</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>185. In the framework of Indian governance, the standard constitutional oath of office to a High Court Judge is administered by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The Chief Justice of India</li>
+        <li onclick="check(this, 'B')">B. The Governor of the respective State</li>
+        <li onclick="check(this, 'C')">C. The President of India</li>
+        <li onclick="check(this, 'D')">D. The Union Law Minister</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>186. The essential primary functional structural base of 'Chitin' found in fungal cell walls belongs to which biological class?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Carbohydrates</li>
+        <li onclick="check(this, 'B')">B. Proteins</li>
+        <li onclick="check(this, 'C')">C. Lipids</li>
+        <li onclick="check(this, 'D')">D. Nucleic Acids</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>187. Which structural ancient administrative office under the Mauryan Empire functioned explicitly as the Chief Collector of Revenue?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sannidhata</li>
+        <li onclick="check(this, 'B')">B. Samaharta</li>
+        <li onclick="check(this, 'C')">C. Karmantika</li>
+        <li onclick="check(this, 'D')">D. Antapala</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>188. Which atmospheric layer reflects radio transmission waves back onto the surface, assisting global long-distance communications?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Troposphere</li>
+        <li onclick="check(this, 'B')">B. Stratosphere</li>
+        <li onclick="check(this, 'C')">C. Mesosphere</li>
+        <li onclick="check(this, 'D')">D. Ionosphere (part of Thermosphere)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>189. What specific structural process converts atmospheric nitrogen directly into ammoniacal forms by specialized soil microorganisms?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Nitrification</li>
+        <li onclick="check(this, 'B')">B. Denitrification</li>
+        <li onclick="check(this, 'C')">C. Nitrogen Fixation</li>
+        <li onclick="check(this, 'D')">D. Ammonification</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>190. Under the current structural parameters of the Indian Constitution, the right to property is classified as a:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Legal Right (Article 300A)</li>
+        <li onclick="check(this, 'B')">B. Fundamental Right</li>
+        <li onclick="check(this, 'C')">C. Natural Right</li>
+        <li onclick="check(this, 'D')">D. Directive Principle</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>191. The dynamic chemical reaction mechanism that takes place when iron rusts is fundamentally characterized as an:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Endothermic structural reduction</li>
+        <li onclick="check(this, 'B')">B. Oxidation reaction</li>
+        <li onclick="check(this, 'C')">C. Displacement neutralization</li>
+        <li onclick="check(this, 'D')">D. Sublimation phase transformation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>192. Which mountain chain acts as a continuous high geographic barrier dividing European territory from Asia?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The Andes</li>
+        <li onclick="check(this, 'B')">B. The Rockies</li>
+        <li onclick="check(this, 'C')">C. Ural Mountains</li>
+        <li onclick="check(this, 'D')">D. Atlas Mountains</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>193. The historical text 'Kitab-ul-Hind', providing deep insights into 11th-century Indian civilization, was written by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ibn Battuta</li>
+        <li onclick="check(this, 'B')">B. Firdausi</li>
+        <li onclick="check(this, 'C')">C. Amir Khusrau</li>
+        <li onclick="check(this, 'D')">D. Al-Biruni</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>194. What specific type of wave motion defines electromagnetic waves, including light waves propagating through space?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Transverse waves</li>
+        <li onclick="check(this, 'B')">B. Longitudinal waves</li>
+        <li onclick="check(this, 'C')">C. Mechanical acoustic waves</li>
+        <li onclick="check(this, 'D')">D. Torsional waves</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>195. The dynamic structural framework of 'GNP' (Gross National Product) is evaluated mathematically as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. GDP minus depreciation charges</li>
+        <li onclick="check(this, 'B')">B. GDP + Net Factor Income from Abroad</li>
+        <li onclick="check(this, 'C')">C. NNP minus indirect taxation margins</li>
+        <li onclick="check(this, 'D')">D. Total domestic gross output value</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>196. Which organ inside the human body is primarily responsible for systemic detoxification and the production of bile fluid?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gallbladder</li>
+        <li onclick="check(this, 'B')">B. Kidneys</li>
+        <li onclick="check(this, 'C')">C. Liver</li>
+        <li onclick="check(this, 'D')">D. Spleen</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>197. The historic 'Treaty of Seringapatam' was signed following the end of which historical conflict?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. First Anglo-Maratha War</li>
+        <li onclick="check(this, 'B')">B. Second Anglo-Mysore War</li>
+        <li onclick="check(this, 'C')">C. Battle of Buxar</li>
+        <li onclick="check(this, 'D')">D. Third Anglo-Mysore War</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>198. Which structural article inside the Indian Constitution defines the composition and framework of the Finance Commission?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 280</li>
+        <li onclick="check(this, 'B')">B. Article 312</li>
+        <li onclick="check(this, 'C')">C. Article 360</li>
+        <li onclick="check(this, 'D')">D. Article 263</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>199. What specialized dynamic biological mechanism prevents the backward flow of blood inside human veins?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. High hydrostatic pressure alone</li>
+        <li onclick="check(this, 'B')">B. Presence of internal one-way valves</li>
+        <li onclick="check(this, 'C')">C. Thick muscular walls</li>
+        <li onclick="check(this, 'D')">D. Continuous capillary action pull</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>200. The iconic 'Grand Canyon' inside the United States was carved over geological eras by the erosional force of which river?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mississippi River</li>
+        <li onclick="check(this, 'B')">B. Missouri River</li>
+        <li onclick="check(this, 'C')">C. Colorado River</li>
+        <li onclick="check(this, 'D')">D. Columbia River</li>
+    </ul>
+</div>
+       
+
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

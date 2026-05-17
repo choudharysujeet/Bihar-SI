@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 15 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+       
+       <div class="question" data-answer="A">
+    <p>101. If the cost price of 15 articles is equal to the selling price of 12 articles, find the profit percentage.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 25%</li>
+        <li onclick="check(this, 'B')">B. 20%</li>
+        <li onclick="check(this, 'C')">C. 30%</li>
+        <li onclick="check(this, 'D')">D. 16.67%</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>102. Select the option that is related to the third term in the same way as the second term is related to the first term:<br><b>BDAC : FHEG :: NPMO : ?</b></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A">A. RTQS</li>
+        <li onclick="check(this, 'B')">B. TRQS</li>
+        <li onclick="check(this, 'C')">C. RTVU</li>
+        <li onclick="check(this, 'D')">D. QSUR</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>103. Which scheduling algorithm may suffer from the convoy effect, where short processes wait for one long process to get off the CPU?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Round Robin</li>
+        <li onclick="check(this, 'B')">B. Shortest Job First (SJF)</li>
+        <li onclick="check(this, 'C')">C. Priority Scheduling</li>
+        <li onclick="check(this, 'D')">D. First-Come, First-Served (FCFS)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>104. Which of the following elements has the highest electron affinity in the periodic table?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Fluorine</li>
+        <li onclick="check(this, 'B')">B. Chlorine</li>
+        <li onclick="check(this, 'C')">C. Bromine</li>
+        <li onclick="check(this, 'D')">D. Iodine</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>105. Under which system of land revenue introduced during British rule was the settlement made directly with the cultivators or peasants?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ryotwari System</li>
+        <li onclick="check(this, 'B')">B. Zamindari System</li>
+        <li onclick="check(this, 'C')">C. Mahalwari System</li>
+        <li onclick="check(this, 'D')">D. Permanent Settlement</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>106. In HTML5, which attribute is used to specify that an input field must be filled out before submitting the form?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. validate</li>
+        <li onclick="check(this, 'B')">B. placeholder</li>
+        <li onclick="check(this, 'C')">C. required</li>
+        <li onclick="check(this, 'D')">D. compulsory</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>107. A sum of money amounts to ₹6,500 in 3 years and to ₹7,500 in 5 years at simple interest. Find the principal sum.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. ₹4,500</li>
+        <li onclick="check(this, 'B')">B. ₹5,000</li>
+        <li onclick="check(this, 'C')">C. ₹5,500</li>
+        <li onclick="check(this, 'D')">D. ₹4,800</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>108. In a certain code language, if <b>ROSE</b> is coded as <b>6821</b> and <b>CHAIR</b> is coded as <b>73456</b>, how will <b>SEARCH</b> be coded in that language?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 214673</li>
+        <li onclick="check(this, 'B')">B. 213467</li>
+        <li onclick="check(this, 'C')">C. 214763</li>
+        <li onclick="check(this, 'D')">D. 124673</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>109. Which of the following dynamic memory allocation mechanisms tracks available free blocks using a pointer-linked structural system?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bitmaps</li>
+        <li onclick="check(this, 'B')">B. Paging registers</li>
+        <li onclick="check(this, 'C')">C. Buffers</li>
+        <li onclick="check(this, 'D')">D. Free Linked Lists</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>110. The mass of a body on Earth is 60 kg. What will be its mass on the surface of the Moon?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 10 kg</li>
+        <li onclick="check(this, 'B')">B. 60 kg</li>
+        <li onclick="check(this, 'C')">C. 360 kg</li>
+        <li onclick="check(this, 'D')">D. 0 kg</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>111. By which constitutional amendment act was the 'Right to Property' deleted from the list of Fundamental Rights?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 42nd Amendment Act</li>
+        <li onclick="check(this, 'B')">B. 86th Amendment Act</li>
+        <li onclick="check(this, 'C')">C. 44th Amendment Act</li>
+        <li onclick="check(this, 'D')">D. 52nd Amendment Act</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>112. Which built-in CSS property configuration controls how background images are sized inside containers?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. background-size</li>
+        <li onclick="check(this, 'B')">B. background-scale</li>
+        <li onclick="check(this, 'C')">C. image-rendering</li>
+        <li onclick="check(this, 'D')">D. background-clip</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>113. Find the least number which when divided by 12, 16, 18, and 30 leaves a remainder of 4 in each case.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 720</li>
+        <li onclick="check(this, 'B')">B. 724</li>
+        <li onclick="check(this, 'C')">C. 364</li>
+        <li onclick="check(this, 'D')">D. 1444</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>114. Find the missing term in the sequence: <br><b>3, 12, 27, 48, 75, ?</b></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 98</li>
+        <li onclick="check(this, 'B')">B. 105</li>
+        <li onclick="check(this, 'C')">C. 112</li>
+        <li onclick="check(this, 'D')">D. 108</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>115. Which system call is used in Unix-like operating systems to create a new child process that is an exact duplicate of the parent?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. fork()</li>
+        <li onclick="check(this, 'B')">B. exec()</li>
+        <li onclick="check(this, 'C')">C. spawn()</li>
+        <li onclick="check(this, 'D')">D. clone()</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>116. Deficiency of which of the following mineral ions causes Goitre disease in the human body?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Iron</li>
+        <li onclick="check(this, 'B')">B. Calcium</li>
+        <li onclick="check(this, 'C')">C. Iodine</li>
+        <li onclick="check(this, 'D')">D. Potassium</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>117. Who among the following was the political guru of Mahatma Gandhi?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bal Gangadhar Tilak</li>
+        <li onclick="check(this, 'B')">B. Dadabhai Naoroji</li>
+        <li onclick="check(this, 'C')">C. Chittaranjan Das</li>
+        <li onclick="check(this, 'D')">D. Gopal Krishna Gokhale</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>118. Which CSS flexbox property explicitly determines how extra space along the main axis is distributed among items?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. align-items</li>
+        <li onclick="check(this, 'B')">B. justify-content</li>
+        <li onclick="check(this, 'C')">C. flex-direction</li>
+        <li onclick="check(this, 'D')">D. align-content</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>119. A train 150 meters long passes a telegraph post in 12 seconds. Find the speed of the train in km/h.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 45 km/h</li>
+        <li onclick="check(this, 'B')">B. 50 km/h</li>
+        <li onclick="check(this, 'C')">C. 36 km/h</li>
+        <li onclick="check(this, 'D')">D. 60 km/h</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>120. If <b>A + B</b> means A is the brother of B; <b>A - B</b> means A is the sister of B; what does <b>P + Q - R</b> mean?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. P is the sister of R</li>
+        <li onclick="check(this, 'B')">B. R is the brother of P</li>
+        <li onclick="check(this, 'C')">C. P is the brother of R</li>
+        <li onclick="check(this, 'D')">D. Q is the brother of P</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>121. What state of deadlock handling completely ignores the system problem under the premise that occurrences are rare?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ostrich Algorithm</li>
+        <li onclick="check(this, 'B')">B. Banker's Algorithm</li>
+        <li onclick="check(this, 'C')">C. Wait-For Graph Extraction</li>
+        <li onclick="check(this, 'D')">D. Resource Preemption</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>122. Which gas is produced when zinc granules react with dilute sulphuric acid?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Oxygen</li>
+        <li onclick="check(this, 'B')">B. Sulphur Dioxide</li>
+        <li onclick="check(this, 'C')">C. Hydrogen Sulphide</li>
+        <li onclick="check(this, 'D')">D. Hydrogen Gas</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>123. The dynamic multi-purpose river valley development network "Hirakud Dam" is built across which river?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Krishna</li>
+        <li onclick="check(this, 'B')">B. Mahanadi</li>
+        <li onclick="check(this, 'C')">C. Godavari</li>
+        <li onclick="check(this, 'D')">D. Cauvery</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>124. Which keyword inside JavaScript block definitions allows block-scoped variables that can be updated but not re-declared?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. var</li>
+        <li onclick="check(this, 'B')">B. const</li>
+        <li onclick="check(this, 'C')">C. let</li>
+        <li onclick="check(this, 'D')">D. global</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>125. A student has to secure 40% marks to pass an examination. If he gets 178 marks and fails by 22 marks, find the maximum marks of the examination.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 500</li>
+        <li onclick="check(this, 'B')">B. 450</li>
+        <li onclick="check(this, 'C')">C. 600</li>
+        <li onclick="check(this, 'D')">D. 550</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>126. Count the number of triangles in the given description context: A square divided by both its diagonals.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 4</li>
+        <li onclick="check(this, 'B')">B. 8</li>
+        <li onclick="check(this, 'C')">C. 6</li>
+        <li onclick="check(this, 'D')">D. 10</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>127. Which layer of the OSI model converts data packets into bits for raw physical transmission medium frames?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Data Link Layer</li>
+        <li onclick="check(this, 'B')">B. Network Layer</li>
+        <li onclick="check(this, 'C')">C. Transport Layer</li>
+        <li onclick="check(this, 'D')">D. Physical Layer</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>128. What type of plant adaptation allows desert plants like cacti to reduce water loss through transpiration?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hydrophytic adaptation</li>
+        <li onclick="check(this, 'B')">B. Mesophytic structures</li>
+        <li onclick="check(this, 'C')">C. Xerophytic structures (sunken stomata)</li>
+        <li onclick="check(this, 'D')">D. Epiphytic adaptation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>129. The world-famous "Khajuraho Group of Monuments" was constructed by the rulers of which medieval dynasty?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chandelas</li>
+        <li onclick="check(this, 'B')">B. Paramaras</li>
+        <li onclick="check(this, 'C')">C. Rashtrakutas</li>
+        <li onclick="check(this, 'D')">D. Cholas</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>130. What structural attribute method is used in HTML forms to execute data transmissions safely appended to raw HTTP request payload bodies?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. method="GET"</li>
+        <li onclick="check(this, 'B')">B. method="POST"</li>
+        <li onclick="check(this, 'C')">C. action="submit"</li>
+        <li onclick="check(this, 'D')">D. method="PUT"</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>131. If the length, breadth, and height of a cuboid are 10 cm, 8 cm, and 6 cm respectively, find its total surface area.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 480 $\text{cm}^2$</li>
+        <li onclick="check(this, 'B')">B. 240 $\text{cm}^2$</li>
+        <li onclick="check(this, 'C')">C. 376 $\text{cm}^2$</li>
+        <li onclick="check(this, 'D')">D. 288 $\text{cm}^2$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>132. Arrange the given words in the order in which they appear in an English dictionary:<br>1. Bright 2. Brave 3. Branch 4. Breeze 5. Bread</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 3, 2, 5, 4, 1</li>
+        <li onclick="check(this, 'B')">B. 3, 2, 4, 5, 1</li>
+        <li onclick="check(this, 'C')">C. 2, 3, 5, 4, 1</li>
+        <li onclick="check(this, 'D')">D. 3, 5, 2, 4, 1</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>133. Which CPU scheduling algorithm switches processes based on preassigned prioritized numeric rank structures?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Round Robin</li>
+        <li onclick="check(this, 'B')">B. Priority Scheduling</li>
+        <li onclick="check(this, 'C')">C. Multilevel Queue</li>
+        <li onclick="check(this, 'D')">D. Shortest Remaining Time First</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>134. What type of lens is used in spectacles to correct the vision defect known as Myopia (Short-sightedness)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Convex Lens</li>
+        <li onclick="check(this, 'B')">B. Bifocal Lens</li>
+        <li onclick="check(this, 'C')">C. Cylindrical Lens</li>
+        <li onclick="check(this, 'D')">D. Concave Lens</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>135. Under which article of the Indian Constitution can a state governor issue ordinances when the state legislature is not in session?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 213</li>
+        <li onclick="check(this, 'B')">B. Article 123</li>
+        <li onclick="check(this, 'C')">C. Article 163</li>
+        <li onclick="check(this, 'D')">D. Article 356</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>136. Which CSS selector targets all structural element tags that are direct child nodes of a parent element node?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. div p</li>
+        <li onclick="check(this, 'B')">B. div + p</li>
+        <li onclick="check(this, 'C')">C. div &gt; p</li>
+        <li onclick="check(this, 'D')">D. div ~ p</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>137. The ratio of incomes of two persons is 9:7 and the ratio of their expenditures is 4:3. If each of them manages to save ₹2,000 per month, find their monthly incomes.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. ₹18,000 and ₹14,000</li>
+        <li onclick="check(this, 'B')">B. ₹9,000 and ₹7,000</li>
+        <li onclick="check(this, 'C')">C. ₹27,000 and ₹21,000</li>
+        <li onclick="check(this, 'D')">D. ₹12,000 and ₹10,000</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>138. If <b>A = 1</b>, <b>FAT = 27</b>, then what is the numerical value for <b>FAITH</b> in that operational design?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 42</li>
+        <li onclick="check(this, 'B')">B. 40</li>
+        <li onclick="check(this, 'C')">C. 45</li>
+        <li onclick="check(this, 'D')">D. 44</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>139. What is the name of the memory management scheme where the operating system stores and retrieves data from secondary storage for use in main memory as fixed-size blocks?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Segmentation</li>
+        <li onclick="check(this, 'B')">B. Paging</li>
+        <li onclick="check(this, 'C')">C. Fragmentation</li>
+        <li onclick="check(this, 'D')">D. Swapping</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>140. Which component present inside plant cells provides them with a rigid structural frame layout, preventing bursting from osmotic pressure changes?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Plasma Membrane</li>
+        <li onclick="check(this, 'B')">B. Cytoplasm</li>
+        <li onclick="check(this, 'C')">C. Cellulose Cell Wall</li>
+        <li onclick="check(this, 'D')">D. Tonoplast</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>141. The prestigious ancient university site "Vikramashila University" was founded by which prominent ruler of the Pala Dynasty?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dharmapala</li>
+        <li onclick="check(this, 'B')">B. Gopala</li>
+        <li onclick="check(this, 'C')">C. Devapala</li>
+        <li onclick="check(this, 'D')">D. Mahipala</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>142. Which modern array helper function in JavaScript yields a brand new array block by executing logic computations across every single source element item?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. array.forEach()</li>
+        <li onclick="check(this, 'B')">B. array.map()</li>
+        <li onclick="check(this, 'C')">C. array.filter()</li>
+        <li onclick="check(this, 'D')">D. array.reduce()</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>143. If a circle's circumference increases from $4\pi$ to $8\pi$, what is the ratio of its new area to its original area?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 2:1</li>
+        <li onclick="check(this, 'B')">B. 3:1</li>
+        <li onclick="check(this, 'C')">C. 1:4</li>
+        <li onclick="check(this, 'D')">D. 4:1</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>144. Identify the next term in the alphanumeric pattern: <br><b>Z1A, X2D, V6G, T24J, ?</b></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. R120M</li>
+        <li onclick="check(this, 'B')">B. S120L</li>
+        <li onclick="check(this, 'C')">C. R96M</li>
+        <li onclick="check(this, 'D')">D. S48K</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>145. What network connectivity device filters packet distributions selectively based on destination MAC addresses at Data Link Layers?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hub</li>
+        <li onclick="check(this, 'B')">B. Repeater</li>
+        <li onclick="check(this, 'C')">C. Network Switch</li>
+        <li onclick="check(this, 'D')">D. Router</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>146. What chemical property classification does an aqueous solution of copper sulphate ($\text{CuSO}_4$) display when tested with indicator strips?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Strongly Alkaline</li>
+        <li onclick="check(this, 'B')">B. Acidic in nature</li>
+        <li onclick="check(this, 'C')">C. Perfectly Neutral</li>
+        <li onclick="check(this, 'D')">D. Amphoteric behavior</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>147. Who among the following Mughal Emperors shifted the royal court capital from Agra to Delhi permanently, building Shahjahanabad?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Akbar</li>
+        <li onclick="check(this, 'B')">B. Jahangir</li>
+        <li onclick="check(this, 'C')">C. Aurangzeb</li>
+        <li onclick="check(this, 'D')">D. Shah Jahan</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>148. Which CSS attribute value overrides standard inline weight priorities to hard-force design property allocations?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. override</li>
+        <li onclick="check(this, 'B')">B. !important</li>
+        <li onclick="check(this, 'C')">C. #force</li>
+        <li onclick="check(this, 'D')">D. display: absolute</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>149. The average salary of all workers in a workshop is ₹8,000. The average salary of 7 technicians is ₹12,000 and the average salary of the rest is ₹6,000. Find the total number of workers in the workshop.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 21</li>
+        <li onclick="check(this, 'B')">B. 20</li>
+        <li onclick="check(this, 'C')">C. 25</li>
+        <li onclick="check(this, 'D')">D. 14</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>150. In a certain code pattern, if <b>"WATER"</b> is written as <b>"YCVGT"</b>, how is <b>"FIRE"</b> structuralized inside that exact framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. HKVT</li>
+        <li onclick="check(this, 'B')">B. HKTG</li>
+        <li onclick="check(this, 'C')">C. HKTG</li>
+        <li onclick="check(this, 'D')">D. GKTG</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>151. Which database constraint ensures that a column cannot have a NULL value?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. UNIQUE</li>
+        <li onclick="check(this, 'B')">B. NOT NULL</li>
+        <li onclick="check(this, 'C')">C. CHECK</li>
+        <li onclick="check(this, 'D')">D. DEFAULT</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>152. Which biological structure connects muscle tissue to bone components in the human muscular skeletal frame?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ligaments</li>
+        <li onclick="check(this, 'B')">B. Cartilage cells</li>
+        <li onclick="check(this, 'C')">C. Axon grids</li>
+        <li onclick="check(this, 'D')">D. Tendons</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>153. Under which schedule of the Indian Constitution are provisions relating to the disqualification of members on grounds of defection (Anti-Defection Law) detailed?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tenth Schedule</li>
+        <li onclick="check(this, 'B')">B. Ninth Schedule</li>
+        <li onclick="check(this, 'C')">C. Eleventh Schedule</li>
+        <li onclick="check(this, 'D')">D. Eighth Schedule</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>154. Which event listener handler property is explicitly used inside JavaScript code scripts to register action triggers when structural form submission actions execute?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. onclick</li>
+        <li onclick="check(this, 'B')">B. onload</li>
+        <li onclick="check(this, 'C')">C. onsubmit</li>
+        <li onclick="check(this, 'D')">D. onchange</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>155. A person can row a boat at a speed of 9 km/h in still water. If the speed of the stream is 3 km/h, find the time taken by him to row a distance of 36 km downstream.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 4 hours</li>
+        <li onclick="check(this, 'B')">B. 3 hours</li>
+        <li onclick="check(this, 'C')">C. 6 hours</li>
+        <li onclick="check(this, 'D')">D. 2.5 hours</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>156. If a clock shows 4 hours and 20 minutes, what is the exact degree angle measurement formed structuralized between its hands?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 20°</li>
+        <li onclick="check(this, 'B')">B. 15°</li>
+        <li onclick="check(this, 'C')">C. 10°</li>
+        <li onclick="check(this, 'D')">D. 5°</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>157. Which database transaction property ensures that all operations within a transaction are completed successfully, or none are applied at all?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Atomicity</li>
+        <li onclick="check(this, 'B')">B. Consistency</li>
+        <li onclick="check(this, 'C')">C. Isolation</li>
+        <li onclick="check(this, 'D')">D. Durability</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>158. What structural component inside eukaryotic animal cells organizes microtubule networks during cellular division stages?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vacuoles</li>
+        <li onclick="check(this, 'B')">B. Nucleolus</li>
+        <li onclick="check(this, 'C')">C. Ribosomes</li>
+        <li onclick="check(this, 'D')">D. Centrosomes / Centrioles</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>159. The highly elevated historical mountain fortress layout "Chittorgarh Fort" is located in which Indian state?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Madhya Pradesh</li>
+        <li onclick="check(this, 'B')">B. Rajasthan</li>
+        <li onclick="check(this, 'C')">C. Gujarat</li>
+        <li onclick="check(this, 'D')">D. Maharashtra</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>160. Which standard semantic structure element tag is validly used in HTML5 to enclose independent, self-contained layout elements like blog posts?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. &lt;article&gt;</li>
+        <li onclick="check(this, 'B')">B. &lt;section&gt;</li>
+        <li onclick="check(this, 'C')">C. &lt;aside&gt;</li>
+        <li onclick="check(this, 'D')">D. &lt;div class="post"&gt;</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>161. An amount of ₹12,000 becomes ₹13,230 in 2 years at a certain rate of compound interest compounded annually. Find the rate of interest per annum.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 4%</li>
+        <li onclick="check(this, 'B')">B. 6%</li>
+        <li onclick="check(this, 'C')">C. 5%</li>
+        <li onclick="check(this, 'D')">D. 10%</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>162. Choose the alternative that exhibits the exact same mathematical pattern connection as seen here: <br><b>(8, 12, 24)</b></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. (4, 8, 16)</li>
+        <li onclick="check(this, 'B')">B. (12, 16, 32)</li>
+        <li onclick="check(this, 'C')">C. (6, 10, 18)</li>
+        <li onclick="check(this, 'D')">D. (10, 15, 30)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>163. What is the maximum number of page frames that can be indexed under a standard 32-bit memory address structure using 4 KB page sizes?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $2^{20}$</li>
+        <li onclick="check(this, 'B')">B. $2^{12}$</li>
+        <li onclick="check(this, 'C')">C. $2^{32}$</li>
+        <li onclick="check(this, 'D')">D. $2^{10}$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>164. What standard device element isolates circuit tracks automatically by melting down when load values surpass safe current lines?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Resistor</li>
+        <li onclick="check(this, 'B')">B. Electric Fuse</li>
+        <li onclick="check(this, 'C')">C. Capacitor</li>
+        <li onclick="check(this, 'D')">D. Circuit Switch</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>165. Which fundamental right in the Constitution of India cannot be suspended even during a proclamation of national emergency?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 20 and 21</li>
+        <li onclick="check(this, 'B')">B. Article 19</li>
+        <li onclick="check(this, 'C')">C. Article 14 and 15</li>
+        <li onclick="check(this, 'D')">D. Article 32</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>166. What inline script method displays a modal prompt window containing an entry text box container for capturing string inputs inside web pages?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. alert()</li>
+        <li onclick="check(this, 'B')">B. confirm()</li>
+        <li onclick="check(this, 'C')">C. prompt()</li>
+        <li onclick="check(this, 'D')">D. console.log()</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>167. Two numbers are in the ratio 3:5. If 9 is subtracted from each, the new numbers are in the ratio 12:23. Find the smaller number.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 27</li>
+        <li onclick="check(this, 'B')">B. 33</li>
+        <li onclick="check(this, 'C')">C. 49</li>
+        <li onclick="check(this, 'D')">D. 55</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>168. Find the missing element in the sequential structural pattern: <br><b>B2, D4, F6, H8, ?</b></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. I10</li>
+        <li onclick="check(this, 'B')">B. J12</li>
+        <li onclick="check(this, 'C')">C. K11</li>
+        <li onclick="check(this, 'D')">D. J10</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>169. What type of operating system design relies on a highly stripped-down minimalist kernel code footprint executing core services while shifting additional modules outward?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Microkernel Architecture</li>
+        <li onclick="check(this, 'B')">B. Monolithic Kernel</li>
+        <li onclick="check(this, 'C')">C. Hybrid Kernel Platform</li>
+        <li onclick="check(this, 'D')">D. Exo-kernel framework</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>170. Which hormone inside the human body controls glucose metabolic rates, stimulating cells to store excess sugars?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Glucagon</li>
+        <li onclick="check(this, 'B')">B. Thyroxine</li>
+        <li onclick="check(this, 'C')">C. Insulin</li>
+        <li onclick="check(this, 'D')">D. Adrenaline</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>171. The historical site of the Indus Valley Civilization "Lothal," which featured a massive artificial dockyard, is located in which modern state?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Rajasthan</li>
+        <li onclick="check(this, 'B')">B. Gujarat</li>
+        <li onclick="check(this, 'C')">C. Punjab</li>
+        <li onclick="check(this, 'D')">D. Haryana</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>172. Which property is used in CSS to change the text color of an element?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. font-color</li>
+        <li onclick="check(this, 'B')">B. text-style</li>
+        <li onclick="check(this, 'C')">C. background-color</li>
+        <li onclick="check(this, 'D')">D. color</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>173. A tank can be filled by an inlet pipe in 10 hours and emptied by an outlet pipe in 15 hours. If both pipes are opened simultaneously, how long will it take to fill the empty tank?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 30 hours</li>
+        <li onclick="check(this, 'B')">B. 25 hours</li>
+        <li onclick="check(this, 'C')">C. 20 hours</li>
+        <li onclick="check(this, 'D')">D. 12 hours</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>174. Complete the logical series structural layout: <br><b>7, 11, 13, 17, 19, 23, ?</b></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 25</li>
+        <li onclick="check(this, 'B')">B. 27</li>
+        <li onclick="check(this, 'C')">C. 29</li>
+        <li onclick="check(this, 'D')">D. 31</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>175. Which database command is a Data Definition Language (DDL) command used to destroy an entire structural data table along with its schema mapping records?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. DELETE</li>
+        <li onclick="check(this, 'B')">B. DROP</li>
+        <li onclick="check(this, 'C')">C. TRUNCATE</li>
+        <li onclick="check(this, 'D')">D. ALTER</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>176. What fundamental physical principle explains why a person sitting inside a moving bus gets thrown forward when the brakes are applied suddenly?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Inertia of Rest</li>
+        <li onclick="check(this, 'B')">B. Conservation of Momentum</li>
+        <li onclick="check(this, 'C')">C. Newton's Third Law</li>
+        <li onclick="check(this, 'D')">D. Inertia of Motion</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>177. The dynamic financial framework body "Securities and Exchange Board of India" (SEBI) was given statutory powers in which year?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1988</li>
+        <li onclick="check(this, 'B')">B. 1990</li>
+        <li onclick="check(this, 'C')">C. 1992</li>
+        <li onclick="check(this, 'D')">D. 1995</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>178. What is the default display behavior model of standard HTML structural element blocks like &lt;div&gt; containers?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. display: block;</li>
+        <li onclick="check(this, 'B')">B. display: inline;</li>
+        <li onclick="check(this, 'C')">C. display: inline-block;</li>
+        <li onclick="check(this, 'D')">D. display: flex;</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>179. A merchant cheats by using a faulty weight scale that reads 1 kg for every 900 grams of material. Find his actual profit percentage when selling at cost price.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 10%</li>
+        <li onclick="check(this, 'B')">B. 11%</li>
+        <li onclick="check(this, 'C')">C. 9.09%</li>
+        <li onclick="check(this, 'D')">D. $11 \frac{1}{9}\%$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>180. If <b>"GO"</b> is coded as <b>32</b> and <b>"SHE"</b> is coded as <b>49</b> by using reverse positional values of letters, how will <b>"SOME"</b> be written?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 62</li>
+        <li onclick="check(this, 'B')">B. 56</li>
+        <li onclick="check(this, 'C')">C. 58</li>
+        <li onclick="check(this, 'D')">D. 64</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>181. What type of page table structural architecture optimization handles massive address spaces by mapping physical frames back to virtual pages?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hierarchical page structures</li>
+        <li onclick="check(this, 'B')">B. Hashed page clusters</li>
+        <li onclick="check(this, 'C')">C. Inverted Page Tables</li>
+        <li onclick="check(this, 'D')">D. Multi-level segmented arrays</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>182. Which component structure inside blood triggers clotting processes to seal broken vascular tissues?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Platelets (Thrombocytes)</li>
+        <li onclick="check(this, 'B')">B. Monocytes</li>
+        <li onclick="check(this, 'C')">C. Hemoglobin chains</li>
+        <li onclick="check(this, 'D')">D. Lymph fluid nodes</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>183. Who was the President of the Indian National Congress during the historic Surat Split session of 1907?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dadabhai Naoroji</li>
+        <li onclick="check(this, 'B')">B. Bal Gangadhar Tilak</li>
+        <li onclick="check(this, 'C')">C. Gopal Krishna Gokhale</li>
+        <li onclick="check(this, 'D')">D. Rash Behari Ghosh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>184. Which JavaScript method is explicitly used to convert a functional JavaScript object engine into a valid JSON string layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. JSON.parse()</li>
+        <li onclick="check(this, 'B')">B. JSON.stringify()</li>
+        <li onclick="check(this, 'C')">C. JSON.toString()</li>
+        <li onclick="check(this, 'D')">D. JSON.serialize()</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>185. Find the value of $x$ if $25\% \text{ of } 480 + 30\% \text{ of } x = 210$.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 300</li>
+        <li onclick="check(this, 'B')">B. 400</li>
+        <li onclick="check(this, 'C')">C. 250</li>
+        <li onclick="check(this, 'D')">D. 350</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>186. If it is 3 o'clock right now, what will be the exact mirror image reflection layout reading observed on a standard analog clock face?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 6 o'clock</li>
+        <li onclick="check(this, 'B')">B. 8 o'clock</li>
+        <li onclick="check(this, 'C')">C. 9 o'clock</li>
+        <li onclick="check(this, 'D')">D. 4 o'clock</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>187. What mechanism structure in network systems isolates interconnected nodes using distinct subnetwork boundaries?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Port address translation</li>
+        <li onclick="check(this, 'B')">B. Mac filtering layer</li>
+        <li onclick="check(this, 'C')">C. Proxy tracking configuration</li>
+        <li onclick="check(this, 'D')">D. Subnet Masking Layout</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>188. What scientific name describes the slow oxidation of copper objects that results in a green surface coating of basic copper carbonate?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Galvanization</li>
+        <li onclick="check(this, 'B')">B. Corrosion</li>
+        <li onclick="check(this, 'C')">C. Calcination</li>
+        <li onclick="check(this, 'D')">D. Reduction</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>189. The famous administrative structural layer "Ashtapradhan" council of ministers functioned under which historical ruler?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chhatrapati Shivaji Maharaj</li>
+        <li onclick="check(this, 'B')">B. Krishnadeva Raya</li>
+        <li onclick="check(this, 'C')">C. Akbar the Great</li>
+        <li onclick="check(this, 'D')">D. Chandragupta Maurya</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>190. Which CSS display architecture values turn a parent layout container into a rigid multi-column flexible alignment engine?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. display: inline-block;</li>
+        <li onclick="check(this, 'B')">B. display: grid-template;</li>
+        <li onclick="check(this, 'C')">C. display: flex;</li>
+        <li onclick="check(this, 'D')">D. display: float-left;</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>191. A bike covers a distance of 120 km at a speed of 40 km/h and returns the same distance at a speed of 60 km/h. Find its average speed for the entire journey.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 48 km/h</li>
+        <li onclick="check(this, 'B')">B. 48 km/h</li>
+        <li onclick="check(this, 'C')">C. 50 km/h</li>
+        <li onclick="check(this, 'D')">D. 45 km/h</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>192. Statements: All cars are bikes. No bike is a truck.<br>Conclusions: I. No car is a truck. II. Some bikes are cars.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Only conclusion I follows</li>
+        <li onclick="check(this, 'B')">B. Only conclusion II follows</li>
+        <li onclick="check(this, 'C')">C. Neither conclusion follows</li>
+        <li onclick="check(this, 'D')">D. Both conclusions I and II follow</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>193. Which specific hardware memory register holds the raw data block item read from or written to a designated memory tracking address location?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Memory Buffer Register (MBR) / MDR</li>
+        <li onclick="check(this, 'B')">B. Program Counter (PC)</li>
+        <li onclick="check(this, 'C')">C. Instruction Register (IR)</li>
+        <li onclick="check(this, 'D')">D. Accumulator (AC)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>194. What is the pH value of human blood under standard, healthy physiological system constraints?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 6.4 (Slightly acidic)</li>
+        <li onclick="check(this, 'B')">B. 7.0 (Neutral)</li>
+        <li onclick="check(this, 'C')">C. 7.4 (Slightly alkaline)</li>
+        <li onclick="check(this, 'D')">D. 8.2 (Alkaline)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>195. Which historical act officially brought an end to the rule of the British East India Company, transferring power directly to the British Crown?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Regulating Act of 1773</li>
+        <li onclick="check(this, 'B')">B. Government of India Act 1858</li>
+        <li onclick="check(this, 'C')">C. Indian Councils Act 1861</li>
+        <li onclick="check(this, 'D')">D. Pitt's India Act 1784</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>196. Which tag is structurally valid in HTML5 to link an external CSS stylesheet file to an HTML document block?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. &lt;link rel="stylesheet" href="style.css"&gt;</li>
+        <li onclick="check(this, 'B')">B. &lt;style src="style.css"&gt;</li>
+        <li onclick="check(this, 'C')">C. &lt;script type="css" src="style.css"&gt;</li>
+        <li onclick="check(this, 'D')">D. &lt;href rel="style.css"&gt;</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>197. Find the value of $\frac{(0.73)^3 + (0.27)^3}{(0.73)^2 - 0.73 \times 0.27 + (0.27)^2}$ using algebraic identity configurations.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 0.46</li>
+        <li onclick="check(this, 'B')">B. 0.54</li>
+        <li onclick="check(this, 'C')">C. 1.00</li>
+        <li onclick="check(this, 'D')">D. 0.73</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>198. Find the missing term in the sequence matrix: <br><b>6, 13, 28, 59, ?</b></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 111</li>
+        <li onclick="check(this, 'B')">B. 122</li>
+        <li onclick="check(this, 'C')">C. 118</li>
+        <li onclick="check(this, 'D')">D. 120</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>199. What specialized layer-2 tracking protocol runs over data link pathways to resolve target structural device hardware addresses using known IP configurations?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. DNS</li>
+        <li onclick="check(this, 'B')">B. DHCP</li>
+        <li onclick="check(this, 'C')">C. ICMP</li>
+        <li onclick="check(this, 'D')">D. Address Resolution Protocol (ARP)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>200. What layer type constitutes the outer physical surface boundary tracking skin layer inside human body organ systems?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Stratified Epithelial Tissue</li>
+        <li onclick="check(this, 'B')">B. Connective Tissue Matrix</li>
+        <li onclick="check(this, 'C')">C. Striated Muscular Mesh</li>
+        <li onclick="check(this, 'D')">D. Nervous Ganglion Nodes</li>
+    </ul>
+</div>
+
+        
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

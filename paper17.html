@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 17 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+       
+       <div class="question" data-answer="B">
+    <p>101. A solid sphere and a hollow sphere of the same mass and external radius are rolled down the same inclined plane without slipping. Which one reaches the bottom first?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The hollow sphere</li>
+        <li onclick="check(this, 'B')">B. The solid sphere</li>
+        <li onclick="check(this, 'C')">C. Both reach at the same time</li>
+        <li onclick="check(this, 'D')">D. Dependent on the coefficient of friction</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>102. What is the change in internal energy ($\Delta U$) of an ideal gas during an isothermal expansion process?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Equal to the work done by the gas</li>
+        <li onclick="check(this, 'B')">B. Equal to the heat absorbed by the gas</li>
+        <li onclick="check(this, 'C')">C. Zero</li>
+        <li onclick="check(this, 'D')">D. Infinite</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>103. If the distance between two current-carrying parallel wires is halved, the magnetic force per unit length between them changes by a factor of:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 2</li>
+        <li onclick="check(this, 'B')">B. 4</li>
+        <li onclick="check(this, 'C')">C. 1/2</li>
+        <li onclick="check(this, 'D')">D. 1/4</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>104. Which of the following phenomena proves the transverse nature of electromagnetic light waves?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Interference</li>
+        <li onclick="check(this, 'B')">B. Diffraction</li>
+        <li onclick="check(this, 'C')">C. Refraction</li>
+        <li onclick="check(this, 'D')">D. Polarization</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>105. According to Einstein's photoelectric equation, if the frequency of incident light is doubled, the maximum kinetic energy of the emitted photoelectrons will be:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Doubled</li>
+        <li onclick="check(this, 'B')">B. Halved</li>
+        <li onclick="check(this, 'C')">C. More than doubled</li>
+        <li onclick="check(this, 'D')">D. Less than doubled</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>106. In a semiconductor, if the temperature is increased, what happens to its electrical conductivity and forbidden energy gap?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Conductivity decreases, gap increases</li>
+        <li onclick="check(this, 'B')">B. Conductivity increases, gap decreases</li>
+        <li onclick="check(this, 'C')">C. Both conductivity and gap increase</li>
+        <li onclick="check(this, 'D')">D. Both conductivity and gap decrease</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>107. A fluid flows through a horizontal pipe of varying cross-sections. According to Bernoulli's principle, the fluid pressure is lowest where the velocity is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Maximum</li>
+        <li onclick="check(this, 'B')">B. Minimum</li>
+        <li onclick="check(this, 'C')">C. Zero</li>
+        <li onclick="check(this, 'D')">D. Constant</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>108. What is the fundamental cause of the chromatic aberration observed in a simple convex glass lens?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Non-uniform curvature of the lens surfaces</li>
+        <li onclick="check(this, 'B')">B. Total internal reflection inside the glass</li>
+        <li onclick="check(this, 'C')">C. Variations in lens thickness</li>
+        <li onclick="check(this, 'D')">D. Variation of refractive index with wavelength</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>109. When an uncharged conducting sphere is brought near a fixed positive charge, the net net charge on the sphere becomes:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Positive</li>
+        <li onclick="check(this, 'B')">B. Zero</li>
+        <li onclick="check(this, 'C')">C. Negative</li>
+        <li onclick="check(this, 'D')">D. Dependent on the sphere's radius</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>110. The time period of a simple pendulum inside a satellite orbiting the Earth is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Zero</li>
+        <li onclick="check(this, 'B')">B. Same as on Earth</li>
+        <li onclick="check(this, 'C')">C. Infinite</li>
+        <li onclick="check(this, 'D')">D. 2 seconds</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>111. The working principle of an AC generator is based primarily on which of the following laws?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Faraday's Law of Electromagnetic Induction</li>
+        <li onclick="check(this, 'B')">B. Ampere's Circuital Law</li>
+        <li onclick="check(this, 'C')">C. Coulomb's Law of Magnetic Force</li>
+        <li onclick="check(this, 'D')">D. Lenz's Law of Conservation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>112. Why does a clear glass vessel disappear completely when immersed in a liquid mixture of glycerol and water?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The liquid absorbs all light striking the glass</li>
+        <li onclick="check(this, 'B')">B. The liquid causes complete light dispersion</li>
+        <li onclick="check(this, 'C')">C. Total Internal Reflection prevents light escape</li>
+        <li onclick="check(this, 'D')">D. The refractive index of the glass matches the liquid</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>113. If a wire of resistance $R$ is stretched uniformly to double its original length, its new electrical resistance becomes:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $2R$</li>
+        <li onclick="check(this, 'B')">B. $4R$</li>
+        <li onclick="check(this, 'C')">C. $R/2$</li>
+        <li onclick="check(this, 'D')">D. $R/4$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>114. The temperature at which a ferromagnetic material transitions into a completely paramagnetic state is known as the:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Curie Temperature</li>
+        <li onclick="check(this, 'B')">B. Neel Temperature</li>
+        <li onclick="check(this, 'C')">C. Debye Temperature</li>
+        <li onclick="check(this, 'D')">D. Critical Flash Point</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>115. What type of thermodynamic system allows for the exchange of energy (heat and work) but explicitly restricts the exchange of matter with its surroundings?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Open System</li>
+        <li onclick="check(this, 'B')">B. Isolated System</li>
+        <li onclick="check(this, 'C')">C. Closed System</li>
+        <li onclick="check(this, 'D')">D. Adiabatic Matrix</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>116. When two progressive sound waves of slightly different frequencies ($\nu_1$ and $\nu_2$) travel simultaneously in the same direction, the number of beats heard per second is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\nu_1 + \nu_2$</li>
+        <li onclick="check(this, 'B')">B. $\frac{\nu_1 + \nu_2}{2}$</li>
+        <li onclick="check(this, 'C')">C. $\sqrt{\nu_1 \cdot \nu_2}$</li>
+        <li onclick="check(this, 'D')">D. $|\nu_1 - \nu_2|$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>117. What is the value of the de Broglie wavelength associated with an electron accelerated through a potential difference of $V$ volts?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\lambda = \frac{12.27}{V}\text{ Å}$</li>
+        <li onclick="check(this, 'B')">B. $\lambda = \frac{12.27}{\sqrt{V}}\text{ Å}$</li>
+        <li onclick="check(this, 'C')">C. $\lambda = 1.227 \cdot \sqrt{V}\text{ Å}$</li>
+        <li onclick="check(this, 'D')">D. $\lambda = \frac{h}{eV}\text{ Å}$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>118. In a resonant LCR circuit, the power factor at the exact resonance frequency configuration is always equal to:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1</li>
+        <li onclick="check(this, 'B')">B. 0</li>
+        <li onclick="check(this, 'C')">C. 0.5</li>
+        <li onclick="check(this, 'D')">D. Infinite</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>119. If the mechanical energy of a simple harmonic oscillator is $E$, what is its potential energy when its displacement is exactly half of its amplitude ($x = A/2$)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $E/2$</li>
+        <li onclick="check(this, 'B')">B. $E/3$</li>
+        <li onclick="check(this, 'C')">C. $E/4$</li>
+        <li onclick="check(this, 'D')">D. $3E/4$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>120. Which layer of the Earth's atmosphere reflects high-frequency radio wavefronts back to the ground surface, making long-distance telecommunication possible?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Stratosphere</li>
+        <li onclick="check(this, 'B')">B. Mesosphere</li>
+        <li onclick="check(this, 'C')">C. Troposphere</li>
+        <li onclick="check(this, 'D')">D. Ionosphere</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>121. According to Molecular Orbital Theory (MOT), what is the correct bond order calculation value for the stable diatomic Oxygen molecule ($\text{O}_2$)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1</li>
+        <li onclick="check(this, 'B')">B. 2</li>
+        <li onclick="check(this, 'C')">C. 2.5</li>
+        <li onclick="check(this, 'D')">D. 3</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>122. Which of the following statements represents the correct structural alignment regarding the shape and hybridization profile of a $\text{SF}_4$ molecule?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $sp^3$, Tetrahedral</li>
+        <li onclick="check(this, 'B')">B. $sp^3d$, Trigonal Bipyramidal</li>
+        <li onclick="check(this, 'C')">C. $sp^3d$, See-saw shape</li>
+        <li onclick="check(this, 'D')">D. $sp^3d^2$, Square Planar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>123. The law states that the mass of a substance liberated at an electrode during electrolysis is directly proportional to the total quantity of electricity passed is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Faraday's First Law of Electrolysis</li>
+        <li onclick="check(this, 'B')">B. Faraday's Second Law of Electrolysis</li>
+        <li onclick="check(this, 'C')">C. Kohlrausch's Independent Migration Law</li>
+        <li onclick="check(this, 'D')">D. Ohm's Electrolytic Law</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>124. What happens to the rate constant ($k$) of a chemical reaction if the activation energy ($\text{E}_a$) increases at a constant temperature?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. It increases exponentially</li>
+        <li onclick="check(this, 'B')">B. It remains unchanged</li>
+        <li onclick="check(this, 'C')">C. It scales linearly with activation changes</li>
+        <li onclick="check(this, 'D')">D. It decreases exponentially</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>125. The transition metal complex coordinate ion $[\text{Fe}(\text{CN})_6]^{3-}$ exhibits what type of magnetic structural profile and spin configuration?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Diamagnetic, Low spin</li>
+        <li onclick="check(this, 'B')">B. Paramagnetic, Low spin</li>
+        <li onclick="check(this, 'C')">C. Paramagnetic, High spin</li>
+        <li onclick="check(this, 'D')">D. Diamagnetic, High spin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>126. Which of the following isomeric organic compounds exhibits optical activity due to the presence of an asymmetric chiral carbon center?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1-Chlorobutane</li>
+        <li onclick="check(this, 'B')">B. 2-Chloropropane</li>
+        <li onclick="check(this, 'C')">C. 2-Chlorobutane</li>
+        <li onclick="check(this, 'D')">D. Isobutyl chloride</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>127. The intentional addition of negligible traces of arsenic or phosphorus atoms into a pure crystalline silicon matrix generates what type of system?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. n-type extrinsic semiconductor</li>
+        <li onclick="check(this, 'B')">B. p-type extrinsic semiconductor</li>
+        <li onclick="check(this, 'C')">C. Intrinsic semiconductor</li>
+        <li onclick="check(this, 'D')">D. Insulator network</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>128. What type of intermolecular forces must be overcome to boil liquid water into gaseous vapor phase arrays?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Intramolecular Covalent Bonds</li>
+        <li onclick="check(this, 'B')">B. Ionic Electrostatic Attractions</li>
+        <li onclick="check(this, 'C')">C. London Dispersion Forces only</li>
+        <li onclick="check(this, 'D')">D. Hydrogen Bonding networks</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>129. The synthesis of diethyl ether from sodium ethoxide and ethyl bromide is an organic transformation process known as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Wurtz Reaction</li>
+        <li onclick="check(this, 'B')">B. Williamson Ether Synthesis</li>
+        <li onclick="check(this, 'C')">C. Friedel-Crafts Alkylation</li>
+        <li onclick="check(this, 'D')">D. Kolbe's Reaction framework</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>130. According to Le Chatelier's Principle, which combination of temperature and pressure optimizes the equilibrium yield of ammonia in the exothermic reaction $\text{N}_2\text{(g)} + 3\text{H}_2\text{(g)} \rightleftharpoons 2\text{NH}_3\text{(g)}$?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Low temperature, High pressure</li>
+        <li onclick="check(this, 'B')">B. High temperature, High pressure</li>
+        <li onclick="check(this, 'C')">C. Low temperature, Low pressure</li>
+        <li onclick="check(this, 'D')">D. High temperature, Low pressure</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>131. The standard reduction potentials of three metallic elements X, Y, and Z are $+0.52\text{ V}$, $-3.05\text{ V}$, and $-1.18\text{ V}$ respectively. What is their increasing order of reducing power?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\text{Y} < \text{Z} < \text{X}$</li>
+        <li onclick="check(this, 'B')">B. $\text{Z} < \text{Y} < \text{X}$</li>
+        <li onclick="check(this, 'C')">C. $\text{X} < \text{Z} < \text{Y}$</li>
+        <li onclick="check(this, 'D')">D. $\text{X} < \text{Y} < \text{Z}$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>132. What type of polymer is Nylon-6,6 based on its mode of synthesis and structure?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Addition Homopolymer</li>
+        <li onclick="check(this, 'B')">B. Addition Copolymer</li>
+        <li onclick="check(this, 'C')">C. Condensation Homopolymer</li>
+        <li onclick="check(this, 'D')">D. Condensation Copolymer</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>133. Which of the following transition metal ions is diamagnetic in its ground state configuration due to a completely filled d-subshell?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\text{Cu}^{2+}$</li>
+        <li onclick="check(this, 'B')">B. $\text{Zn}^{2+}$</li>
+        <li onclick="check(this, 'C')">C. $\text{Fe}^{3+}$</li>
+        <li onclick="check(this, 'D')">D. $\text{Ti}^{3+}$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>134. An organic compound giving a positive iodoform test but a negative Fehling's solution reduction test is likely to be:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Acetone</li>
+        <li onclick="check(this, 'B')">B. Acetaldehyde</li>
+        <li onclick="check(this, 'C')">C. Formaldehyde</li>
+        <li onclick="check(this, 'D')">D. Ethanol</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>135. The method used to separate a mixture of ortho-nitrophenol and para-nitrophenol based on differences in hydrogen bonding is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Fractional Crystallization</li>
+        <li onclick="check(this, 'B')">B. Vacuum Distillation</li>
+        <li onclick="check(this, 'C')">C. Steam Distillation</li>
+        <li onclick="check(this, 'D')">D. Sublimation tracks</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>136. Which structural parameter remains invariant when an ideal gas undergoes a perfectly reversible adiabatic expansion process?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Internal Temperature ($T$)</li>
+        <li onclick="check(this, 'B')">B. Total Pressure ($P$)</li>
+        <li onclick="check(this, 'C')">C. Internal Energy ($U$)</li>
+        <li onclick="check(this, 'D')">D. System Entropy ($S$)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>137. The coagulation of a negatively charged sol like arsenious sulphide ($\text{As}_2\text{S}_3$) is most effectively triggered by which of the following ions?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\text{Na}^+$</li>
+        <li onclick="check(this, 'B')">B. $\text{Al}^{3+}$</li>
+        <li onclick="check(this, 'C')">C. $\text{Ba}^{2+}$</li>
+        <li onclick="check(this, 'D')">D. $\text{SO}_4^{2-}$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>138. What is the correct increasing order of acidic strength for the given halogen oxoacids?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\text{HClO} < \text{HClO}_2 < \text{HClO}_3 < \text{HClO}_4$</li>
+        <li onclick="check(this, 'B')">B. $\text{HClO}_4 < \text{HClO}_3 < \text{HClO}_2 < \text{HClO}$</li>
+        <li onclick="check(this, 'C')">C. $\text{HClO}_3 < \text{HClO}_4 < \text{HClO} < \text{HClO}_2$</li>
+        <li onclick="check(this, 'D')">D. All possess identical acid metrics</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>139. Pure aromatic primary amines react with ice-cold nitrous acid ($\text{HNO}_2$) to generate stable intermediate structures called:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Nitroalkane salts</li>
+        <li onclick="check(this, 'B')">B. Azo-dye matrices</li>
+        <li onclick="check(this, 'C')">C. Diazonium salts</li>
+        <li onclick="check(this, 'D')">D. Carbylamines</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>140. The radioactive decay of an unstable nucleus follows kinetics of which order?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Zero Order</li>
+        <li onclick="check(this, 'B')">B. First Order</li>
+        <li onclick="check(this, 'C')">C. Second Order</li>
+        <li onclick="check(this, 'D')">D. Pseudo-first Order</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>141. During the light-dependent phase of photosynthesis, the primary electron donor that fills the electron hole in photosystem II (PS II) is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\text{CO}_2$</li>
+        <li onclick="check(this, 'B')">B. NADPH</li>
+        <li onclick="check(this, 'C')">C. $\text{H}_2\text{O}$</li>
+        <li onclick="check(this, 'D')">D. Plastocyanin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>142. What is the net yield of ATP molecules synthesized via substrate-level phosphorylation during the conversion of one molecule of glucose to two molecules of pyruvate in glycolysis?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 2 ATP</li>
+        <li onclick="check(this, 'B')">B. 4 ATP</li>
+        <li onclick="check(this, 'C')">C. 36 ATP</li>
+        <li onclick="check(this, 'D')">D. 38 ATP</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>143. Which of the following processes occurs during the pachytene stage of prophase I in meiosis?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dissolution of the synaptonemal complex</li>
+        <li onclick="check(this, 'B')">B. Pairing of homologous chromosomes</li>
+        <li onclick="check(this, 'C')">C. Terminalisation of chiasmata</li>
+        <li onclick="check(this, 'D')">D. Crossing over between non-sister chromatids</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>144. The synthesis of a polypeptide chain using an mRNA template strand inside a ribosome matrix is a process known as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Transcription</li>
+        <li onclick="check(this, 'B')">B. Translation</li>
+        <li onclick="check(this, 'C')">C. Replication</li>
+        <li onclick="check(this, 'D')">D. Reverse Transcription</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>145. What structural component forms the blood-urine filtration barrier inside the renal corpuscle, preventing large proteins from entering the nephron?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Macula densa cells</li>
+        <li onclick="check(this, 'B')">B. Loop of Henle epithelium</li>
+        <li onclick="check(this, 'C')">C. Podocytes and fenestrated endothelial base</li>
+        <li onclick="check(this, 'D')">D. Proximal convoluted tubules</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>146. A sudden drop in blood pressure triggers the release of renin from the juxtaglomerular cells. Renin directly converts:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Angiotensinogen to Angiotensin I</li>
+        <li onclick="check(this, 'B')">B. Angiotensin I to Angiotensin II</li>
+        <li onclick="check(this, 'C')">C. Angiotensin II to Aldosterone</li>
+        <li onclick="check(this, 'D')">D. Atrial Natriuretic Peptide to Renin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>147. Which of the following neurotransmitters is released into the synaptic cleft at the neuromuscular junction to trigger skeletal muscle contraction?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dopamine</li>
+        <li onclick="check(this, 'B')">B. Serotonin</li>
+        <li onclick="check(this, 'C')">C. Epinephrine</li>
+        <li onclick="check(this, 'D')">D. Acetylcholine</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>148. The structural linkage that forms between the myosin head and the actin filament during the cross-bridge cycle requires the binding of which ion to troponin?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\text{Na}^+$</li>
+        <li onclick="check(this, 'B')">B. $\text{Mg}^{2+}$</li>
+        <li onclick="check(this, 'C')">C. $\text{Ca}^{2+}$</li>
+        <li onclick="check(this, 'D')">D. $\text{K}^+$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>149. In a standard electrocardiogram (ECG) trace profile, what physiological cardiac event corresponds to the QRS complex wave pattern?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Atrial Depolarization</li>
+        <li onclick="check(this, 'B')">B. Ventricular Depolarization</li>
+        <li onclick="check(this, 'C')">C. Ventricular Repolarization</li>
+        <li onclick="check(this, 'D')">D. Atrial Repolarization</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>150. What type of immunological cells undergo selection and maturation inside the thymus gland structure before entering the lymphatic system?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. T-Lymphocytes</li>
+        <li onclick="check(this, 'B')">B. B-Lymphocytes</li>
+        <li onclick="check(this, 'C')">C. Natural Killer cells</li>
+        <li onclick="check(this, 'D')">D. Erythrocytes</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>151. According to the fluid mosaic model of cell membranes, what is the primary function of cholesterol molecules embedded in the lipid bilayer?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Facilitated transport of polar molecules</li>
+        <li onclick="check(this, 'B')">B. Cell-to-cell signaling and recognition</li>
+        <li onclick="check(this, 'C')">C. Regulating membrane fluidity and stability</li>
+        <li onclick="check(this, 'D')">D. Active pumping of hydrogen ions</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>152. In C4 plants, the initial fixation of carbon dioxide ($\text{CO}_2$) by PEP carboxylase occurs within the cytoplasm of which cells?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bundle sheath cells</li>
+        <li onclick="check(this, 'B')">B. Epidermal cells</li>
+        <li onclick="check(this, 'C')">C. Phloem parenchyma cells</li>
+        <li onclick="check(this, 'D')">D. Mesophyll cells</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>153. A genetic cross between two heterozygous parents (AaBb $\times$ AaBb) following Mendel's law of independent assortment yields what classic phenotypic ratio?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 3:1</li>
+        <li onclick="check(this, 'B')">B. 9:3:3:1</li>
+        <li onclick="check(this, 'C')">C. 1:2:1</li>
+        <li onclick="check(this, 'D')">D. 1:1:1:1</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>154. What type of mutation involves the insertion or deletion of a nucleotide base pair that completely alters the downstream reading frame of a gene?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Frameshift mutation</li>
+        <li onclick="check(this, 'B')">B. Missense mutation</li>
+        <li onclick="check(this, 'C')">C. Nonsense mutation</li>
+        <li onclick="check(this, 'D')">D. Silent mutation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>155. Restriction endonucleases are molecular tools extensively used in genetic engineering primarily because they:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ligate fragments of DNA together</li>
+        <li onclick="check(this, 'B')">B. Transcribe RNA molecules from templates</li>
+        <li onclick="check(this, 'C')">C. Cleave double-stranded DNA at specific palindromic sequences</li>
+        <li onclick="check(this, 'D')">D. Amplify targeted DNA strands exponentially</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>156. The phenomenon where a single gene locus influences multiple distinct, unrelated phenotypic traits is called:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Epistasis</li>
+        <li onclick="check(this, 'B')">B. Pleiotropy</li>
+        <li onclick="check(this, 'C')">C. Polygenic inheritance</li>
+        <li onclick="check(this, 'D')">D. Codominance</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>157. Which component of the human respiratory center in the brain modulates the breathing rate by limiting the duration of inspiration?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Medullary rhythmicity area</li>
+        <li onclick="check(this, 'B')">B. Apneustic center</li>
+        <li onclick="check(this, 'C')">C. Cerebellar cortex</li>
+        <li onclick="check(this, 'D')">D. Pneumotaxic center</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>158. What is the correct path of an action potential generated at the sinoatrial (SA) node during a regular cardiac cycle?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. SA Node $\rightarrow$ AV Node $\rightarrow$ Bundle of His $\rightarrow$ Purkinje Fibers</li>
+        <li onclick="check(this, 'B')">B. SA Node $\rightarrow$ Purkinje Fibers $\rightarrow$ AV Node $\rightarrow$ Bundle of His</li>
+        <li onclick="check(this, 'C')">C. AV Node $\rightarrow$ SA Node $\rightarrow$ Bundle of His $\rightarrow$ Purkinje Fibers</li>
+        <li onclick="check(this, 'D')">D. SA Node $\rightarrow$ Bundle of His $\rightarrow$ AV Node $\rightarrow$ Purkinje Fibers</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>159. The hormone progesterone, which maintains the endometrial lining during pregnancy, is primarily secreted by which transient structure?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Graafian follicle</li>
+        <li onclick="check(this, 'B')">B. Anterior pituitary</li>
+        <li onclick="check(this, 'C')">C. Corpus luteum</li>
+        <li onclick="check(this, 'D')">D. Adrenal medulla</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>160. What configuration characterizes an operon structure when tryptophan levels are high in a bacterial system like Escherichia coli?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Repressor is inactive, operon is turned ON</li>
+        <li onclick="check(this, 'B')">B. Tryptophan binds the repressor, activating it to turn the operon OFF</li>
+        <li onclick="check(this, 'C')">C. Inducer binds the operator, activating transcription</li>
+        <li onclick="check(this, 'D')">D. RNA polymerase transcribes the structural structural genes continuously</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>161. A uniform disc and a uniform hoop of identical mass and radius spin about their central axes. What is the ratio of the disc's moment of inertia to the hoop's moment of inertia?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 2:1</li>
+        <li onclick="check(this, 'B')">B. 4:1</li>
+        <li onclick="check(this, 'C')">C. 1:4</li>
+        <li onclick="check(this, 'D')">D. 1:2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>162. An ideal gas operating in a Carnot engine absorbs $1000\text{ J}$ of heat from a reservoir at $600\text{ K}$ and rejects heat to a sink at $300\text{ K}$. What is the mechanical work output per cycle?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $500\text{ J}$</li>
+        <li onclick="check(this, 'B')">B. $1000\text{ J}$</li>
+        <li onclick="check(this, 'C')">C. $250\text{ J}$</li>
+        <li onclick="check(this, 'D')">D. Zero</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>163. The velocity of a transverse wave traveling along a stretched string depends on which physical attributes?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The amplitude of the wave and its frequency</li>
+        <li onclick="check(this, 'B')">B. The total length of the string only</li>
+        <li onclick="check(this, 'C')">C. The tension in the string and its linear mass density</li>
+        <li onclick="check(this, 'D')">D. The wave's wavelength and period</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>164. What is the maximum number of structural interference fringes that change location if a thin mica sheet of refractive index $\mu$ and thickness $t$ is placed in one path of a Young's double-slit experiment?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\Delta x = \frac{\mu t}{\lambda}$</li>
+        <li onclick="check(this, 'B')">B. $\Delta n = \frac{(\mu - 1)t}{\lambda}$</li>
+        <li onclick="check(this, 'C')">C. $\Delta n = \frac{\mu \lambda}{t}$</li>
+        <li onclick="check(this, 'D')">D. $\Delta x = (\mu - 1)t$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>165. A parallel-plate capacitor filled with air is charged and then disconnected from the battery. If a dielectric slab is inserted between the plates, what happens to its stored energy and potential difference?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both energy and potential difference decrease</li>
+        <li onclick="check(this, 'B')">B. Energy increases, potential difference decreases</li>
+        <li onclick="check(this, 'C')">C. Energy decreases, potential difference increases</li>
+        <li onclick="check(this, 'D')">D. Both energy and potential difference increase</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>166. Under what specific physical conditions will a real gas deviate most significantly from ideal gas behavior as described by the van der Waals equation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. High temperature and low pressure</li>
+        <li onclick="check(this, 'B')">B. High temperature and high pressure</li>
+        <li onclick="check(this, 'C')">C. Low temperature and low pressure</li>
+        <li onclick="check(this, 'D')">D. Low temperature and high pressure</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>167. What is the total number of alpha ($\alpha$) and beta ($\beta^-$) particles emitted when a Uranium nucleus ($_{92}^{238}\text{U}$) decays into a stable Lead nucleus ($_{82}^{206}\text{Pb}$)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $6\alpha$ and $4\beta$</li>
+        <li onclick="check(this, 'B')">B. $8\alpha$ and $8\beta$</li>
+        <li onclick="check(this, 'C')">C. $8\alpha$ and $6\beta$</li>
+        <li onclick="check(this, 'D')">D. $4\alpha$ and $6\beta$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>168. The work function of a metal surface is $2.5\text{ eV}$. If light of photon energy $4.0\text{ eV}$ strikes the surface, the maximum stopping potential required to cut off the photocurrent is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $4.0\text{ V}$</li>
+        <li onclick="check(this, 'B')">B. $1.5\text{ V}$</li>
+        <li onclick="check(this, 'C')">C. $2.5\text{ V}$</li>
+        <li onclick="check(this, 'D')">D. $6.5\text{ V}$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>169. What type of gate circuit configuration is represented by connecting the output of a two-input NAND gate directly to both inputs of another NAND gate acting as an inverter?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. AND Gate</li>
+        <li onclick="check(this, 'B')">B. OR Gate</li>
+        <li onclick="check(this, 'C')">C. NOT Gate</li>
+        <li onclick="check(this, 'D')">D. NOR Gate</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>170. If the orbital radius of an Earth satellite is increased by a factor of 4, its orbital period changes by a factor of:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 2</li>
+        <li onclick="check(this, 'B')">B. 4</li>
+        <li onclick="check(this, 'C')">C. 8</li>
+        <li onclick="check(this, 'D')">D. 16</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>171. Which of the following spatial spatial arrangements corresponds to the crystalline lattice geometry of a unit cell having parameters $a \neq b \neq c$ and $\alpha = \gamma = 90^\circ, \beta \neq 90^\circ$?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Triclinic</li>
+        <li onclick="check(this, 'B')">B. Monoclinic</li>
+        <li onclick="check(this, 'C')">C. Orthorhombic</li>
+        <li onclick="check(this, 'D')">D. Tetragonal</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>172. The elevation in boiling point of a $0.1\text{ m}$ aqueous solution of $\text{BaCl}_2$ is greater than that of a $0.1\text{ m}$ solution of glucose primarily because:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\text{BaCl}_2$ has a lower molecular mass</li>
+        <li onclick="check(this, 'B')">B. Glucose undergoes association in water</li>
+        <li onclick="check(this, 'C')">C. $\text{BaCl}_2$ is a non-electrolyte solute</li>
+        <li onclick="check(this, 'D')">D. $\text{BaCl}_2$ dissociates into three ions, increasing the van 't Hoff factor ($i = 3$)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>173. What is the value of the standard cell potential ($\text{E}^\circ_{\text{cell}}$) for a spontaneous reaction occurring inside an electrochemical galvanic cell layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Always positive ($\text{E}^\circ > 0$)</li>
+        <li onclick="check(this, 'B')">B. Always negative ($\text{E}^\circ < 0$)</li>
+        <li onclick="check(this, 'C')">C. Equal to zero</li>
+        <li onclick="check(this, 'D')">D. Dependent on electrode mass</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>174. According to the crystal field theory (CFT), the splitting of d-orbitals in an octahedral coordination field creates a higher energy set known as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\text{t}_{2\text{g}}$ orbitals</li>
+        <li onclick="check(this, 'B')">B. $\text{sp}^3\text{d}^2$ arrays</li>
+        <li onclick="check(this, 'C')">C. $\text{e}_\text{g}$ orbitals</li>
+        <li onclick="check(this, 'D')">D. Non-bonding structures</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>175. What major organic product forms when phenol is treated with chloroform ($\text{CHCl}_3$) in the presence of aqueous sodium hydroxide ($\text{NaOH}$)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Salicylaldehyde</li>
+        <li onclick="check(this, 'B')">B. Salicylic acid</li>
+        <li onclick="check(this, 'C')">C. Benzoldehyde</li>
+        <li onclick="check(this, 'D')">D. Picric Acid</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>176. The electrophilic substitution mechanism of benzene involving an acyl chloride in the presence of anhydrous $\text{AlCl}_3$ is called:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Rosenmund Reduction</li>
+        <li onclick="check(this, 'B')">B. Friedel-Crafts Acylation</li>
+        <li onclick="check(this, 'C')">C. Gattermann-Koch reaction</li>
+        <li onclick="check(this, 'D')">D. Clemmensen Reduction</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>177. Which of the following options represents a non-reducing disaccharide carbohydrate that does not reduce Fehling's or Tollen's reagents?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Maltose</li>
+        <li onclick="check(this, 'B')">B. Lactose</li>
+        <li onclick="check(this, 'C')">C. Cellobiose</li>
+        <li onclick="check(this, 'D')">D. Sucrose</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>178. What type of liquid mixture shows a significant positive deviation from Raoult's Law and forms a minimum boiling azeotrope system?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ethanol and Acetone</li>
+        <li onclick="check(this, 'B')">B. Nitric Acid and Water</li>
+        <li onclick="check(this, 'C')">C. Chloroform and Acetone</li>
+        <li onclick="check(this, 'D')">D. Benzene and Toluene</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>179. The specific electronic configuration step where an orbital is filled progressively according to the lowest available energy level is called:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hund's Multiplicity Rule</li>
+        <li onclick="check(this, 'B')">B. Pauli's Exclusion Boundary</li>
+        <li onclick="check(this, 'C')">C. Aufbau Principle</li>
+        <li onclick="check(this, 'D')">D. Rydberg grid matrix</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>180. The addition of a non-volatile solute to a pure liquid solvent results in what changes to its vapor pressure and freezing point?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vapor pressure increases, freezing point decreases</li>
+        <li onclick="check(this, 'B')">B. Both vapor pressure and freezing point decrease</li>
+        <li onclick="check(this, 'C')">C. Vapor pressure decreases, freezing point increases</li>
+        <li onclick="check(this, 'D')">D. Both vapor pressure and freezing point increase</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>181. What functional regulatory parameter limits the maximum conversion rate of the key Calvin cycle enzyme RuBisCO under conditions of high temperature and high oxygen concentrations?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Photorespiration (Oxygenase activity)</li>
+        <li onclick="check(this, 'B')">B. Cyclic photophosphorylation termination</li>
+        <li onclick="check(this, 'C')">C. Carboxylation acceleration</li>
+        <li onclick="check(this, 'D')">D. Ferredoxin denaturation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>182. During the process of oxidative phosphorylation inside the mitochondria, what terminal tracking molecule acts as the final electron acceptor at complex IV?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\text{NAD}^+$</li>
+        <li onclick="check(this, 'B')">B. Cytochrome c</li>
+        <li onclick="check(this, 'C')">C. $\text{H}_2\text{O}$</li>
+        <li onclick="check(this, 'D')">D. Molecular Oxygen ($\text{O}_2$)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>183. Which of the following descriptions accurately defines the target structural site and function of the hormone Antidiuretic Hormone (ADH / Vasopressin)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Proximal Tubule, increases sodium excretion</li>
+        <li onclick="check(this, 'B')">B. Loop of Henle, decreases water clearance</li>
+        <li onclick="check(this, 'C')">C. Collecting Ducts, inserts aquaporins to increase water reabsorption</li>
+        <li onclick="check(this, 'D')">D. Glomerulus matrix, limits plasma filtration</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>184. The method of DNA amplification that utilizes a heat-stable Taq DNA polymerase enzyme to create millions of copies of a target sequence is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Western Blotting Assay</li>
+        <li onclick="check(this, 'B')">B. Polymerase Chain Reaction (PCR)</li>
+        <li onclick="check(this, 'C')">C. Gel Electrophoresis</li>
+        <li onclick="check(this, 'D')">D. Sanger sequencing protocol</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>185. In the human immune system, Type I Major Histocompatibility Complex (MHC-I) molecules present intracellular antigen fragments directly to which cells?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Cytotoxic T-cells ($\text{CD8}^+$)</li>
+        <li onclick="check(this, 'B')">B. Helper T-cells ($\text{CD4}^+$)</li>
+        <li onclick="check(this, 'C')">C. Plasma B-cells</li>
+        <li onclick="check(this, 'D')">D. Mast cells</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>186. What functional second messenger pathway is activated when epinephrine binds to $\beta$-adrenergic receptors on hepatocytes to trigger glycogenolysis?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\text{IP}_3$ / DAG pathway</li>
+        <li onclick="check(this, 'B')">B. Tyrosine kinase autophosphorylation</li>
+        <li onclick="check(this, 'C')">C. Adenylate cyclase activation raising cyclic AMP (cAMP) levels</li>
+        <li onclick="check(this, 'D')">D. Direct nuclear receptor transcription alteration</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>187. The target structural template sequence of an individual transfer RNA (tRNA) molecule that matches and binds an mRNA codon during translation is called the:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Amino acid attachment branch</li>
+        <li onclick="check(this, 'B')">B. T-loop matrix</li>
+        <li onclick="check(this, 'C')">C. Intron segment</li>
+        <li onclick="check(this, 'D')">D. Anticodon loop</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>188. Which of the following factors shifts the oxygen-hemoglobin dissociation curve to the right, reducing hemoglobin's affinity for oxygen (Bohr effect)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Decreased $\text{pCO}_2$ and increased pH</li>
+        <li onclick="check(this, 'B')">B. Increased $\text{pCO}_2$, increased temperature, and decreased pH</li>
+        <li onclick="check(this, 'C')">C. Decreased temperature and decreased 2,3-BPG levels</li>
+        <li onclick="check(this, 'D')">D. Hyperventilation causing respiratory alkalosis</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>189. What specialized embryonic layer gives rise to the structures of the human central nervous system (brain and spinal cord) during neurulation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ectoderm</li>
+        <li onclick="check(this, 'B')">B. Endoderm</li>
+        <li onclick="check(this, 'C')">C. Mesoderm</li>
+        <li onclick="check(this, 'D')">D. Trophoblast shell</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>190. The process by which a bacterial cell incorporates fragments of naked, foreign DNA from its surrounding medium into its own genome is known as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Transduction</li>
+        <li onclick="check(this, 'B')">B. Conjugation</li>
+        <li onclick="check(this, 'C')">C. Transformation</li>
+        <li onclick="check(this, 'D')">D. Transposition</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>191. A block slides down a rough incline at a constant velocity. What is the relationship between the coefficient of kinetic friction ($\mu_k$) and the angle of inclination ($\theta$)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\mu_k = \sin\theta$</li>
+        <li onclick="check(this, 'B')">B. $\mu_k = \tan\theta$</li>
+        <li onclick="check(this, 'C')">C. $\mu_k = \cos\theta$</li>
+        <li onclick="check(this, 'D')">D. $\mu_k = \cot\theta$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>192. Two step-up transformers have turns ratios of 1:10 and 1:20. If they are connected in series, the net voltage amplification factor is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 30</li>
+        <li onclick="check(this, 'B')">B. 10</li>
+        <li onclick="check(this, 'C')">C. 15</li>
+        <li onclick="check(this, 'D')">D. 200</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>193. What is the shape of a liquid meniscus inside a capillary tube if the angle of contact between the liquid and the tube walls is obtuse (greater than $90^\circ$)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Convex</li>
+        <li onclick="check(this, 'B')">B. Concave</li>
+        <li onclick="check(this, 'C')">C. Flat horizontal</li>
+        <li onclick="check(this, 'D')">D. Irregular</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>194. In a Young's double-slit experiment layout, if the entire apparatus is immersed inside a liquid medium of refractive index $\mu$, the fringe width ($\beta$) changes to:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\beta' = \mu \cdot \beta$</li>
+        <li onclick="check(this, 'B')">B. $\beta' = \beta$</li>
+        <li onclick="check(this, 'C')">C. $\beta' = \beta / \mu$</li>
+        <li onclick="check(this, 'D')">D. $\beta' = \beta / \mu^2$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>195. Which element contains the maximum number of unpaired d-electrons in its $+2$ oxidation state ground state electronic layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\text{Cr}$ (Atomic number = 24)</li>
+        <li onclick="check(this, 'B')">B. $\text{Mn}$ (Atomic number = 25)</li>
+        <li onclick="check(this, 'C')">C. $\text{Fe}$ (Atomic number = 26)</li>
+        <li onclick="check(this, 'D')">D. $\text{Co}$ (Atomic number = 27)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>196. The organic reduction of an ester to an alcohol mixture using lithium aluminum hydride ($\text{LiAlH}_4$) proceeds via what structural intermediate stage sequence?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Carbocation rearrangement</li>
+        <li onclick="check(this, 'B')">B. Free-radical dimerization</li>
+        <li onclick="check(this, 'C')">C. Carbanion formation</li>
+        <li onclick="check(this, 'D')">D. Nucleophilic acyl substitution yielding an aldehyde intermediate</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>197. The principal functional enzyme responsible for unwinding the double-stranded DNA helix at the replication fork during replication is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. DNA Helicase</li>
+        <li onclick="check(this, 'B')">B. DNA Topoisomerase</li>
+        <li onclick="check(this, 'C')">C. DNA Primase</li>
+        <li onclick="check(this, 'D')">D. DNA Ligase</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>198. Deficiency of the adrenal cortex hormone cortisol leads to which of the following clinical metabolic conditions?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Cushing's Syndrome</li>
+        <li onclick="check(this, 'B')">B. Acromegaly</li>
+        <li onclick="check(this, 'C')">C. Addison's Disease</li>
+        <li onclick="check(this, 'D')">D. Grave's Disease</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>199. What ecological configuration describes an interaction where one species is harmed while the other remains completely unaffected ($\text{-}, 0$)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Commensalism</li>
+        <li onclick="check(this, 'B')">B. Amensalism</li>
+        <li onclick="check(this, 'C')">C. Parasitism</li>
+        <li onclick="check(this, 'D')">D. Competition</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>200. The mathematical equation describing the relationship between the velocity of an enzyme-catalyzed reaction and the substrate concentration is known as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Michaelis-Menten Equation</li>
+        <li onclick="check(this, 'B')">B. Arrhenius Kinetics Equation</li>
+        <li onclick="check(this, 'C')">C. Hardy-Weinberg Equation</li>
+        <li onclick="check(this, 'D')">D. Nernst Equilibrium Equation</li>
+    </ul>
+</div>
+
+        
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

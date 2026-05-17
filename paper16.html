@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 16 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+       
+       <div class="question" data-answer="A">
+    <p>1. Which of the following instruments is used for measuring the intensity of sound?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Audiometer</li>
+        <li onclick="check(this, 'B')">B. Anemometer</li>
+        <li onclick="check(this, 'C')">C. Chronometer</li>
+        <li onclick="check(this, 'D')">D. Lactometer</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>2. What is the SI unit of electric field intensity?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Coulomb</li>
+        <li onclick="check(this, 'B')">B. Newton per Coulomb</li>
+        <li onclick="check(this, 'C')">C. Volt</li>
+        <li onclick="check(this, 'D')">D. Joule per Coulomb</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>3. A person standing in a stationary bus falls backward when the bus suddenly starts moving. This is an example of which of the following?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Inertia of Direction</li>
+        <li onclick="check(this, 'B')">B. Inertia of Motion</li>
+        <li onclick="check(this, 'C')">C. Inertia of Rest</li>
+        <li onclick="check(this, 'D')">D. Conservation of Momentum</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>4. The escape velocity from the surface of the Earth is approximately equal to:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 9.8 km/s</li>
+        <li onclick="check(this, 'B')">B. 4.2 km/s</li>
+        <li onclick="check(this, 'C')">C. 7.9 km/s</li>
+        <li onclick="check(this, 'D')">D. 11.2 km/s</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>5. Why do water droplets acquire a perfectly spherical shape when falling freely?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Due to surface tension</li>
+        <li onclick="check(this, 'B')">B. Due to gravitational force</li>
+        <li onclick="check(this, 'C')">C. Due to atmospheric pressure</li>
+        <li onclick="check(this, 'D')">D. Due to viscosity</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>6. What type of electromagnetic radiation has the highest frequency in the electromagnetic spectrum?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. X-rays</li>
+        <li onclick="check(this, 'B')">B. Gamma rays</li>
+        <li onclick="check(this, 'C')">C. Ultraviolet rays</li>
+        <li onclick="check(this, 'D')">D. Radio waves</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>7. The phenomenon of Total Internal Reflection occurs when light travels from a:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Denser medium to a rarer medium</li>
+        <li onclick="check(this, 'B')">B. Rarer medium to a denser medium</li>
+        <li onclick="check(this, 'C')">C. Medium of same refractive index</li>
+        <li onclick="check(this, 'D')">D. Vacuum to any medium</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>8. Which type of mirror is used as a rear-view mirror in motor vehicles to view oncoming traffic?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Concave mirror</li>
+        <li onclick="check(this, 'B')">B. Plane mirror</li>
+        <li onclick="check(this, 'C')">C. Convex mirror</li>
+        <li onclick="check(this, 'D')">D. Cylindrical mirror</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>9. What is the fundamental working principle behind the functioning of an optical fiber?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Scattering of light</li>
+        <li onclick="check(this, 'B')">B. Interference of light</li>
+        <li onclick="check(this, 'C')">C. Refraction of light</li>
+        <li onclick="check(this, 'D')">D. Total internal reflection</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>10. What eye defect is caused due to the elongation of the eyeball, making a person unable to see distant objects clearly?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hypermetropia</li>
+        <li onclick="check(this, 'B')">B. Myopia</li>
+        <li onclick="check(this, 'C')">C. Presbyopia</li>
+        <li onclick="check(this, 'D')">D. Astigmatism</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>11. The resistance of a conductor is inversely proportional to which of its physical properties?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Area of cross-section</li>
+        <li onclick="check(this, 'B')">B. Length of the conductor</li>
+        <li onclick="check(this, 'C')">C. Temperature</li>
+        <li onclick="check(this, 'D')">D. Resistivity</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>12. Which device is used to detect the presence and direction of a minuscule electric current in a circuit?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ammeter</li>
+        <li onclick="check(this, 'B')">B. Voltmeter</li>
+        <li onclick="check(this, 'C')">C. Galvanometer</li>
+        <li onclick="check(this, 'D')">D. Rheostat</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>13. Inside a uniform bar magnet, the magnetic field lines move in which direction?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. From North pole to South pole</li>
+        <li onclick="check(this, 'B')">B. From East pole to West pole</li>
+        <li onclick="check(this, 'C')">C. In a completely random direction</li>
+        <li onclick="check(this, 'D')">D. From South pole to North pole</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>14. Nuclear reactors operate primarily on the principle of controlled:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Nuclear fission</li>
+        <li onclick="check(this, 'B')">B. Nuclear fusion</li>
+        <li onclick="check(this, 'C')">C. Radioactive decay</li>
+        <li onclick="check(this, 'D')">D. Spontaneous combustion</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>15. What type of nuclear reaction is responsible for the massive release of energy inside the core of the Sun?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Controlled Nuclear Fission</li>
+        <li onclick="check(this, 'B')">B. Uncontrolled Nuclear Fusion</li>
+        <li onclick="check(this, 'C')">C. Chemical chain reactions</li>
+        <li onclick="check(this, 'D')">D. Alpha transformation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>16. Kepler's Second Law of Planetary Motion (Law of Areas) is a direct consequence of the conservation of:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Linear Momentum</li>
+        <li onclick="check(this, 'B')">B. Kinetic Energy</li>
+        <li onclick="check(this, 'C')">C. Angular Momentum</li>
+        <li onclick="check(this, 'D')">D. Total Mass</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>17. Why does a piece of ice wrapped in a woolen blanket not melt quickly?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Wool is a bad conductor of heat, preventing external heat from entering</li>
+        <li onclick="check(this, 'B')">B. Wool cools down the ice below 0 degrees</li>
+        <li onclick="check(this, 'C')">C. Wool radiates cold energy inward</li>
+        <li onclick="check(this, 'D')">D. Wool absorbs the moisture completely</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>18. Sound waves cannot travel through which of the following media?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Solid steel bars</li>
+        <li onclick="check(this, 'B')">B. Liquid water</li>
+        <li onclick="check(this, 'C')">C. Hydrogen gas</li>
+        <li onclick="check(this, 'D')">D. Absolute vacuum</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>19. The loudness or volume of a sound wave is primarily determined by its:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Frequency</li>
+        <li onclick="check(this, 'B')">B. Amplitude</li>
+        <li onclick="check(this, 'C')">C. Wavelength</li>
+        <li onclick="check(this, 'D')">D. Speed</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>20. What is the value of absolute zero temperature on the Celsius scale?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 0°C</li>
+        <li onclick="check(this, 'B')">B. -100°C</li>
+        <li onclick="check(this, 'C')">C. -273.15°C</li>
+        <li onclick="check(this, 'D')">D. -32°C</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>21. Who discovered the neutron, the subatomic particle present inside the nucleus of an atom?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. J. Chadwick</li>
+        <li onclick="check(this, 'B')">B. J.J. Thomson</li>
+        <li onclick="check(this, 'C')">C. E. Rutherford</li>
+        <li onclick="check(this, 'D')">D. John Dalton</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>22. Elements or atoms having the same mass number but different atomic numbers are known as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Isotopes</li>
+        <li onclick="check(this, 'B')">B. Isotones</li>
+        <li onclick="check(this, 'C')">C. Isobars</li>
+        <li onclick="check(this, 'D')">D. Allotropes</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>23. What is the chemical name of the compound commonly known as 'Baking Soda'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sodium Carbonate</li>
+        <li onclick="check(this, 'B')">B. Calcium Sulphate</li>
+        <li onclick="check(this, 'C')">C. Sodium Chloride</li>
+        <li onclick="check(this, 'D')">D. Sodium Bicarbonate</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>24. Which acid is present inside the sting of a honeybee or an ant, causing irritation and burning pain?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Acetic Acid</li>
+        <li onclick="check(this, 'B')">B. Methanoic Acid / Formic Acid</li>
+        <li onclick="check(this, 'C')">C. Citric Acid</li>
+        <li onclick="check(this, 'D')">D. Oxalic Acid</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>25. The process of heating an ore strongly in the presence of excess air below its melting point is called:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Roasting</li>
+        <li onclick="check(this, 'B')">B. Calcination</li>
+        <li onclick="check(this, 'C')">C. Smelting</li>
+        <li onclick="check(this, 'D')">D. Refining</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>26. Brass is an alloy consisting primarily of which of the following metals?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Copper and Tin</li>
+        <li onclick="check(this, 'B')">B. Lead and Tin</li>
+        <li onclick="check(this, 'C')">C. Copper and Zinc</li>
+        <li onclick="check(this, 'D')">D. Iron and Chromium</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>27. Which of the following elements is a non-metal that remains in a liquid state at room temperature?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mercury</li>
+        <li onclick="check(this, 'B')">B. Bromine</li>
+        <li onclick="check(this, 'C')">C. Chlorine</li>
+        <li onclick="check(this, 'D')">D. Phosphorus</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>28. What allotrope of carbon has a two-dimensional hexagonal lattice structural layer and is an excellent conductor of electricity?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Graphene</li>
+        <li onclick="check(this, 'B')">B. Diamond</li>
+        <li onclick="check(this, 'C')">C. Fullerene</li>
+        <li onclick="check(this, 'D')">D. Coke</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>29. What is the primary constituent gas present inside Compressed Natural Gas (CNG)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Propane</li>
+        <li onclick="check(this, 'B')">B. Butane</li>
+        <li onclick="check(this, 'C')">C. Ethane</li>
+        <li onclick="check(this, 'D')">D. Methane</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>30. The process of vulcanization involves heating raw rubber with which non-metallic element to increase its elasticity and strength?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Carbon</li>
+        <li onclick="check(this, 'B')">B. Silicon</li>
+        <li onclick="check(this, 'C')">C. Sulphur</li>
+        <li onclick="check(this, 'D')">D. Phosphorus</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>31. Which of the following is an example of a chemical change?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Souring of milk</li>
+        <li onclick="check(this, 'B')">B. Melting of candle wax</li>
+        <li onclick="check(this, 'C')">C. Dissolution of sugar in water</li>
+        <li onclick="check(this, 'D')">D. Sublimation of camphor</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>32. What type of bonding involves the complete transfer of valence electrons from a metallic element to a non-metal element?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Covalent Bonding</li>
+        <li onclick="check(this, 'B')">B. Ionic / Electrovalent Bonding</li>
+        <li onclick="check(this, 'C')">C. Coordinate Bonding</li>
+        <li onclick="check(this, 'D')">D. Metallic Bonding</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>33. The pH of an acidic solution is always:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Equal to 7</li>
+        <li onclick="check(this, 'B')">B. Greater than 7</li>
+        <li onclick="check(this, 'C')">C. Greater than 14</li>
+        <li onclick="check(this, 'D')">D. Less than 7</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>34. Which gas is released when a metal reacts with dilute hydrochloric acid?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chlorine gas</li>
+        <li onclick="check(this, 'B')">B. Oxygen gas</li>
+        <li onclick="check(this, 'C')">C. Hydrogen gas</li>
+        <li onclick="check(this, 'D')">D. Carbon dioxide</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>35. Permanent hardness of water is caused due to the presence of soluble sulphates and chlorides of:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Calcium and Magnesium</li>
+        <li onclick="check(this, 'B')">B. Sodium and Potassium</li>
+        <li onclick="check(this, 'C')">C. Iron and Zinc</li>
+        <li onclick="check(this, 'D')">D. Lead and Copper</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>36. What catalyst is used in the industrial hydrogenation of vegetable oils to form vanaspati ghee?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Iron filings</li>
+        <li onclick="check(this, 'B')">B. Finely divided Nickel</li>
+        <li onclick="check(this, 'C')">C. Platinum wire</li>
+        <li onclick="check(this, 'D')">D. Manganese dioxide</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>37. What law states that at a constant temperature, the volume of a given mass of gas is inversely proportional to its pressure?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Charles's Law</li>
+        <li onclick="check(this, 'B')">B. Avogadro's Law</li>
+        <li onclick="check(this, 'C')">C. Gay-Lussac's Law</li>
+        <li onclick="check(this, 'D')">D. Boyle's Law</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>38. Which chemical element is primarily used for coating iron sheets during the process of Galvanization to prevent rusting?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tin</li>
+        <li onclick="check(this, 'B')">B. Chromium</li>
+        <li onclick="check(this, 'C')">C. Zinc</li>
+        <li onclick="check(this, 'D')">D. Aluminum</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>39. An aqueous solution turns red litmus paper blue. Its pH value is likely to be:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 4</li>
+        <li onclick="check(this, 'B')">B. 9</li>
+        <li onclick="check(this, 'C')">C. 7</li>
+        <li onclick="check(this, 'D')">D. 1</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>40. What is the core chemical composition formula of Plaster of Paris?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\text{CaSO}_4 \cdot \frac{1}{2}\text{H}_2\text{O}$</li>
+        <li onclick="check(this, 'B')">B. $\text{CaSO}_4 \cdot 2\text{H}_2\text{O}$</li>
+        <li onclick="check(this, 'C')">C. $\text{CuSO}_4 \cdot 5\text{H}_2\text{O}$</li>
+        <li onclick="check(this, 'D')">D. $\text{Na}_2\text{CO}_3 \cdot 10\text{H}_2\text{O}$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>41. Which cell organelle is widely known as the 'Powerhouse of the Cell' because it synthesizes ATP molecules?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lysosome</li>
+        <li onclick="check(this, 'B')">B. Golgi apparatus</li>
+        <li onclick="check(this, 'C')">C. Mitochondria</li>
+        <li onclick="check(this, 'D')">D. Endoplasmic reticulum</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>42. Plant cell walls are primarily composed of which of the following complex carbohydrate matrices?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Cellulose</li>
+        <li onclick="check(this, 'B')">B. Glycogen</li>
+        <li onclick="check(this, 'C')">C. Chitin</li>
+        <li onclick="check(this, 'D')">D. Starch</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>43. Which type of simple permanent plant tissue contains cells with highly thickened lignified cell walls and provides mechanical strength?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Parenchyma</li>
+        <li onclick="check(this, 'B')">B. Sclerenchyma</li>
+        <li onclick="check(this, 'C')">C. Collenchyma</li>
+        <li onclick="check(this, 'D')">D. Aerenchyma</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>44. Human beings have how many total pairs of chromosomes inside every somatic cell nucleus?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 46 pairs</li>
+        <li onclick="check(this, 'B')">B. 22 pairs</li>
+        <li onclick="check(this, 'C')">C. 24 pairs</li>
+        <li onclick="check(this, 'D')">D. 23 pairs</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>45. Bile juice, which helps in the emulsification and digestion of fats, is secreted by which organ?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Liver</li>
+        <li onclick="check(this, 'B')">B. Pancreas</li>
+        <li onclick="check(this, 'C')">C. Gallbladder</li>
+        <li onclick="check(this, 'D')">D. Stomach</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>46. In the human respiratory system, the exchange of gases ($\text{O}_2$ and $\text{CO}_2$) takes place inside which structure?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bronchioles</li>
+        <li onclick="check(this, 'B')">B. Trachea</li>
+        <li onclick="check(this, 'C')">C. Alveoli</li>
+        <li onclick="check(this, 'D')">D. Larynx</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>47. Which components of blood are primarily responsible for fighting infections and generating immune responses?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Red Blood Corpuscles (Erythrocytes)</li>
+        <li onclick="check(this, 'B')">B. White Blood Corpuscles (Leukocytes)</li>
+        <li onclick="check(this, 'C')">C. Blood Platelets (Thrombocytes)</li>
+        <li onclick="check(this, 'D')">D. Plasma proteins</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>48. What is the structural and functional filtration unit of the human excretory kidney system?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Nephron</li>
+        <li onclick="check(this, 'B')">B. Neuron</li>
+        <li onclick="check(this, 'C')">C. Alveolus</li>
+        <li onclick="check(this, 'D')">D. Nephridia</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>49. Which portion of the human brain controls involuntary vital functions such as heartbeat, blood pressure, and respiration?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Cerebrum</li>
+        <li onclick="check(this, 'B')">B. Cerebellum</li>
+        <li onclick="check(this, 'C')">C. Hypothalamus</li>
+        <li onclick="check(this, 'D')">D. Medulla Oblongata</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>50. Deficiency of Vitamin D in children leads to which of the following diseases?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Scurvy</li>
+        <li onclick="check(this, 'B')">B. Beriberi</li>
+        <li onclick="check(this, 'C')">C. Rickets</li>
+        <li onclick="check(this, 'D')">D. Pellagra</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>51. Penicillin, the world's first effective broad-spectrum antibiotic, was isolated from which group of organisms?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bacteria</li>
+        <li onclick="check(this, 'B')">B. Fungi</li>
+        <li onclick="check(this, 'C')">C. Algae</li>
+        <li onclick="check(this, 'D')">D. Protozoa</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>52. Which plant hormone is primarily responsible for promoting cell division and delaying leaf senescence?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Auxin</li>
+        <li onclick="check(this, 'B')">B. Gibberellin</li>
+        <li onclick="check(this, 'C')">C. Abscisic Acid</li>
+        <li onclick="check(this, 'D')">D. Cytokinin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>53. Kala-azar (visceral leishmaniasis) is a tropical disease transmitted by the bite of infected:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sandfly</li>
+        <li onclick="check(this, 'B')">B. Tsetse fly</li>
+        <li onclick="check(this, 'C')">C. Anopheles mosquito</li>
+        <li onclick="check(this, 'D')">D. Housefly</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>54. Double fertilization is a unique and characteristic feature observed in which group of plants?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bryophytes</li>
+        <li onclick="check(this, 'B')">B. Pteridophytes</li>
+        <li onclick="check(this, 'C')">C. Angiosperms</li>
+        <li onclick="check(this, 'D')">D. Gymnosperms</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>55. Which of the following endocrine glands is widely referred to as the 'Master Gland' of the human body?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Thyroid gland</li>
+        <li onclick="check(this, 'B')">B. Pituitary gland</li>
+        <li onclick="check(this, 'C')">C. Adrenal gland</li>
+        <li onclick="check(this, 'D')">D. Pancreas</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>56. What type of blood vessels carry oxygenated blood away from the heart to various parts of the human body?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Arteries</li>
+        <li onclick="check(this, 'B')">B. Veins</li>
+        <li onclick="check(this, 'C')">C. Capillaries</li>
+        <li onclick="check(this, 'D')">D. Lymphatics</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>57. Which of the following blood groups is designated as the 'Universal Donor'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. AB positive</li>
+        <li onclick="check(this, 'B')">B. A positive</li>
+        <li onclick="check(this, 'C')">C. O negative</li>
+        <li onclick="check(this, 'D')">D. B negative</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>58. The concept of 'Survival of the Fittest' and natural selection as the mechanism for evolution was proposed by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jean-Baptiste Lamarck</li>
+        <li onclick="check(this, 'B')">B. Gregor Mendel</li>
+        <li onclick="check(this, 'C')">C. Hugo de Vries</li>
+        <li onclick="check(this, 'D')">D. Charles Darwin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>59. Which ecosystem component serves as the primary link converting solar radiant energy into stable chemical biomass energy?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Autotrophs (Green Plants)</li>
+        <li onclick="check(this, 'B')">B. Herbivores</li>
+        <li onclick="check(this, 'C')">C. Decomposers</li>
+        <li onclick="check(this, 'D')">D. Apex predators</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>60. What structural compound inside green plant tissues captures light photons to trigger the photolysis of water during photosynthesis?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Carotenoid pigment</li>
+        <li onclick="check(this, 'B')">B. Chlorophyll</li>
+        <li onclick="check(this, 'C')">C. Xanthophyll</li>
+        <li onclick="check(this, 'D')">D. Anthocyanin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>61. A dynamic physical body covering equal distances in equal intervals of time along a perfectly linear path is said to possess:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Uniform Acceleration</li>
+        <li onclick="check(this, 'B')">B. Non-uniform Velocity</li>
+        <li onclick="check(this, 'C')">C. Uniform Velocity</li>
+        <li onclick="check(this, 'D')">D. Variable Speed</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>62. What type of energy transformation sequence occurs inside a standard commercial dry cell battery when it powers a circuit?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chemical energy to Electrical energy</li>
+        <li onclick="check(this, 'B')">B. Electrical energy to Chemical energy</li>
+        <li onclick="check(this, 'C')">C. Mechanical energy to Electrical energy</li>
+        <li onclick="check(this, 'D')">D. Thermal energy to Kinetic energy</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>63. The apparent change in the frequency of a wave due to the relative motion between the source of the wave and its observer is called:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Raman Effect</li>
+        <li onclick="check(this, 'B')">B. Tyndall Effect</li>
+        <li onclick="check(this, 'C')">C. Zeeman Effect</li>
+        <li onclick="check(this, 'D')">D. Doppler Effect</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>64. At what precise temperature configuration do both the Fahrenheit and Celsius scale readings show the exact same numeric value?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 40°</li>
+        <li onclick="check(this, 'B')">B. -40°</li>
+        <li onclick="check(this, 'C')">C. 0°</li>
+        <li onclick="check(this, 'D')">D. -100°</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>65. What physical metric describes the rate of change of linear momentum experienced by an object over a period of time?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Work Done</li>
+        <li onclick="check(this, 'B')">B. Kinetic Power</li>
+        <li onclick="check(this, 'C')">C. Applied Force</li>
+        <li onclick="check(this, 'D')">D. Torque</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>66. The distinct blue color of a clear sky during daytime hours is primarily caused by which optical phenomenon?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Rayleigh scattering of light</li>
+        <li onclick="check(this, 'B')">B. Refraction through atmospheric grids</li>
+        <li onclick="check(this, 'C')">C. Total Internal Reflection</li>
+        <li onclick="check(this, 'D')">D. Polarization by ozone molecules</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>67. Which fundamental force of nature holds subatomic nucleons (protons and neutrons) bound together inside an atomic nucleus?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gravitational Force</li>
+        <li onclick="check(this, 'B')">B. Electromagnetic Force</li>
+        <li onclick="check(this, 'C')">C. Weak Nuclear Force</li>
+        <li onclick="check(this, 'D')">D. Strong Nuclear Force</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>68. What physical property of liquid systems causes them to naturally oppose any relative sliding motion between adjacent fluid layers?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Surface Tension</li>
+        <li onclick="check(this, 'B')">B. Viscosity</li>
+        <li onclick="check(this, 'C')">C. Capillarity</li>
+        <li onclick="check(this, 'D')">D. Buoyancy</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>69. What type of electromagnetic wavefronts are utilized inside SONAR systems to map underwater ocean typography layouts?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Infrasonic waves</li>
+        <li onclick="check(this, 'B')">B. Radar microwave pulses</li>
+        <li onclick="check(this, 'C')">C. Ultrasonic sound waves</li>
+        <li onclick="check(this, 'D')">D. Laser tracks</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>70. If an object is placed exactly at the Center of Curvature in front of a concave mirror, the image formed will be:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Real, inverted, and of the same size</li>
+        <li onclick="check(this, 'B')">B. Virtual, erect, and highly magnified</li>
+        <li onclick="check(this, 'C')">C. Real, erect, and diminished</li>
+        <li onclick="check(this, 'D')">D. Virtual, inverted, and diminished</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>71. What property of chemical elements represents the relative tendency of an atom to attract shared pairs of electrons toward itself in a covalent bond?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Electron Affinity</li>
+        <li onclick="check(this, 'B')">B. Electronegativity</li>
+        <li onclick="check(this, 'C')">C. Ionization Potential</li>
+        <li onclick="check(this, 'D')">D. Metallic Character</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>72. Which raw gas is synthesized in large quantities via the industrial Haber's Process network framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Nitric Acid vapor</li>
+        <li onclick="check(this, 'B')">B. Chlorine gas</li>
+        <li onclick="check(this, 'C')">C. Sulphur Dioxide</li>
+        <li onclick="check(this, 'D')">D. Ammonia Gas ($\text{NH}_3$)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>73. Radioactive disintegration of unstable isotopes emitting a beta particle causes the resulting daughter element to experience:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. An increase of 1 in atomic number</li>
+        <li onclick="check(this, 'B')">B. A decrease of 2 in atomic number</li>
+        <li onclick="check(this, 'C')">C. An increase of 4 in mass number</li>
+        <li onclick="check(this, 'D')">D. No change anywhere</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>74. What acidic chemical composition formula corresponds to the industrial reagent widely called 'Oil of Vitriol'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $\text{HNO}_3$</li>
+        <li onclick="check(this, 'B')">B. $\text{HCl}$</li>
+        <li onclick="check(this, 'C')">C. $\text{H}_2\text{SO}_4$</li>
+        <li onclick="check(this, 'D')">D. $\text{CH}_3\text{COOH}$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>75. What fundamental rule states that no two electrons inside a single isolated atom can possess the exact same set of all four quantum numbers?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hund's Rule of Maximum Multiplicity</li>
+        <li onclick="check(this, 'B')">B. Pauli's Exclusion Principle</li>
+        <li onclick="check(this, 'C')">C. Aufbau Building Principle</li>
+        <li onclick="check(this, 'D')">D. Heisenberg Uncertainty Rule</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>76. Which gas is the main component of Liquefied Petroleum Gas (LPG) used for domestic cooking purposes?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Methane</li>
+        <li onclick="check(this, 'B')">B. Ethane</li>
+        <li onclick="check(this, 'C')">C. Hydrogen</li>
+        <li onclick="check(this, 'D')">D. Butane</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>77. White phosphorus is always stored immersed inside which liquid medium to prevent spontaneous combustion in air?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Cold Water</li>
+        <li onclick="check(this, 'B')">B. Kerosene Oil</li>
+        <li onclick="check(this, 'C')">C. Ethyl Alcohol</li>
+        <li onclick="check(this, 'D')">D. Liquid Acetone</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>78. Which of the following elements has the lowest electronegativity in the periodic table?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Fluorine</li>
+        <li onclick="check(this, 'B')">B. Helium</li>
+        <li onclick="check(this, 'C')">C. Cesium</li>
+        <li onclick="check(this, 'D')">D. Sodium</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>79. What type of chemical reaction involves both a simultaneous oxidation process and a reduction process?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Displacement reaction</li>
+        <li onclick="check(this, 'B')">B. Redox reaction</li>
+        <li onclick="check(this, 'C')">C. Neutralization process</li>
+        <li onclick="check(this, 'D')">D. Polymerization</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>80. Acid rain is primarily caused by environmental atmospheric pollution due to excessive emissions of which gases?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Carbon Monoxide and Carbon Dioxide</li>
+        <li onclick="check(this, 'B')">B. Methane and Ozone</li>
+        <li onclick="check(this, 'C')">C. Oxygen and Nitrogen</li>
+        <li onclick="check(this, 'D')">D. Sulphur Dioxide and Oxides of Nitrogen</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>81. Which plant vascular tissue acts as the primary pipeline network for transporting synthesized organic food materials from leaves to other parts?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Xylem Vessels</li>
+        <li onclick="check(this, 'B')">B. Tracheids</li>
+        <li onclick="check(this, 'C')">C. Phloem</li>
+        <li onclick="check(this, 'D')">D. Cambium Layers</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>82. What type of cell division yields four non-identical daughter gamete cells containing half the original chromosome count?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Meiosis</li>
+        <li onclick="check(this, 'B')">B. Mitosis</li>
+        <li onclick="check(this, 'C')">C. Binary Fission</li>
+        <li onclick="check(this, 'D')">D. Amitosis</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>83. What structural cell organelle contains digestive enzymes capable of breaking down waste materials and is known as the 'Suicide Bag'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Centrosome</li>
+        <li onclick="check(this, 'B')">B. Ribosome</li>
+        <li onclick="check(this, 'C')">C. Peroxisome</li>
+        <li onclick="check(this, 'D')">D. Lysosome</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>84. Which biological vitamin compound is essential for synthesis processes tracking blood coagulation pathways to avoid internal hemorrhage?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vitamin C</li>
+        <li onclick="check(this, 'B')">B. Vitamin K</li>
+        <li onclick="check(this, 'C')">C. Vitamin A</li>
+        <li onclick="check(this, 'D')">D. Vitamin E</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>85. Insulin hormone, which regulates the concentration level of glucose in blood, is secreted by which specific cells?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Beta cells of Islets of Langerhans</li>
+        <li onclick="check(this, 'B')">B. Alpha cells of Pancreas</li>
+        <li onclick="check(this, 'C')">C. Hepatocytes inside Liver</li>
+        <li onclick="check(this, 'D')">D. Adrenal cortex structures</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>86. Malaria is a protozoan disease caused by the parasite Plasmodium. Which organism acts as the vector for this disease?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Male Anopheles mosquito</li>
+        <li onclick="check(this, 'B')">B. Female Culex mosquito</li>
+        <li onclick="check(this, 'C')">C. Female Anopheles mosquito</li>
+        <li onclick="check(this, 'D')">D. Female Aedes mosquito</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>87. What gaseous plant hormone triggers and accelerates the natural ripening processes of raw fruits?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Abscisic Acid</li>
+        <li onclick="check(this, 'B')">B. Auxin paste</li>
+        <li onclick="check(this, 'C')">C. Gibberellic Acid</li>
+        <li onclick="check(this, 'D')">D. Ethylene</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>88. What biological structure forms the outer protective frame barrier covering individual nerve cell axons, enabling high-speed signal tracking?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dendrite branch</li>
+        <li onclick="check(this, 'B')">B. Myelin Sheath</li>
+        <li onclick="check(this, 'C')">C. Synaptic cleft mesh</li>
+        <li onclick="check(this, 'D')">D. Ranvier Node array</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>89. Which structural bone component is recognized as the longest and strongest bone present in the human skeletal body framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Femur (Thigh bone)</li>
+        <li onclick="check(this, 'B')">B. Stapes (Ear bone)</li>
+        <li onclick="check(this, 'C')">C. Humerus tracking</li>
+        <li onclick="check(this, 'D')">D. Tibia bar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>90. What specific category of plant adaptation allows mangrove plants to grow in swampy, waterlogged soils with roots growing upward to take in oxygen?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Epiphytic roots</li>
+        <li onclick="check(this, 'B')">B. Haustorial roots</li>
+        <li onclick="check(this, 'C')">C. Pneumatophores (Respiratory roots)</li>
+        <li onclick="check(this, 'D')">D. Prop roots</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>91. What physical phenomenon describes the sudden bending of a straight stick when it is partially immersed in a container of water?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Reflection of light</li>
+        <li onclick="check(this, 'B')">B. Refraction of light</li>
+        <li onclick="check(this, 'C')">C. Diffraction of wavefronts</li>
+        <li onclick="check(this, 'D')">D. Total scattering</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>92. What is the value of acceleration due to gravity ($g$) at the center of the Earth?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 9.8 $\text{m/s}^2$</li>
+        <li onclick="check(this, 'B')">B. 11.2 $\text{m/s}^2$</li>
+        <li onclick="check(this, 'C')">C. Infinite</li>
+        <li onclick="check(this, 'D')">D. Zero</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>93. Which unit is explicitly configured to measure the total raw optical power or focal structural capacity of lenses?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dioptre</li>
+        <li onclick="check(this, 'B')">B. Candela</li>
+        <li onclick="check(this, 'C')">C. Lumen</li>
+        <li onclick="check(this, 'D')">D. Watt</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>94. Commercial electric power distribution tracking grids measure power consumption usage markers using what functional units?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Volt-Ampere</li>
+        <li onclick="check(this, 'B')">B. Watt-hour</li>
+        <li onclick="check(this, 'C')">C. Kilowatt-hour (kWh)</li>
+        <li onclick="check(this, 'D')">D. Joule per second</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>95. What structural category of elements display intermediate properties bridging metallic domains and non-metallic regions together?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Halogens</li>
+        <li onclick="check(this, 'B')">B. Metalloids</li>
+        <li onclick="check(this, 'C')">C. Noble gases</li>
+        <li onclick="check(this, 'D')">D. Lanthanides</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>96. What gas is evolved during the thermal decomposition of Calcium Carbonate ($\text{CaCO}_3$)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Carbon Dioxide ($\text{CO}_2$)</li>
+        <li onclick="check(this, 'B')">B. Oxygen Gas</li>
+        <li onclick="check(this, 'C')">C. Carbon Monoxide</li>
+        <li onclick="check(this, 'D')">D. Hydrogen Gas</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>97. What structural functional compound binds oxygen molecules reversibly to distribute them throughout the human vascular system via RBC units?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Myoglobin mesh</li>
+        <li onclick="check(this, 'B')">B. Blood Plasma</li>
+        <li onclick="check(this, 'C')">C. Hemoglobin</li>
+        <li onclick="check(this, 'D')">D. Fibrinogen layers</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>98. The deficiency of which of the following vitamins causes Night Blindness in humans?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vitamin B1</li>
+        <li onclick="check(this, 'B')">B. Vitamin C</li>
+        <li onclick="check(this, 'C')">C. Vitamin E</li>
+        <li onclick="check(this, 'D')">D. Vitamin A</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>99. What specialized layer-3 biological ecosystem organism categories live in mutual symbiotic associations involving algae and fungi components?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mosses</li>
+        <li onclick="check(this, 'B')">B. Lichens</li>
+        <li onclick="check(this, 'C')">C. Mycorrhizae</li>
+        <li onclick="check(this, 'D')">D. Fern networks</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>100. What is the normal systolic and diastolic blood pressure reading for a healthy adult human being under resting conditions?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 120 / 80 mmHg</li>
+        <li onclick="check(this, 'B')">B. 140 / 90 mmHg</li>
+        <li onclick="check(this, 'C')">C. 80 / 120 mmHg</li>
+        <li onclick="check(this, 'D')">D. 100 / 50 mmHg</li>
+    </ul>
+</div>
+
+        
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

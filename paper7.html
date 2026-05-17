@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 7 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+       
+        <div class="question" data-answer="B">
+    <p>101. Which modern historian argued that the commercial trade network of the Indian Ocean in the 17th century was completely dominated by <i>"indigenous merchant princes who operated independently of European mercantilist state support"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. K. N. Chaudhuri</li>
+        <li onclick="check(this, 'B')">B. Ashin Das Gupta</li>
+        <li onclick="check(this, 'C')">C. Sanjay Subrahmanyam</li>
+        <li onclick="check(this, 'D')">D. Om Prakash</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>102. Which scholar evaluated the 18th century as an era of <i>"cultural and political decay, a dark age that naturally invited the stabilizing hand of British administrative intervention"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Satish Chandra</li>
+        <li onclick="check(this, 'B')">B. James Mill</li>
+        <li onclick="check(this, 'C')">C. C. A. Bayly</li>
+        <li onclick="check(this, 'D')">D. Muzaffar Alam</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>103. Which nationalist leader declared during his trial in 1908, <i>"Swaraj is my birthright and I shall have it, and the manufacturing of a seditious atmosphere is my duty toward the soil"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bal Gangadhar Tilak</li>
+        <li onclick="check(this, 'B')">B. Lala Lajpat Rai</li>
+        <li onclick="check(this, 'C')">C. Bipin Chandra Pal</li>
+        <li onclick="check(this, 'D')">D. Aurobindo Ghosh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>104. Which historian authored the following statement assessing the character of Muhammad bin Tughlaq?<br>
+    <i>"He was a mixture of opposites, a man ahead of his time whose grandiose structural administrative schemes collapsed not due to lack of intellect, but due to lack of execution and public cooperation."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Satish Chandra</li>
+        <li onclick="check(this, 'B')">B. Jadunath Sarkar</li>
+        <li onclick="check(this, 'C')">C. Irfan Habib</li>
+        <li onclick="check(this, 'D')">D. Ishwari Prasad</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>105. Which classical philosopher wrote about the structural division of Mauryan society into seven distinct socio-economic classes in his travel accounts?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Strabo</li>
+        <li onclick="check(this, 'B')">B. Megasthenes</li>
+        <li onclick="check(this, 'C')">C. Pliny</li>
+        <li onclick="check(this, 'D')">D. Diodorus</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>106. Which Viceroy remarked during the Partition of Bengal that, <br>
+    <i>"Bengal united is a power. Bengal divided will pull in several different ways. That is what the Congress leaders feel, and that is why their project must be broken"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord Curzon</li>
+        <li onclick="check(this, 'B')">B. Lord Minto</li>
+        <li onclick="check(this, 'C')">C. Sir Herbert Risley</li>
+        <li onclick="check(this, 'D')">D. Lord Lansdowne</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>107. Who among the following called the Cripps Mission proposals a <i>"post-dated cheque on a crashing bank"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mahatma Gandhi</li>
+        <li onclick="check(this, 'B')">B. Jawaharlal Nehru</li>
+        <li onclick="check(this, 'C')">C. Subhas Chandra Bose</li>
+        <li onclick="check(this, 'D')">D. Vallabhbhai Patel</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>108. Which British governor-general wrote about the corporate autonomy of Indian villages: <br>
+    <i>"The village communities are little republics, having nearly everything that they want within themselves, and almost independent of any foreign relations."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Warren Hastings</li>
+        <li onclick="check(this, 'B')">B. Sir Charles Metcalfe</li>
+        <li onclick="check(this, 'C')">C. Lord Cornwallis</li>
+        <li onclick="check(this, 'D')">D. Lord Mountstuart Elphinstone</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>109. Who famously noted during the 19th century that, <i>"The bones of the cotton-weavers are bleaching the plains of India"</i>, describing the devastating structural impact of British economic policies?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord Cornwallis</li>
+        <li onclick="check(this, 'B')">B. Lord Macaulay</li>
+        <li onclick="check(this, 'C')">C. Lord Dalhousie</li>
+        <li onclick="check(this, 'D')">D. Lord William Bentinck</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>110. Which subaltern historian initiated the radical shift in Indian historiography by asserting:<br>
+    <i>"The elite nationalistic histories of India have systematically ignored the autonomous contribution of the peasant and subaltern classes to the anti-colonial freedom struggle."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ranajit Guha</li>
+        <li onclick="check(this, 'B')">B. Partha Chatterjee</li>
+        <li onclick="check(this, 'C')">C. Dipesh Chakrabarty</li>
+        <li onclick="check(this, 'D')">D. Gyanendra Pandey</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>111. Which scholar wrote: <i>"The structural perfection of the Iron Pillar of Delhi at Mehrauli demonstrates that classical Gupta metallurgy had reached a level of sophistication unmatched by Europe at that time."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vincent Smith</li>
+        <li onclick="check(this, 'B')">B. R. C. Majumdar</li>
+        <li onclick="check(this, 'C')">C. A. L. Basham</li>
+        <li onclick="check(this, 'D')">D. Radhakumud Mookerji</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>112. Identify the historian who argued that the decline of the Mughal Empire was caused by a <i>"jagirdari crisis, a structural collapse where the state ran out of fertile land revenue assignments to satisfy its expanding elite"</i>.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Irfan Habib</li>
+        <li onclick="check(this, 'B')">B. Satish Chandra</li>
+        <li onclick="check(this, 'C')">C. M. Athar Ali</li>
+        <li onclick="check(this, 'D')">D. J. F. Richards</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>113. Which dynamic revolutionary stated during his historic court trial in 1929:<br>
+    <i>"The bomb was not intended to take human life; it was meant to make the deaf hear the structural complaints of an oppressed nation."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bhagat Singh</li>
+        <li onclick="check(this, 'B')">B. Batukeshwar Dutt</li>
+        <li onclick="check(this, 'C')">C. Chandrashekhar Azad</li>
+        <li onclick="check(this, 'D')">D. Ram Prasad Bismil</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>114. Which ancient rock inscription contains the following words evaluating a ruler's victory?<br>
+    <i>"He was a protector of the varna system, who crushed the pride of the Kshatriyas and completely restored the structural honor of the Satavahana lineage."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Junagarh Rock Inscription</li>
+        <li onclick="check(this, 'B')">B. Allahabad Pillar Inscription</li>
+        <li onclick="check(this, 'C')">C. Nasik Prashasti Inscription</li>
+        <li onclick="check(this, 'D')">D. Aihole Inscription</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>115. Which British viceroy wrote in his secret correspondence: <br>
+    <i>"The growth of an educated, English-speaking middle class in India is a dynamic danger to our empire; they will eventually demand democratic institutions we cannot grant."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord Mayo</li>
+        <li onclick="check(this, 'B')">B. Lord Northbrook</li>
+        <li onclick="check(this, 'C')">C. Lord Lytton</li>
+        <li onclick="check(this, 'D')">D. Lord Dufferin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>116. Which modern historian described the foundation of the Indian National Congress as a <i>"safety-valve design structuralized by the colonial state to avert a second popular uprising like 1857"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bipan Chandra</li>
+        <li onclick="check(this, 'B')">B. R. Palme Dutt</li>
+        <li onclick="check(this, 'C')">C. A. R. Desai</li>
+        <li onclick="check(this, 'D')">D. Percival Spear</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>117. Who famously observed about the 1857 conflict that it was <i>"a clash of civilisations—a war between black heathens and white Christians trying to civilize them"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. T. R. Holmes</li>
+        <li onclick="check(this, 'B')">B. Sir John Kaye</li>
+        <li onclick="check(this, 'C')">C. L. E. R. Rees</li>
+        <li onclick="check(this, 'D')">D. J. W. Kaye</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>118. Which social reformer stated in his ideological treatise: <br>
+    <i>"The subjection of women and the caste exploitation of Shudras are the two twin structural pillars of traditional Brahmanical orthodoxy."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jyotirao Phule</li>
+        <li onclick="check(this, 'B')">B. B. R. Ambedkar</li>
+        <li onclick="check(this, 'C')">C. Periyar E. V. Ramasamy</li>
+        <li onclick="check(this, 'D')">D. Sri Narayana Guru</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>119. Which dynamic observer wrote about the religious assemblies of Harsha:<br>
+    <i>"The King distributed all the accumulated wealth of his royal treasury to the poor and monks at the Prayag assembly, until he had nothing left but his personal royal garments."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Fa-Hien</li>
+        <li onclick="check(this, 'B')">B. I-Tsing</li>
+        <li onclick="check(this, 'C')">C. Hiuen Tsang</li>
+        <li onclick="check(this, 'D')">D. Banabhatta</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>120. Which medieval chronicler proudly stated about Alauddin Khalji’s market policy that, <br>
+    <i>"As long as Alauddin reigned, the prices of commodities never fluctuated by a single paisa, whether during times of abundant harvest or severe drought"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ziauddin Barani</li>
+        <li onclick="check(this, 'B')">B. Shams-i-Siraj Afif</li>
+        <li onclick="check(this, 'C')">C. Amir Khusrau</li>
+        <li onclick="check(this, 'D')">D. Minhaj-us-Siraj</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>121. Who remarked about the 1857 Revolt that, <i>"The so-called First National War of Independence of India is neither First, nor National, nor a War of Independence"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. S. N. Sen</li>
+        <li onclick="check(this, 'B')">B. V. D. Savarkar</li>
+        <li onclick="check(this, 'C')">C. Benjamin Disraeli</li>
+        <li onclick="check(this, 'D')">D. R. C. Majumdar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>122. Which scholar defined the segmentary nature of the South Indian state structure by asserting that regional power lay in the local nadu assemblies rather than the central court?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. K. A. Nilakanta Sastri</li>
+        <li onclick="check(this, 'B')">B. Burton Stein</li>
+        <li onclick="check(this, 'C')">C. Noboru Karashima</li>
+        <li onclick="check(this, 'D')">D. M. G. S. Narayanan</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>123. Which British civil servant wrote during the early phase of the Company's rule: <br>
+    <i>"Our administrative empire in India is like a sponge, drawing up all the good things from the banks of the Ganges, and squeezing them down on the banks of the Thames."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. John Sullivan</li>
+        <li onclick="check(this, 'B')">B. Thomas Munro</li>
+        <li onclick="check(this, 'C')">C. Holwell</li>
+        <li onclick="check(this, 'D')">D. Verelst</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>124. Who famously observed about the nature of the Subsidiary Alliance system that:<br>
+    <i>"The state that enters into it surrenders its external independence, loses its dynamic security, and becomes a complete political dependency under our administrative control."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord Cornwallis</li>
+        <li onclick="check(this, 'B')">B. Lord Dalhousie</li>
+        <li onclick="check(this, 'C')">C. Lord Wellesley</li>
+        <li onclick="check(this, 'D')">D. Warren Hastings</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>125. Which dynamic thinker argued in his dynamic historical work: <br>
+    <i>"The division of labor in Hindu society is not a natural division based on choice, but an artificial structural division of laborers forced into caste compartments."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jyotirao Phule</li>
+        <li onclick="check(this, 'B')">B. B. R. Ambedkar</li>
+        <li onclick="check(this, 'C')">C. Periyar E. V. Ramasamy</li>
+        <li onclick="check(this, 'D')">D. Ram Manohar Lohia</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>126. Which ancient traveler noted about the structural life of the outcastes in India:<br>
+    <i>"The Chandalas live entirely outside the boundary walls of the city. When they enter the streets, they must strike a piece of wood to warn others of their polluting approach."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Fa-Hien</li>
+        <li onclick="check(this, 'B')">B. Hiuen Tsang</li>
+        <li onclick="check(this, 'C')">C. I-Tsing</li>
+        <li onclick="check(this, 'D')">D. Megasthenes</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>127. Which European scholar famously remarked about the Sanskrit language that it was:<br>
+    <i>"of a wonderful structure; more perfect than the Greek, more copious than the Latin, and more exquisitely refined than either."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Max Müller</li>
+        <li onclick="check(this, 'B')">B. James Prinsep</li>
+        <li onclick="check(this, 'C')">C. Charles Wilkins</li>
+        <li onclick="check(this, 'D')">D. Sir William Jones</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>128. Which historian authored the classic work analyzing the peasant economy of Mughal India, concluding that excessive land revenue demands triggered an agrarian crisis that destroyed the empire?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Satish Chandra</li>
+        <li onclick="check(this, 'B')">B. Irfan Habib</li>
+        <li onclick="check(this, 'C')">C. Jadunath Sarkar</li>
+        <li onclick="check(this, 'D')">D. W. H. Moreland</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>129. Which ancient traveler noted about the Mauryan empire that, <i>"The Indians are remarkably law-abiding, theft is a rare occurrence, and they leave their houses and property unguarded without fear"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Megasthenes</li>
+        <li onclick="check(this, 'B')">B. Fa-Hien</li>
+        <li onclick="check(this, 'C')">C. Hiuen Tsang</li>
+        <li onclick="check(this, 'D')">D. Al-Masudi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>130. Which foreign visitor wrote about the Vijayanagara Empire that, <br>
+    <i>"The city of Vijayanagara is such that the pupil of the eye has never seen a place like it, and the ear of intelligence has never been informed that there existed anything to equal it in the world"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Nicolo Conti</li>
+        <li onclick="check(this, 'B')">B. Domingo Paes</li>
+        <li onclick="check(this, 'C')">C. Abdur Razzaq</li>
+        <li onclick="check(this, 'D')">D. Duarte Barbosa</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>131. Which British official wrote in his minutes on education: <br>
+    <i>"We must at present do our best to form a class who may be interpreters between us and the millions whom we govern; a class of persons, Indian in blood and colour, but English in taste..."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord William Bentinck</li>
+        <li onclick="check(this, 'B')">B. Lord Macaulay</li>
+        <li onclick="check(this, 'C')">C. Charles Wood</li>
+        <li onclick="check(this, 'D')">D. Lord Dalhousie</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>132. Which historian authored the following statement regarding early Indian urbanization?<br>
+    <i>"The first urban revolution in the Indus valley was an autonomous development triggered entirely by internal technological mastery of bronze metallurgy and trade coordination."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gordon Childe</li>
+        <li onclick="check(this, 'B')">B. John Marshall</li>
+        <li onclick="check(this, 'C')">C. Mortimer Wheeler</li>
+        <li onclick="check(this, 'D')">D. A. Ghosh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>133. Which radical leader stated at the dawn of the Swadeshi movement: <br>
+    <i>"Political freedom is the life-breath of a nation; to attempt social reform, educational reform, or industrial expansion without political freedom is the height of ignorance."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bal Gangadhar Tilak</li>
+        <li onclick="check(this, 'B')">B. Lala Lajpat Rai</li>
+        <li onclick="check(this, 'C')">C. Aurobindo Ghosh</li>
+        <li onclick="check(this, 'D')">D. Bipin Chandra Pal</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>134. Which Indian Marxist historian pioneered the structural study of Indian feudalism, asserting that early medieval Indian history was marked by political decentralization and a declining urban economy?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. R. S. Sharma</li>
+        <li onclick="check(this, 'B')">B. D. D. Kosambi</li>
+        <li onclick="check(this, 'C')">C. Bipan Chandra</li>
+        <li onclick="check(this, 'D')">D. Romila Thapar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>135. Who famously criticized the Moderate methodology by writing: <br>
+    <i>"The Congress is tottering to its fall, and one of my great ambitions while in India is to assist it to a peaceful demise."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord Dufferin</li>
+        <li onclick="check(this, 'B')">B. Lord Minto</li>
+        <li onclick="check(this, 'C')">C. Lord Elgin</li>
+        <li onclick="check(this, 'D')">D. Lord Curzon</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>136. Which dynamic revolutionary stated at his trial: <i>"Injustice, structural tyranny, and political subservience cannot be resolved by petitions. The historical dialectic demands total rupture with the occupying empire."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Udham Singh</li>
+        <li onclick="check(this, 'B')">B. Bhagat Singh</li>
+        <li onclick="check(this, 'C')">C. Surya Sen</li>
+        <li onclick="check(this, 'D')">D. Ram Prasad Bismil</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>137. Which structural historian analyzed the economic records of South India to assert that early medieval Chola temples acted as key institutional hubs for agrarian capital mobilization?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Noboru Karashima</li>
+        <li onclick="check(this, 'B')">B. Burton Stein</li>
+        <li onclick="check(this, 'C')">C. K. A. Nilakanta Sastri</li>
+        <li onclick="check(this, 'D')">D. R. S. Sharma</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>138. Who made the following historic observation regarding the decline of the Roman trade with India?<br>
+    <i>"Every year, the Indian luxury trade drains the Roman treasury of more than fifty million sesterces for fine muslins and exotic spices."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Strabo</li>
+        <li onclick="check(this, 'B')">B. Ptolemy</li>
+        <li onclick="check(this, 'C')">C. Pliny the Elder</li>
+        <li onclick="check(this, 'D')">D. Arrian</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>139. Which medieval Sufi poet wrote: <i>"I am an Indian Turk; I answer in Hindavi. I have no store of Arabic wisdom, but my heart beats for the cultural synthesis of this land."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Amir Khusrau</li>
+        <li onclick="check(this, 'B')">B. Amir Hasan Dehlavi</li>
+        <li onclick="check(this, 'C')">C. Ziauddin Barani</li>
+        <li onclick="check(this, 'D')">D. Baba Farid</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>140. Which modern scholar authored the observation that, <i>"The permanent settlement of 1793 was a structural error that sacrificed the traditional rights of the ryot to create an artificial land monopoly"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Eric Stokes</li>
+        <li onclick="check(this, 'B')">B. S. Gopal</li>
+        <li onclick="check(this, 'C')">C. Ranajit Guha</li>
+        <li onclick="check(this, 'D')">D. Bipan Chandra</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>141. Who famously remarked on the introduction of the 1909 Separate Electorates Act:<br>
+    <i>"The Morley-Minto reforms have given us the bitter fruit of communalism; it has effectively structuralized the political division of our country."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bal Gangadhar Tilak</li>
+        <li onclick="check(this, 'B')">B. Madan Mohan Malaviya</li>
+        <li onclick="check(this, 'C')">C. Gopal Krishna Gokhale</li>
+        <li onclick="check(this, 'D')">D. Muhammad Ali Jinnah</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>142. Which Cambridge school historian asserted that: <br>
+    <i>"Indian nationalism was not driven by pure anti-colonial ideology, but was a structural contest between local elite factions competing for institutional crumbs thrown by the British."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Anil Seal</li>
+        <li onclick="check(this, 'B')">B. Christopher Bayly</li>
+        <li onclick="check(this, 'C')">C. John Gallagher</li>
+        <li onclick="check(this, 'D')">D. David Washbrook</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>143. Which European colonial historian wrote the first massive multi-volume <i>"History of British India"</i> using a rigid communal division of Hindu, Muslim, and British eras?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vincent Smith</li>
+        <li onclick="check(this, 'B')">B. Elphinstone</li>
+        <li onclick="check(this, 'C')">C. Grant Duff</li>
+        <li onclick="check(this, 'D')">D. James Mill</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>144. Which ancient traveler noted about the source of Indian society: <br>
+    <i>"The people of India are honest and honorable. In money matters they are naive and in administration they are strictly ethical."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hiuen Tsang (Xuanzang)</li>
+        <li onclick="check(this, 'B')">B. I-Tsing</li>
+        <li onclick="check(this, 'C')">C. Marco Polo</li>
+        <li onclick="check(this, 'D')">D. Ibn Battuta</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>145. Which medieval writer penned these self-reflective words in his dynamic historical work?<br>
+    <i>"I have written this history of the Sultans of Delhi not to flatter the reigning monarch, but to provide a mirror of true facts and political warnings to future kings and statesmen."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Al-Biruni</li>
+        <li onclick="check(this, 'B')">B. Minhaj-us-Siraj</li>
+        <li onclick="check(this, 'C')">C. Ziauddin Barani</li>
+        <li onclick="check(this, 'D')">D. Amir Khusrau</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>146. Which scholar authored the famous line describing the complete economic ruin of the artisanal textile industry under early British governance: <i>"The process of de-industrialization turned the grand manufacturing workshop of Asia into an agrarian appendage of England."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. R. C. Dutt</li>
+        <li onclick="check(this, 'B')">B. Dadabhai Naoroji</li>
+        <li onclick="check(this, 'C')">C. Bipan Chandra</li>
+        <li onclick="check(this, 'D')">D. Rajani Palme Dutt</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>147. Which nationalist thinker proclaimed that, <i>"Nationalism is not a mere political program; nationalism is a religion that has come from God; nationalism is a creed which you have to live"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Swami Vivekananda</li>
+        <li onclick="check(this, 'B')">B. Aurobindo Ghosh</li>
+        <li onclick="check(this, 'C')">C. Bal Gangadhar Tilak</li>
+        <li onclick="check(this, 'D')">D. Bipin Chandra Pal</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>148. Identify the source of the observation on Indian society: <br>
+    <i>"The people of India are highly sensitive to ethical laws. The criminal administration under the king is remarkably free from capital punishment, relying instead on heavy financial fines."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Megasthenes</li>
+        <li onclick="check(this, 'B')">B. Hiuen Tsang</li>
+        <li onclick="check(this, 'C')">C. I-Tsing</li>
+        <li onclick="check(this, 'D')">D. Fa-Hien</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>149. Which early nationalist leader observed at a Congress session: <br>
+    <i>"The constitutional movement within British frameworks is not an exercise in begging, but an educational phase to build an informed public opinion."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gopal Krishna Gokhale</li>
+        <li onclick="check(this, 'B')">B. W. C. Bonnerjee</li>
+        <li onclick="check(this, 'C')">C. Pherozeshah Mehta</li>
+        <li onclick="check(this, 'D')">D. Surendranath Banerjee</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>150. Which historian described the administrative machinery of Chanakya as a <i>"totalitarian state apparatus that monitored every structural component of social life through an elaborate system of secret spies"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Romila Thapar</li>
+        <li onclick="check(this, 'B')">B. R. G. Bhandarkar</li>
+        <li onclick="check(this, 'C')">C. Vincent Smith</li>
+        <li onclick="check(this, 'D')">D. K. P. Jayaswal</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>151. Which environmental historian characterized the early forest clearance policies of the colonial state as a <i>"structural ecological shock designed to commodify wilderness at the cost of tribal ecosystems"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ramachandra Guha</li>
+        <li onclick="check(this, 'B')">B. Madhav Gadgil</li>
+        <li onclick="check(this, 'C')">C. Mahesh Rangarajan</li>
+        <li onclick="check(this, 'D')">D. K. Sivaramakrishnan</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>152. Which medieval chronicler recorded the following lines regarding the agricultural layout of the Delhi Sultanate?<br>
+    <i>"The system of canal irrigation introduced by Firoz Shah Tughlaq completely structuralized a new agricultural prosperity in the barren tracts of Hissar."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Shams-i-Siraj Afif</li>
+        <li onclick="check(this, 'B')">B. Ziauddin Barani</li>
+        <li onclick="check(this, 'C')">C. Yahya bin Ahmad Sirhindi</li>
+        <li onclick="check(this, 'D')">D. Ibn Battuta</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>153. Which modern political scientist evaluated the Indian Constitution as a <i>"seamless web of democratic governance that delicately structuralized the balance between central authority and regional identity"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. W. H. Morris-Jones</li>
+        <li onclick="check(this, 'B')">B. Rajni Kothari</li>
+        <li onclick="check(this, 'C')">C. Granville Austin</li>
+        <li onclick="check(this, 'D')">D. M. P. Singh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>154. Which social reformer stated in his address to the depressed classes:<br>
+    <i>"Do not sit down in structural despair waiting for cosmic justice. Organize, educate, and agitate to secure your fundamental civic rights in the legislative assemblies."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jyotirao Phule</li>
+        <li onclick="check(this, 'B')">B. B. R. Ambedkar</li>
+        <li onclick="check(this, 'C')">C. Periyar E. V. Ramasamy</li>
+        <li onclick="check(this, 'D')">D. Jagjivan Ram</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>155. Which economic historian argued that the commercialization of agriculture under the British acted as a <i>"forced structural commercialization that trapped the peasant in a web of debt and localized famines"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Amit Bhaduri</li>
+        <li onclick="check(this, 'B')">B. Tapan Raychaudhuri</li>
+        <li onclick="check(this, 'C')">C. Bipan Chandra</li>
+        <li onclick="check(this, 'D')">D. Dharma Kumar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>156. Which classical scholar evaluated the structural elements of the Mauryan bureaucracy, defining the administration as an <i>"elaborate system of balance between eighteen high central departments or Tirthas"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Megasthenes</li>
+        <li onclick="check(this, 'B')">B. Romila Thapar</li>
+        <li onclick="check(this, 'C')">C. Vincent Smith</li>
+        <li onclick="check(this, 'D')">D. R. Shamasastry</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>157. Which modern scholar authored the observation that, <i>"The linguistic survey of India demonstrates that our language patterns are not compartmentalized islands, but a dynamic structural continuum spanning thousands of miles"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. George Abraham Grierson</li>
+        <li onclick="check(this, 'B')">B. William Jones</li>
+        <li onclick="check(this, 'C')">C. Suniti Kumar Chatterji</li>
+        <li onclick="check(this, 'D')">D. Max Müller</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>158. Which leader remarked on the passing of the Government of India Act 1935:<br>
+    <i>"We are provided with a dynamic machine that has excellent structural brakes but absolutely no engine to drive it forward toward genuine self-governance."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mahatma Gandhi</li>
+        <li onclick="check(this, 'B')">B. Subhas Chandra Bose</li>
+        <li onclick="check(this, 'C')">C. Jawaharlal Nehru</li>
+        <li onclick="check(this, 'D')">D. Vallabhbhai Patel</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>159. Which subaltern scholar analyzed the structural patterns of peasant insurgencies to argue that tribal uprisings were marked by <i>"a highly conscious sense of political identity rather than spontaneous outbursts of primitive rage"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. David Hardiman</li>
+        <li onclick="check(this, 'B')">B. Ranajit Guha</li>
+        <li onclick="check(this, 'C')">C. Sumit Sarkar</li>
+        <li onclick="check(this, 'D')">D. Gyanendra Pandey</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>160. Which ancient traveler noted about the structural safety of roads during the Gupta era:<br>
+    <i>"The paths are entirely free from highway robbers. Travelers can move across the country from province to province without the need for carrying protective passports."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Fa-Hien</li>
+        <li onclick="check(this, 'B')">B. Hiuen Tsang</li>
+        <li onclick="check(this, 'C')">C. I-Tsing</li>
+        <li onclick="check(this, 'D')">D. Sung Yun</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>161. Which structural historian analyzed the development of the structural features of Mughal architecture to conclude that Akbar's monuments represent a <i>"conscious ideological attempt to balance Persian geometry with regional Rajput brickwork elements"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Percy Brown</li>
+        <li onclick="check(this, 'B')">B. James Fergusson</li>
+        <li onclick="check(this, 'C')">C. Ebba Koch</li>
+        <li onclick="check(this, 'D')">D. E. B. Havell</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>162. Which colonial administrator wrote in his dynamic assessment of the ryotwari framework:<br>
+    <i>"Our land revenue policy should aim to deal directly with the individual cultivator, circumventing any structural intermediate class of zamindars to secure state income directly from the soil."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. John Shore</li>
+        <li onclick="check(this, 'B')">B. Thomas Munro</li>
+        <li onclick="check(this, 'C')">C. Mountstuart Elphinstone</li>
+        <li onclick="check(this, 'D')">D. Alexander Read</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>163. Which nationalist thinker proclaimed during the initial anti-partition rallies in Bengal:<br>
+    <i>"The dynamic strength of our national struggle lies in absolute self-reliance or Atmasakti. We must build our own schools, mills, and arbitration courts parallel to the colonial structure."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Rabindranath Tagore</li>
+        <li onclick="check(this, 'B')">B. Bipin Chandra Pal</li>
+        <li onclick="check(this, 'C')">C. Surendranath Banerjee</li>
+        <li onclick="check(this, 'D')">D. Arabinda Ghosh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>164. Which Marxist historian evaluated the growth of communalism in India as a <i>"structural byproduct of colonial middle-class competition for scarce state jobs, utilizing religious icons for class gains"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. R. Palme Dutt</li>
+        <li onclick="check(this, 'B')">B. A. R. Desai</li>
+        <li onclick="check(this, 'C')">C. Bipan Chandra</li>
+        <li onclick="check(this, 'D')">D. Sumit Sarkar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>165. Which ancient scholar wrote the text evaluating the dynamic elements of statecraft, outlining the <i>"Saptanga theory where the state is structuralized as an organic entity with seven essential limbs"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kamandaka</li>
+        <li onclick="check(this, 'B')">B. Kautilya</li>
+        <li onclick="check(this, 'C')">C. Manu</li>
+        <li onclick="check(this, 'D')">D. Shukracharya</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>166. Which medieval historian authored the dynamic compilation <i>"Tarikh-i-Firoz Shahi"</i>, tracking the structural collapse of Muhammad bin Tughlaq's administration due to hasty centralized shifting policies?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ziauddin Barani</li>
+        <li onclick="check(this, 'B')">B. Shams-i-Siraj Afif</li>
+        <li onclick="check(this, 'C')">C. Amir Khusrau</li>
+        <li onclick="check(this, 'D')">D. Minhaj-us-Siraj</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>167. Which modern thinker wrote the following lines regarding the nature of social reform in India?<br>
+    <i>"To attempt political liberation without first restructuring our social system to eliminate untouchability is an ideological error that will turn self-rule into a tyranny of upper castes."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jyotirao Phule</li>
+        <li onclick="check(this, 'B')">B. Mahatma Gandhi</li>
+        <li onclick="check(this, 'C')">C. Periyar E. V. Ramasamy</li>
+        <li onclick="check(this, 'D')">D. B. R. Ambedkar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>168. Which economic scholar observed that the commercial trade between the East India Company and India turned from a <i>"mercantilist exchange into an imperial drainage system where Indian tax revenues bought Indian goods for export"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dadabhai Naoroji</li>
+        <li onclick="check(this, 'B')">B. R. C. Dutt</li>
+        <li onclick="check(this, 'C')">C. Sayera Habib</li>
+        <li onclick="check(this, 'D')">D. K. N. Chaudhuri</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>169. Which Cambridge historian argued that the integration of Indian princely states into the British Empire was a <i>"structural collaboration where regional banking families actively backed Company forces against local rulers to safeguard their commercial trade assets"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Anil Seal</li>
+        <li onclick="check(this, 'B')">B. C. A. Bayly</li>
+        <li onclick="check(this, 'C')">C. John Gallagher</li>
+        <li onclick="check(this, 'D')">D. David Washbrook</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>170. Which ancient rock inscription outlines the structural details of emergency famine relief measures, where the state open-stored royal granaries for common public distribution?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sohgaura Copper Plate Inscription</li>
+        <li onclick="check(this, 'B')">B. Junagarh Rock Inscription</li>
+        <li onclick="check(this, 'C')">C. Aihole Pillar Inscription</li>
+        <li onclick="check(this, 'D')">D. Rummindei Pillar Inscription</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>171. Which modern scholar authored the observation that, <i>"The architectural layout of the Indus Valley cities with their matching grid systems points to a uniform civic code structuralized by an absolute urban board authority"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. John Marshall</li>
+        <li onclick="check(this, 'B')">B. Stuart Piggott</li>
+        <li onclick="check(this, 'C')">C. Mortimer Wheeler</li>
+        <li onclick="check(this, 'D')">D. Bridget Allchin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>172. Which leader remarked during the high-tension phase of the Non-Cooperation movement:<br>
+    <i>"The complete boycott of foreign cloth is not a temporary dynamic tactic; it is an absolute spiritual purification essential to smash our psychological dependence on the occupying empire."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jawaharlal Nehru</li>
+        <li onclick="check(this, 'B')">B. Mahatma Gandhi</li>
+        <li onclick="check(this, 'C')">C. C. R. Das</li>
+        <li onclick="check(this, 'D')">D. Motilal Nehru</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>173. Which structural historian analyzed the development of the dynamic network of regional trade guilds or Shrenis in ancient India, describing them as <i>"autonomous financial hubs that structuralized their own corporate commercial laws independently of kingly decrees"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. R. S. Sharma</li>
+        <li onclick="check(this, 'B')">B. Romila Thapar</li>
+        <li onclick="check(this, 'C')">C. R. C. Majumdar</li>
+        <li onclick="check(this, 'D')">D. D. D. Kosambi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>174. Which medieval writer penned the historic structural work <i>"Ain-i-Akbari"</i>, providing an absolute statistical ledger of the financial and land revenue structures managed under Akbar's centralized administration?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Abu'l-Fazl</li>
+        <li onclick="check(this, 'B')">B. Badauni</li>
+        <li onclick="check(this, 'C')">C. Nizamuddin Ahmad</li>
+        <li onclick="check(this, 'D')">D. Faizi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>175. Which economic historian argued that the introduction of English education was designed as a <i>"structural cultural strategy to manufacture an administrative auxiliary class that would culturally legitimize the extractive drain of our resources"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bipan Chandra</li>
+        <li onclick="check(this, 'B')">B. K. N. Panikkar</li>
+        <li onclick="check(this, 'C')">C. R. Palme Dutt</li>
+        <li onclick="check(this, 'D')">D. Sumit Sarkar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>176. Which environmental scholar analyzed the structural impact of colonial canal layout schemes in Punjab, calling them <i>"canal colonies that structuralized an artificial agricultural ecology designed exclusively for commercial crop export extraction"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ramachandra Guha</li>
+        <li onclick="check(this, 'B')">B. Madhav Gadgil</li>
+        <li onclick="check(this, 'C')">C. Imran Ali</li>
+        <li onclick="check(this, 'D')">D. David Gilmartin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>177. Which ancient rock inscription outlines the historic structural repair of the Sudarshana Lake by a foreign Shaka ruler without extracting forced labor or Vishti from the public?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Junagarh Rock Inscription of Rudradaman</li>
+        <li onclick="check(this, 'B')">B. Allahabad Pillar Inscription of Samudragupta</li>
+        <li onclick="check(this, 'C')">C. Nasik Prashasti of Gautami Balasri</li>
+        <li onclick="check(this, 'D')">D. Aihole Inscription of Pulakeshin II</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>178. Which modern political thinker evaluated the integration of princely states into the Indian Union, calling it a <i>"masterpiece of dynamic statecraft that dismantled centuries of feudal layouts within a single year"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jawaharlal Nehru</li>
+        <li onclick="check(this, 'B')">B. Rajendra Prasad</li>
+        <li onclick="check(this, 'C')">C. B. R. Ambedkar</li>
+        <li onclick="check(this, 'D')">D. V. P. Menon</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>179. Which medieval chronicler recorded the structural details of Alauddin Khalji's price control department, noting that <i>"the market controller or Shahna-i-Mandi kept matching structural records of every grain transaction to prevent speculative hoarding"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Amir Khusrau</li>
+        <li onclick="check(this, 'B')">B. Ziauddin Barani</li>
+        <li onclick="check(this, 'C')">C. Ibn Battuta</li>
+        <li onclick="check(this, 'D')">D. Shams-i-Siraj Afif</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>180. Which modern scholar authored the observation that, <i>"The dynamic shift from early Rigvedic pastoral lines to Later Vedic agrarian layouts was driven by the structural deployment of heavy iron axes to tame the fertile plains of the upper Ganga valley"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. R. S. Sharma</li>
+        <li onclick="check(this, 'B')">B. D. D. Kosambi</li>
+        <li onclick="check(this, 'C')">C. Romila Thapar</li>
+        <li onclick="check(this, 'D')">D. D. N. Jha</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>181. Which leader remarked during the high-tension phase of his trial in 1922:<br>
+    <i>"To preach disaffection toward a government structuralized on the economic exploitation of millions is a moral duty. I do not ask for mercy; I demand the highest legal penalty."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bal Gangadhar Tilak</li>
+        <li onclick="check(this, 'B')">B. Aurobindo Ghosh</li>
+        <li onclick="check(this, 'C')">C. Mahatma Gandhi</li>
+        <li onclick="check(this, 'D')">D. Jawaharlal Nehru</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>182. Which subaltern historian analyzed the structural composition of the 1857 rebellion to argue that it was marked by <i>"a deep structural alliance between the disgruntled sepoy and the rural peasantry against the extractive civil courts of the company"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ranajit Guha</li>
+        <li onclick="check(this, 'B')">B. Eric Stokes</li>
+        <li onclick="check(this, 'C')">C. Sumit Sarkar</li>
+        <li onclick="check(this, 'D')">D. Thomas Metcalf</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>183. Which ancient traveler noted about the structural features of the University of Nalanda:<br>
+    <i>"The dynamic towers pierce the clouds, the structural chambers are home to thousands of monks, and the admission test administered by the gatekeeper is so severe that only three out of ten pass."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hiuen Tsang (Xuanzang)</li>
+        <li onclick="check(this, 'B')">B. Fa-Hien</li>
+        <li onclick="check(this, 'C')">C. I-Tsing</li>
+        <li onclick="check(this, 'D')">D. Xuanzang and I-Tsing together</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>184. Which historian characterized the rise of the Maratha state under Shivaji as a <i>"structural national protest against the centralized fiscal expansion of the Deccan Mughal apparatus"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jadunath Sarkar</li>
+        <li onclick="check(this, 'B')">B. Grant Duff</li>
+        <li onclick="check(this, 'C')">C. Satish Chandra</li>
+        <li onclick="check(this, 'D')">D. M. G. Ranade</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>185. Which socio-political thinker declared during the active phase of the self-respect movement:<br>
+    <i>"The traditional religious scriptures are ideological tools structuralized by the priestly class to keep the Dravidian masses in absolute mental slavery. Burn them to reclaim dignity."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jyotirao Phule</li>
+        <li onclick="check(this, 'B')">B. B. R. Ambedkar</li>
+        <li onclick="check(this, 'C')">C. Periyar E. V. Ramasamy</li>
+        <li onclick="check(this, 'D')">D. C. N. Annadurai</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>186. Which economic historian analyzed the structural records of the Mughal urban framework to conclude that it was centered around <i>"camp cities whose commercial vitality relied entirely on the fiscal spending of the imperial mansabdari elite"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Stephen Blake</li>
+        <li onclick="check(this, 'B')">B. Irfan Habib</li>
+        <li onclick="check(this, 'C')">C. M. Athar Ali</li>
+        <li onclick="check(this, 'D')">D. Gavin Hambly</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>187. Which British viceroy wrote in his secret administrative minutes:<br>
+    <i>"The best structural strategy to check the rising tide of unified political demands is to partition Bengal along religious lines, thereby setting their regional leadership against each other."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord Dufferin</li>
+        <li onclick="check(this, 'B')">B. Lord Curzon</li>
+        <li onclick="check(this, 'C')">C. Lord Minto</li>
+        <li onclick="check(this, 'D')">D. Lord Lansdowne</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>188. Which ancient scholar authored the text analyzing the structural patterns of Sanskrit grammar, formulating a dynamic matrix of rules that structuralized the classical language permanently?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Patanjali</li>
+        <li onclick="check(this, 'B')">B. Yaska</li>
+        <li onclick="check(this, 'C')">C. Panini</li>
+        <li onclick="check(this, 'D')">D. Bhartrihari</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>189. Which structural historian analyzed the internal changes within early Buddhist sanghas to state that <i>"the structural layout of democratic voting via tokens or Salakas shows that early Buddhism mirrored the tribal republic patterns of the Gana-Sanghas"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Romila Thapar</li>
+        <li onclick="check(this, 'B')">B. R. S. Sharma</li>
+        <li onclick="check(this, 'C')">C. D. D. Kosambi</li>
+        <li onclick="check(this, 'D')">D. Nalinaksha Dutt</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>190. Which medieval writer recorded the dynamic travels of Ibn Battuta, documenting the structural layout of Delhi as <i>"a magnificent city matching wide structural gates, spanning a massive perimeter wall that combined food storage chambers inside"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ibn Battuta himself</li>
+        <li onclick="check(this, 'B')">B. Ibn Juzayy</li>
+        <li onclick="check(this, 'C')">C. Al-Biruni</li>
+        <li onclick="check(this, 'D')">D. Afif</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>191. Which modern scholar authored the classic text defining the structural evolution of early Indian trade networks, arguing that the <i>"Silk Road connections structuralized a dynamic balance of trade that kept ancient Rome in a continuous fiscal deficit to Indian merchants"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. R. C. Majumdar</li>
+        <li onclick="check(this, 'B')">B. Romila Thapar</li>
+        <li onclick="check(this, 'C')">C. G. L. Adhya</li>
+        <li onclick="check(this, 'D')">D. Motichand</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>192. Which leader declared on the eve of his dynamic march to Dandi:<br>
+    <i>"This structural tax on a natural commodity like salt is the most inhuman fiscal design of the British administration. We shall challenge its legitimacy via open mass defiance."</i></p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mahatma Gandhi</li>
+        <li onclick="check(this, 'B')">B. Jawaharlal Nehru</li>
+        <li onclick="check(this, 'C')">C. Sardar Patel</li>
+        <li onclick="check(this, 'D')">D. C. Rajagopalachari</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>193. Which structural historian analyzed the development of the dynamic land grant system or Agraharas in the Gupta era to conclude that it <i>"structuralized the initial decay of central fiscal authority by creating a class of self-governing religious landlords"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Romila Thapar</li>
+        <li onclick="check(this, 'B')">B. D. D. Kosambi</li>
+        <li onclick="check(this, 'C')">C. B. P. Mazumdar</li>
+        <li onclick="check(this, 'D')">D. R. S. Sharma</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>194. Which Cambridge historian argued that the development of communal riots in 20th-century India was a <i>"structural artifact caused by the competitive nature of institutional electoral quotas introduced under colonial rule"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Anil Seal</li>
+        <li onclick="check(this, 'B')">B. Francis Robinson</li>
+        <li onclick="check(this, 'C')">C. John Gallagher</li>
+        <li onclick="check(this, 'D')">D. C. A. Bayly</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>195. Which ancient rock inscription outlines the structural details of a dynamic treaty signed between a Mauryan ruler and a Greek sovereign, defining structural marriage alliances and elephant exchange terms?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ashoka's Major Rock Edict XIII</li>
+        <li onclick="check(this, 'B')">B. Junagarh Rock Inscription</li>
+        <li onclick="check(this, 'C')">C. Shahbazgarhi Inscription</li>
+        <li onclick="check(this, 'D')">D. Kandahar Bilingual Inscription</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>196. Which medieval scholar authored the dynamic work <i>"Tabaqat-i-Nasiri"</i>, outlining the early structural consolidation of the Slave dynasty and the dynamic military campaigns of Ilbari Turks under Balban?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ziauddin Barani</li>
+        <li onclick="check(this, 'B')">B. Amir Khusrau</li>
+        <li onclick="check(this, 'C')">C. Minhaj-us-Siraj</li>
+        <li onclick="check(this, 'D')">D. Yahya Sirhindi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>197. Which economic scholar observed that the introduction of the railway network under Dalhousie was a <i>"private structural speculation backed by a guaranteed state interest rate, designed to accelerate the raw material drain from the interiors"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dadabhai Naoroji</li>
+        <li onclick="check(this, 'B')">B. Leljen Jenks</li>
+        <li onclick="check(this, 'C')">C. R. C. Dutt</li>
+        <li onclick="check(this, 'D')">D. Amartya Sen</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>198. Which subaltern scholar analyzed the development of tribal resistance patterns to argue that <i>"the Santal Hool of 1855 was a highly coordinated structural challenge directed against the twin nexus of the colonial police and the migrant money-lenders"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ranajit Guha</li>
+        <li onclick="check(this, 'B')">B. K. S. Singh</li>
+        <li onclick="check(this, 'C')">C. Sumit Sarkar</li>
+        <li onclick="check(this, 'D')">D. David Hardiman</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>199. Which ancient traveler noted about the financial transactions in common markets during the Gupta era that <i>"the dynamic elite exchange gold coins, but the common layout markets utilize sea cowries or shells for structural daily transactions"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Megasthenes</li>
+        <li onclick="check(this, 'B')">B. Hiuen Tsang</li>
+        <li onclick="check(this, 'C')">C. Fa-Hien</li>
+        <li onclick="check(this, 'D')">D. I-Tsing</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>200. Which structural historian authored the classic text tracking the decline of urban networks in early medieval India, concluding that <i>"the structural decay of long-distance commercial trade lines triggered a ruralization process that gave birth to Indian feudal structures"</i>?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. D. D. Kosambi</li>
+        <li onclick="check(this, 'B')">B. R. S. Sharma</li>
+        <li onclick="check(this, 'C')">C. Bipan Chandra</li>
+        <li onclick="check(this, 'D')">D. Romila Thapar</li>
+    </ul>
+</div>
+       
+
+        
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

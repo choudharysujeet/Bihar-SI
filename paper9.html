@@ -1,0 +1,1084 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 9 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+      
+        <div class="question" data-answer="B">
+    <p>1. Consider the following statements regarding the dynamic "Tinkathia System" in Bihar:<br>
+    1. It mandated the cultivation of Indigo on 3/20th part of the land.<br>
+    2. It was completely abolished through the provisions of the Bengal Tenancy Act of 1885.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Both 1 and 2</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>2. Which structural constitutional amendment first introduced a maximum limit on the total strength of the Council of Ministers at both Union and State levels?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 86th Amendment Act</li>
+        <li onclick="check(this, 'B')">B. 44th Amendment Act</li>
+        <li onclick="check(this, 'C')">C. 91st Amendment Act</li>
+        <li onclick="check(this, 'D')">D. 61st Amendment Act</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>3. If a high-velocity particle moves in a uniform dynamic magnetic field perpendicular to its direction, which physical property changes?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Velocity</li>
+        <li onclick="check(this, 'B')">B. Speed</li>
+        <li onclick="check(this, 'C')">C. Kinetic Energy</li>
+        <li onclick="check(this, 'D')">D. Total Mass</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>4. Which ancient historical inscription configuration provides the first clear evidence of the structural "Sati" system framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Junagadh Inscription</li>
+        <li onclick="check(this, 'B')">B. Aihole Inscription</li>
+        <li onclick="check(this, 'C')">C. Prayag Prashasti</li>
+        <li onclick="check(this, 'D')">D. Eran Pillar Inscription</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>5. The high-altitude strategic configuration of the "Gini Coefficient" reaching an absolute value of 1 represents which economic condition?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Perfect Wealth Equality</li>
+        <li onclick="check(this, 'B')">B. Perfect Wealth Inequality</li>
+        <li onclick="check(this, 'C')">C. Zero Inflation Stable Market</li>
+        <li onclick="check(this, 'D')">D. Maximum Industrial Output</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>6. Who was the President of the historic Indian National Congress session held at Gaya, Bihar in the year 1922?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chitta Ranjan Das</li>
+        <li onclick="check(this, 'B')">B. Mazharul Haque</li>
+        <li onclick="check(this, 'C')">C. Rajendra Prasad</li>
+        <li onclick="check(this, 'D')">D. Abul Kalam Azad</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>7. Which biological hormone configuration regulates the standard circadian rhythm or sleep-wake cycles across human structural setups?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Insulin</li>
+        <li onclick="check(this, 'B')">B. Oxytocin</li>
+        <li onclick="check(this, 'C')">C. Melatonin</li>
+        <li onclick="check(this, 'D')">D. Thyroxine</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>8. What precise architectural layout style defines the magnificent Mahabodhi Temple structure situated at Bodh Gaya?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dravida Style</li>
+        <li onclick="check(this, 'B')">B. Nagara Style</li>
+        <li onclick="check(this, 'C')">C. Vesara Style</li>
+        <li onclick="check(this, 'D')">D. Indo-Islamic Style</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>9. The concept of "Procedure Established by Law" inside the Indian Constitutional framework was adopted from which country?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. United Kingdom</li>
+        <li onclick="check(this, 'B')">B. United States of America</li>
+        <li onclick="check(this, 'C')">C. Ireland</li>
+        <li onclick="check(this, 'D')">D. Japan</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>10. What chemical compound acts as the major component behind the phenomenon of permanent structural hardness of water?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Calcium Sulphate</li>
+        <li onclick="check(this, 'B')">B. Sodium Carbonate</li>
+        <li onclick="check(this, 'C')">C. Magnesium Bicarbonate</li>
+        <li onclick="check(this, 'D')">D. Potassium Chloride</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>11. The historical text titled "Tabaqat-i-Nasiri", which recounts early Muslim invasions of Bihar, was written by which author?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ziauddin Barani</li>
+        <li onclick="check(this, 'B')">B. Amir Khusrau</li>
+        <li onclick="check(this, 'C')">C. Minhaj-i-Siraj</li>
+        <li onclick="check(this, 'D')">D. Al-Biruni</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>12. Which schedule of the Indian Constitution contains special structural provisions related to the administration of Tribal Areas in Assam, Meghalaya, Tripura, and Mizoram?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Fifth Schedule</li>
+        <li onclick="check(this, 'B')">B. Sixth Schedule</li>
+        <li onclick="check(this, 'C')">C. Seventh Schedule</li>
+        <li onclick="check(this, 'D')">D. Eighth Schedule</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>13. A dynamic process where a solid converts directly into gaseous vapor forms without turning into liquid layout state is called:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Evaporation</li>
+        <li onclick="check(this, 'B')">B. Condensation</li>
+        <li onclick="check(this, 'C')">C. Deposition</li>
+        <li onclick="check(this, 'D')">D. Sublimation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>14. In the context of economic banking operations, what precisely does the structural acronym "NSDL" represent?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. National Securities Depository Limited</li>
+        <li onclick="check(this, 'B')">B. National Savings Development League</li>
+        <li onclick="check(this, 'C')">C. Nominal Securities Distribution Law</li>
+        <li onclick="check(this, 'D')">D. National Standard Deposit Licensing</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>15. Which dynamic historical tributary of the Ganga bounds the Saran division plains layout from the Uttar Pradesh territory limits?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Son River</li>
+        <li onclick="check(this, 'B')">B. Gandak River</li>
+        <li onclick="check(this, 'C')">C. Ghaghara River</li>
+        <li onclick="check(this, 'D')">D. Kosi River</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>16. Who was the actual architect behind the creation of the structural city framework of Rajgriha in ancient Magadha history?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ajatashatru</li>
+        <li onclick="check(this, 'B')">B. Mahagovinda</li>
+        <li onclick="check(this, 'C')">C. Bimbisara</li>
+        <li onclick="check(this, 'D')">D. Udayin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>17. Under which constitutional article can the President of India seek a formal judicial opinion from the Supreme Court?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 143</li>
+        <li onclick="check(this, 'B')">B. Article 131</li>
+        <li onclick="check(this, 'C')">C. Article 136</li>
+        <li onclick="check(this, 'D')">D. Article 142</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>18. What basic scientific phenomenon explains why a standard diamond shines brilliantly under structured lighting setups?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Interstitial Interference</li>
+        <li onclick="check(this, 'B')">B. Light Polarisation</li>
+        <li onclick="check(this, 'C')">C. Chronological Scattering</li>
+        <li onclick="check(this, 'D')">D. Total Internal Reflection</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>19. The dynamic environmental concept of "Ecotone" is best specified and structuralized by which definition?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. A completely polluted river body ecosystem</li>
+        <li onclick="check(this, 'B')">B. A transition zone between two distinct biological communities</li>
+        <li onclick="check(this, 'C')">C. High-density layer of atmospheric ozone concentration</li>
+        <li onclick="check(this, 'D')">D. Peak efficiency layer of green carbon capture setups</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>20. Who among the following leaders launched the revolutionary publication titled "Searchlight" in Bihar in 1918?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mazharul Haque</li>
+        <li onclick="check(this, 'B')">B. Sachchidananda Sinha</li>
+        <li onclick="check(this, 'C')">C. Syed Hasan Imam</li>
+        <li onclick="check(this, 'D')">D. Rajendra Prasad</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>21. Which high-altitude structural hill range layout functions as the physical boundary between India and Myanmar territories?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Patkai Bum Range</li>
+        <li onclick="check(this, 'B')">B. Karakoram Range</li>
+        <li onclick="check(this, 'C')">C. Jaintia Hills</li>
+        <li onclick="check(this, 'D')">D. Lushai Hills</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>22. What structural type of biological cell organelle plays a primary part in executing regular cellular detoxification processes?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Rough Endoplasmic Reticulum</li>
+        <li onclick="check(this, 'B')">B. Golgi Apparatus</li>
+        <li onclick="check(this, 'C')">C. Lysosomes</li>
+        <li onclick="check(this, 'D')">D. Smooth Endoplasmic Reticulum</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>23. The historic regulatory measure "Lex Loci Act" introduced by British administrators in 1850 directly ensured what structural change?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Complete removal of the statutory salt dynamic duty</li>
+        <li onclick="check(this, 'B')">B. Right to inherit ancestral property upon religious conversion</li>
+        <li onclick="check(this, 'C')">C. Structural introduction of competitive dynamic civil services exams</li>
+        <li onclick="check(this, 'D')">D. High-level structural framework updates for press filtering</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>24. Which statutory body framework layout handles the systematic structural allocation of the Central Goods and Services Tax (CGST)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. NITI Aayog</li>
+        <li onclick="check(this, 'B')">B. Union Finance Ministry</li>
+        <li onclick="check(this, 'C')">C. GST Council</li>
+        <li onclick="check(this, 'D')">D. Finance Commission</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>25. The famous high-altitude structural dynamic "Karamnasa River" interfaces with the Ganga near which specific destination location in Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chausa</li>
+        <li onclick="check(this, 'B')">B. Maner</li>
+        <li onclick="check(this, 'C')">C. Hajipur</li>
+        <li onclick="check(this, 'D')">D. Sonepur</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>26. What physical engine phenomenon causes the occurrence of dynamic light interference setups inside thin oil films floating on water?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Total Scattering</li>
+        <li onclick="check(this, 'B')">B. Simple Polarization</li>
+        <li onclick="check(this, 'C')">C. Phase Dispersion</li>
+        <li onclick="check(this, 'D')">D. Multiple Reflection and Interference</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>27. Which writ can be issued by the higher structural judiciary to quash the illegal appointment of a person to a public office setup?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mandamus</li>
+        <li onclick="check(this, 'B')">B. Quo Warranto</li>
+        <li onclick="check(this, 'C')">C. Prohibition</li>
+        <li onclick="check(this, 'D')">D. Certiorari</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>28. Who among the following leaders created the dynamic radical revolutionary group titled "Anushilan Samiti" branching layout in Patna in 1913?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sachindra Nath Sanyal</li>
+        <li onclick="check(this, 'B')">B. Bankim Chandra Mitra</li>
+        <li onclick="check(this, 'C')">C. Bhupendra Nath Datta</li>
+        <li onclick="check(this, 'D')">D. Rash Behari Bose</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>29. The modern financial monitoring parameter called "Core Inflation" differs from general headline inflation because it completely omits:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Manufacturing industrial goods values</li>
+        <li onclick="check(this, 'B')">B. High-tech communication service charges</li>
+        <li onclick="check(this, 'C')">C. Volatile food and energy commodities prices</li>
+        <li onclick="check(this, 'D')">D. Real estate structural transaction taxes</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>30. What specific physical type of geological rock formation characterizes the absolute layout setup of the Kaimur plateau area in Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dharwar Rock Systems</li>
+        <li onclick="check(this, 'B')">B. Vindhyan Rock Systems</li>
+        <li onclick="check(this, 'C')">C. Tertiary Rock Systems</li>
+        <li onclick="check(this, 'D')">D. Quaternary Alluvial Layouts</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>31. Which of the following high-level committees recommended the dynamic incorporation of Fundamental Duties inside the Indian Constitution?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sarkaria Commission</li>
+        <li onclick="check(this, 'B')">B. Balwant Rai Mehta Committee</li>
+        <li onclick="check(this, 'C')">C. Verma Committee</li>
+        <li onclick="check(this, 'D')">D. Swaran Singh Committee</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>32. When an acoustic dynamic sound wave moves from an open atmospheric air pocket into a solid iron bar medium, what happens to its parameters?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Speed increases, frequency remains unchanged</li>
+        <li onclick="check(this, 'B')">B. Speed decreases, wavelength decreases</li>
+        <li onclick="check(this, 'C')">C. Speed and frequency both decrease simultaneously</li>
+        <li onclick="check(this, 'D')">D. Parameters remain perfectly invariant</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>33. The historic dynamic trade enterprise "EIC Caravan framework" established its major saltpetre refinement structural site at which Bihar location?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bhagalpur</li>
+        <li onclick="check(this, 'B')">B. Monghyr</li>
+        <li onclick="check(this, 'C')">C. Lalganj (Singhiya)</li>
+        <li onclick="check(this, 'D')">D. Purnia</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>34. What specific economic indicator layout defines a modern commercial market scenario where there is only a single buyer facing multiple sellers?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Monopoly</li>
+        <li onclick="check(this, 'B')">B. Monopsony</li>
+        <li onclick="check(this, 'C')">C. Oligopoly</li>
+        <li onclick="check(this, 'D')">D. Bilateral Monopoly</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>35. Which constitutional schedule layout sets up the explicit guidelines for checking anti-defection operations among elected legislative members?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tenth Schedule</li>
+        <li onclick="check(this, 'B')">B. Ninth Schedule</li>
+        <li onclick="check(this, 'C')">C. Eleventh Schedule</li>
+        <li onclick="check(this, 'D')">D. Twelfth Schedule</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>36. What specific bio-chemical compound configuration forms the major structural component of the exoskeleton found across all jointed arthropods?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Cellulose</li>
+        <li onclick="check(this, 'B')">B. Keratin</li>
+        <li onclick="check(this, 'C')">C. Peptidoglycan</li>
+        <li onclick="check(this, 'D')">D. Chitin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>37. Who among the following ancient scholars served as the chief dynamic structural head of Nalanda University during Hiuen Tsang's educational visit?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dinnaga</li>
+        <li onclick="check(this, 'B')">B. Dharmapala</li>
+        <li onclick="check(this, 'C')">C. Shilabhadra</li>
+        <li onclick="check(this, 'D')">D. Bodhidharma</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>38. The absolute statutory structural power to initialize modifications in the territorial boundary layout of any Indian State permanently rests with:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The President of India</li>
+        <li onclick="check(this, 'B')">B. The Parliament</li>
+        <li onclick="check(this, 'C')">C. The Supreme Court</li>
+        <li onclick="check(this, 'D')">D. The Concerned State Legislature</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>39. What type of physical thermodynamic system layout configuration is represented by our planet Earth as a whole entity?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Closed System</li>
+        <li onclick="check(this, 'B')">B. Open System</li>
+        <li onclick="check(this, 'C')">C. Isolated System</li>
+        <li onclick="check(this, 'D')">D. Adiabatic Engine System</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>40. The historic dynamic "Sadaqat Ashram" foundation structure in Patna was established by which dynamic nationalist leader during the Non-Cooperation movement?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dr. Rajendra Prasad</li>
+        <li onclick="check(this, 'B')">B. Mahatma Gandhi</li>
+        <li onclick="check(this, 'C')">C. Shri Krishna Sinha</li>
+        <li onclick="check(this, 'D')">D. Mazharul Haque</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>41. Which of the following high-level economic indicators tracks the changes in the general price level of goods at the initial commercial transaction stage?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Consumer Price Index (CPI)</li>
+        <li onclick="check(this, 'B')">B. GDP Deflator</li>
+        <li onclick="check(this, 'C')">C. Wholesale Price Index (WPI)</li>
+        <li onclick="check(this, 'D')">D. Index of Industrial Production (IIP)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>42. Under the provisions of the Indian Constitution, the functional dynamic control and structural regulation of "Mines and Minerals Development" falls under:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. State List completely</li>
+        <li onclick="check(this, 'B')">B. Union List primarily, subject to State limitations</li>
+        <li onclick="check(this, 'C')">C. Concurrent List allocation</li>
+        <li onclick="check(this, 'D')">D. Residuary powers of the Governor</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>43. What precise biochemical phenomenon explains why human muscles experience fatigue after performing intense physical workouts?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Accumulation of Lactic Acid due to anaerobic respiration</li>
+        <li onclick="check(this, 'B')">B. Complete depletion of Sodium ion structural reserves</li>
+        <li onclick="check(this, 'C')">C. Excessive accumulation of Uric Acid Crystals</li>
+        <li onclick="check(this, 'D')">D. Sudden reduction in Myoglobin molecular configuration</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>44. Who among the following ancient rulers organized the historic Third Buddhist Council at the structural layout of Pataliputra?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kanishka</li>
+        <li onclick="check(this, 'B')">B. Kalashoka</li>
+        <li onclick="check(this, 'C')">C. Ajatashatru</li>
+        <li onclick="check(this, 'D')">D. Ashoka</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>45. The high-altitude dynamic biosphere formation known as "Someshwar Fort" structure marks the highest point in which specific district layout of Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. East Champaran</li>
+        <li onclick="check(this, 'B')">B. West Champaran</li>
+        <li onclick="check(this, 'C')">C. Kaimur</li>
+        <li onclick="check(this, 'D')">D. Rohtas</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>46. What fundamental physical interaction accounts for the generation of dynamic surface tension inside open liquid water bodies?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Adhesive forces between water and air molecules</li>
+        <li onclick="check(this, 'B')">B. Gravitational force distribution layers</li>
+        <li onclick="check(this, 'C')">C. Cohesive forces among similar water molecules</li>
+        <li onclick="check(this, 'D')">D. Atmospheric pressure configuration effects</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>47. Which structural financial act introduced the first major base framework layout for the complete separation of provincial and central budgets in British India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Government of India Act 1919</li>
+        <li onclick="check(this, 'B')">B. Government of India Act 1935</li>
+        <li onclick="check(this, 'C')">C. Indian Councils Act 1909</li>
+        <li onclick="check(this, 'D')">D. Indian Independence Act 1947</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>48. In the structural analysis of environmental ecological pyramids, which type of configuration layout can never be inverted in a stable biological biome?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pyramid of Numbers</li>
+        <li onclick="check(this, 'B')">B. Pyramid of Biomass in terrestrial systems</li>
+        <li onclick="check(this, 'C')">C. Pyramid of Biomass in aquatic systems</li>
+        <li onclick="check(this, 'D')">D. Pyramid of Energy</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>49. Who was the actual historical leader behind the structural dynamic establishment of the "All India Kisan Sabha" setup at Lucknow in 1936?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. N. G. Ranga</li>
+        <li onclick="check(this, 'B')">B. Swami Sahajanand Saraswati</li>
+        <li onclick="check(this, 'C')">C. Baba Ramchandra</li>
+        <li onclick="check(this, 'D')">D. Ram Manohar Lohia</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>50. What type of physical lens setup modification is required for correcting the visual defect known as Astigmatism?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Concave Lens</li>
+        <li onclick="check(this, 'B')">B. Convex Lens</li>
+        <li onclick="check(this, 'C')">C. Cylindrical Lens</li>
+        <li onclick="check(this, 'D')">D. Bifocal Lens</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>51. Consider the structural dynamic properties of alpha, beta, and gamma radiations. Which of the following options displays the correct descending sequence of their ionizing powers?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Alpha > Beta > Gamma</li>
+        <li onclick="check(this, 'B')">B. Gamma > Beta > Alpha</li>
+        <li onclick="check(this, 'C')">C. Beta > Alpha > Gamma</li>
+        <li onclick="check(this, 'D')">D. Alpha > Gamma > Beta</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>52. Which high-level statutory provision empowers the Governor of an Indian State to grant pardons under structural constitutional frameworks?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 72</li>
+        <li onclick="check(this, 'B')">B. Article 123</li>
+        <li onclick="check(this, 'C')">C. Article 213</li>
+        <li onclick="check(this, 'D')">D. Article 161</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>53. The historic dynamic "Barabar Cave" configurations were structuralized and dedicated majorly to the monks of which religious sect during the Mauryan era?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Buddhism</li>
+        <li onclick="check(this, 'B')">B. Jainism</li>
+        <li onclick="check(this, 'C')">C. Ajivika Sect</li>
+        <li onclick="check(this, 'D')">D. Charvaka Sect</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>54. What happens to the absolute structural value of the "Marginal Propensity to Consume" (MPC) when an economic ecosystem experiences extreme hyperinflation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. It drops down near absolute zero</li>
+        <li onclick="check(this, 'B')">B. It registers a significant structural increase</li>
+        <li onclick="check(this, 'C')">C. It shifts into a completely negative value model</li>
+        <li onclick="check(this, 'D')">D. It stays strictly invariant</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>55. Which of the following high-altitude passes sets up the dynamic connecting path layout between Sikkim and Tibet region territories?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jelep La and Nathu La</li>
+        <li onclick="check(this, 'B')">B. Shipki La and Rohtang Pass</li>
+        <li onclick="check(this, 'C')">C. Zoji La and Banihal Pass</li>
+        <li onclick="check(this, 'D')">D. Lipulekh and Mana Pass</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>56. What operational mechanism explains the conversion of solar thermal fields inside modern photovoltaic cell configurations?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Thermionic Field Emission</li>
+        <li onclick="check(this, 'B')">B. Compton Scattering phenomenon</li>
+        <li onclick="check(this, 'C')">C. Photoelectric Effect</li>
+        <li onclick="check(this, 'D')">D. Electromagnetic Induction</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>57. Under whose dynamic structural vice-royalty setup was the controversial Vernacular Press Act implemented in 1878?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord Ripon</li>
+        <li onclick="check(this, 'B')">B. Lord Curzon</li>
+        <li onclick="check(this, 'C')">C. Lord Dufferin</li>
+        <li onclick="check(this, 'D')">D. Lord Lytton</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>58. The high-altitude biological phenomenon of "Eutrophication" in open water bodies primarily occurs due to excess enrichment of which elements?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Carbon and Hydrogen</li>
+        <li onclick="check(this, 'B')">B. Nitrogen and Phosphorus</li>
+        <li onclick="check(this, 'C')">C. Calcium and Carbonate</li>
+        <li onclick="check(this, 'D')">D. Sulphur and Chlorine</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>59. Which dynamic committee structure first proposed the formal implementation layout of the three-tier Panchayati Raj system in India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Balwant Rai Mehta Committee</li>
+        <li onclick="check(this, 'B')">B. Ashok Mehta Committee</li>
+        <li onclick="check(this, 'C')">C. L. M. Singhvi Committee</li>
+        <li onclick="check(this, 'D')">D. G. V. K. Rao Committee</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>60. The historical revolutionary treatise titled "Bandi Jiwan", which inspired nationalist fighters across Bihar, was written by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bhagat Singh</li>
+        <li onclick="check(this, 'B')">B. Ram Prasad Bismil</li>
+        <li onclick="check(this, 'C')">C. Sachindra Nath Sanyal</li>
+        <li onclick="check(this, 'D')">D. Jogesh Chandra Chatterji</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>61. What physical engine process tracks the structural dynamic generation of heat when an ideal gas undergoes rapid adiabatic expansion?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The internal energy rises significantly</li>
+        <li onclick="check(this, 'B')">B. The temperature drops because work is done at the expense of internal energy</li>
+        <li onclick="check(this, 'C')">C. Heat exchanges seamlessly with surrounding environments</li>
+        <li onclick="check(this, 'D')">D. System entropy reaches maximum limits</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>62. Which structural constitutional parameter restricts the absolute power of the Parliament to alter the basic structure framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 368 statutory definitions</li>
+        <li onclick="check(this, 'B')">B. Provisions of the 42nd Amendment Act</li>
+        <li onclick="check(this, 'C')">C. Judicial observations in the Golaknath case</li>
+        <li onclick="check(this, 'D')">D. Ruling of the Supreme Court in the Kesavananda Bharati case</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>63. The historic dynamic regional soil configuration known as "Balsundari" across North Bihar contains high concentrations of what item?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lime content</li>
+        <li onclick="check(this, 'B')">B. Acidic iron deposits</li>
+        <li onclick="check(this, 'C')">C. Humus content</li>
+        <li onclick="check(this, 'D')">D. Sodic clay properties</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>64. In economic evaluations, what type of financial layout configuration is represented by the concept of "Hot Money"?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Permanent Foreign Direct Investment (FDI)</li>
+        <li onclick="check(this, 'B')">B. Central Bank monetary currency prints</li>
+        <li onclick="check(this, 'C')">C. Short-term foreign portfolio investments prone to rapid movement</li>
+        <li onclick="check(this, 'D')">D. Black money stored across offshore safe havens</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>65. Which biological cellular feature actively coordinates the dynamic process of translation or protein molecular builds?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mitochondria</li>
+        <li onclick="check(this, 'B')">B. Ribosome</li>
+        <li onclick="check(this, 'C')">C. Nucleolus</li>
+        <li onclick="check(this, 'D')">D. Lysosome</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>66. The historic "Treaty of Deogaon" signed in 1803 forced which Maratha chief configuration to surrender Cuttack and Balasore regions to the British?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Scindia</li>
+        <li onclick="check(this, 'B')">B. Holkar</li>
+        <li onclick="check(this, 'C')">C. Peshwa</li>
+        <li onclick="check(this, 'D')">D. Bhonsle</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>67. Under the provisions of Article 352, any proclamation of National Emergency must be structurally approved by Parliament within what timeframe?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Within one month</li>
+        <li onclick="check(this, 'B')">B. Within two months</li>
+        <li onclick="check(this, 'C')">C. Within six months</li>
+        <li onclick="check(this, 'D')">D. Within fourteen days</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>68. What specific physical phenomenon explains why a high-frequency acoustic wave exhibits a structural change in pitch when the source moves relative to an observer?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Huygens Wavefront Principle</li>
+        <li onclick="check(this, 'B')">B. Rayleigh Scattering</li>
+        <li onclick="check(this, 'C')">C. Doppler Effect</li>
+        <li onclick="check(this, 'D')">D. Light Dispersion Framework</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>69. Which regional king layout framework established the historic dynamic rock-cut "Sasaram Ashokan Inscription" monument layout in Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chandragupta Maurya</li>
+        <li onclick="check(this, 'B')">B. Emperor Ashoka</li>
+        <li onclick="check(this, 'C')">C. Samudragupta</li>
+        <li onclick="check(this, 'D')">D. Sher Shah Suri</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>70. The specialized environmental standard metric known as "Biochemical Oxygen Demand" (BOD) serves as a prime indicator for checking:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Atmospheric carbon densities</li>
+        <li onclick="check(this, 'B')">B. Solar power radiation levels</li>
+        <li onclick="check(this, 'C')">C. Soil organic nitrogen contents</li>
+        <li onclick="check(this, 'D')">D. Pollution levels in aquatic ecosystems</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>71. Who was the actual historical leader of the dynamic structural Santhal Rebellion which rocked the Bhagalpur region during 1855-56?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sidhu and Kanhu</li>
+        <li onclick="check(this, 'B')">B. Birsa Munda</li>
+        <li onclick="check(this, 'C')">C. Tana Bhagat</li>
+        <li onclick="check(this, 'D')">D. Jatra Oraon</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>72. Which of the following high-level instruments registers the absolute structural value of dynamic wind speed parameters?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hydrometer</li>
+        <li onclick="check(this, 'B')">B. Barometer</li>
+        <li onclick="check(this, 'C')">C. Anemometer</li>
+        <li onclick="check(this, 'D')">D. Pyrometer</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>73. The legal dynamic concept of "Equal Protection of Laws" recorded inside Article 14 of the Indian Constitution was derived from:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. British Constitutional Framework</li>
+        <li onclick="check(this, 'B')">B. American Constitution</li>
+        <li onclick="check(this, 'C')">C. Australian Constitution</li>
+        <li onclick="check(this, 'D')">D. Weimar Constitution of Germany</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>74. What type of economic asset layout setup is defined by the operational terminology "Fiduciary Money"?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gold bullion standards</li>
+        <li onclick="check(this, 'B')">B. Cryptographic digital tokens</li>
+        <li onclick="check(this, 'C')">C. Commercial bank digital credits</li>
+        <li onclick="check(this, 'D')">D. Money that depends on trust between the payer and the payee, like cheques</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>75. The famous dynamic wildlife layout configuration "Udhwa Lake Bird Sanctuary" is geographically proximate to which historic zone bordering Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sahibganj (Jharkhand border)</li>
+        <li onclick="check(this, 'B')">B. Malda (West Bengal border)</li>
+        <li onclick="check(this, 'C')">C. Gorakhpur (UP border)</li>
+        <li onclick="check(this, 'D')">D. Biratnagar (Nepal border)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>76. Which fundamental chemical principle states that no two electrons inside a single structural atom can share identical sets of all four quantum numbers?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hunds Rule of Maximum Multiplicity</li>
+        <li onclick="check(this, 'B')">B. Heisenberg Uncertainty Principle</li>
+        <li onclick="check(this, 'C')">C. Pauli Exclusion Principle</li>
+        <li onclick="check(this, 'D')">D. Aufbau Principle configuration models</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>77. Who among the following Maratha leaders formally structured the dynamic tax operational systems known as "Chauth" and "Sardeshmukhi"?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chhatrapati Shahu Maharaj</li>
+        <li onclick="check(this, 'B')">B. Chhatrapati Shivaji Maharaj</li>
+        <li onclick="check(this, 'C')">C. Peshwa Baji Rao I</li>
+        <li onclick="check(this, 'D')">D. Mahadji Shinde</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>78. Under the structural provisions of the Indian Parliamentary framework, a "Money Bill" can be structuralized and introduced only on the prior recommendation of:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The President of India</li>
+        <li onclick="check(this, 'B')">B. The Speaker of Lok Sabha</li>
+        <li onclick="check(this, 'C')">C. The Union Finance Minister</li>
+        <li onclick="check(this, 'D')">D. The Prime Minister</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>79. What specific biological plant classification layout comprises species that completely lack specialized vascular structures like xylem and phloem?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pteridophytes</li>
+        <li onclick="check(this, 'B')">B. Gymnosperms</li>
+        <li onclick="check(this, 'C')">C. Angiosperms</li>
+        <li onclick="check(this, 'D')">D. Bryophytes</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>80. The historical dynamic regional administrative setup known as "Tirhut Division" contains its core high-altitude headquarters at which destination location?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Darbhanga</li>
+        <li onclick="check(this, 'B')">B. Muzaffarpur</li>
+        <li onclick="check(this, 'C')">C. Chapra</li>
+        <li onclick="check(this, 'D')">D. Motihari</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>81. Which precise economic operational index monitors the structural dynamic fluctuations occurring inside the real value of national gross domestic production by removing price changes?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. CPI-Combined Index</li>
+        <li onclick="check(this, 'B')">B. Core WPI Metrics</li>
+        <li onclick="check(this, 'C')">C. GDP Deflator</li>
+        <li onclick="check(this, 'D')">D. Misery Index parameter models</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>82. When an open chemical sample of copper metal reacts with dynamic atmospheric moisture and carbon dioxide over extended timeframes, it develops a green coating composed of:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Basic Copper Carbonate</li>
+        <li onclick="check(this, 'B')">B. Copper Sulphate Monohydrate</li>
+        <li onclick="check(this, 'C')">C. Cuprous Oxide</li>
+        <li onclick="check(this, 'D')">D. Copper Nitrate crystals</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>83. Which constitutional article explicitly defines the structural framework and power mechanisms associated with the Inter-State Council?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 262</li>
+        <li onclick="check(this, 'B')">B. Article 280</li>
+        <li onclick="check(this, 'C')">C. Article 300A</li>
+        <li onclick="check(this, 'D')">D. Article 263</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>84. Who among the following Mughal historians compiled the highly acclaimed structural text "Akbarnama", detailing regional subah frameworks like Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Abdul Qadir Badauni</li>
+        <li onclick="check(this, 'B')">B. Abul Fazl</li>
+        <li onclick="check(this, 'C')">C. Khafi Khan</li>
+        <li onclick="check(this, 'D')">D. Nizamuddin Ahmad</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>85. The high-altitude strategic wetland reserve configuration layout labeled "Kanwar Lake" is situated in which district of Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Khagaria</li>
+        <li onclick="check(this, 'B')">B. Purnia</li>
+        <li onclick="check(this, 'C')">C. Begusarai</li>
+        <li onclick="check(this, 'D')">D. Katihar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>86. What specific type of physical thermodynamic process updates state configurations without allowing any net heat interaction between a system and its surroundings?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Adiabatic Process</li>
+        <li onclick="check(this, 'B')">B. Isothermal Process</li>
+        <li onclick="check(this, 'C')">C. Isobaric Process</li>
+        <li onclick="check(this, 'D')">D. Isochoric Process</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>87. The historic regional judicial system known as "Sadar Diwani Adalat" was established during early British rule by which administrator?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord Cornwallis</li>
+        <li onclick="check(this, 'B')">B. Robert Clive</li>
+        <li onclick="check(this, 'C')">C. Lord Wellesley</li>
+        <li onclick="check(this, 'D')">D. Warren Hastings</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>88. Which of the following high-level indicators tracks the structural distribution of income equality via a graphical curve framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Laffer Curve</li>
+        <li onclick="check(this, 'B')">B. Lorenz Curve</li>
+        <li onclick="check(this, 'C')">C. Phillips Curve</li>
+        <li onclick="check(this, 'D')">D. Kuznets Curve</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>89. What specialized biological feature acts as the main site for generating the dynamic oxygenation process inside human respiratory tracks?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bronchioles</li>
+        <li onclick="check(this, 'B')">B. Trachea structures</li>
+        <li onclick="check(this, 'C')">C. Alveoli</li>
+        <li onclick="check(this, 'D')">D. Pleural Membrane layers</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>90. Under the structural provisions of the Indian Constitution, any dynamic resolution for the removal of the Vice-President must originate in:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Rajya Sabha only</li>
+        <li onclick="check(this, 'B')">B. Lok Sabha only</li>
+        <li onclick="check(this, 'C')">C. Either House of Parliament</li>
+        <li onclick="check(this, 'D')">D. A Joint Sitting of both Houses</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>91. The famous ancient text on governance and political economic structural theory titled "Arthashastra" was divided into how many Adhikarana (books)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 12</li>
+        <li onclick="check(this, 'B')">B. 15</li>
+        <li onclick="check(this, 'C')">C. 20</li>
+        <li onclick="check(this, 'D')">D. 10</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>92. What basic physical engine parameter remains constant when a dynamic ideal gas undergoes a perfectly Isothermal expansion process?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pressure</li>
+        <li onclick="check(this, 'B')">B. Volume</li>
+        <li onclick="check(this, 'C')">C. Entropy</li>
+        <li onclick="check(this, 'D')">D. Temperature</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>93. Which high-altitude structural hill formation separates the dynamic drainage basin framework of the Son River from the Narmada River systems?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Satpura Range</li>
+        <li onclick="check(this, 'B')">B. Maikal Range</li>
+        <li onclick="check(this, 'C')">C. Kaimur-Ketan Ridge</li>
+        <li onclick="check(this, 'D')">D. Mahadeo Hills</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>94. The critical dynamic legislative setup known as "Comptroller and Auditor General of India" submits auditing report configurations on Union accounts to:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The President of India</li>
+        <li onclick="check(this, 'B')">B. The Public Accounts Committee</li>
+        <li onclick="check(this, 'C')">C. The Prime Minister</li>
+        <li onclick="check(this, 'D')">D. The Speaker of Lok Sabha</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>95. What precise biological disorder is caused across human systems due to the complete structural hyper-secretion of Growth Hormone during adult stages?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gigantism</li>
+        <li onclick="check(this, 'B')">B. Acromegaly</li>
+        <li onclick="check(this, 'C')">C. Dwarfism</li>
+        <li onclick="check(this, 'D')">D. Myxedema</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>96. The historic nationalist conference "Bihar Provincial Conference" held its highly dynamic first session at Patna in 1908 under whose presidency?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mazharul Haque</li>
+        <li onclick="check(this, 'B')">B. Sachchidananda Sinha</li>
+        <li onclick="check(this, 'C')">C. Sir Ali Imam</li>
+        <li onclick="check(this, 'D')">D. Hasan Imam</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>97. Which structural chemical component is majorly mixed along with natural liquid rubber during the industrial operational process called Vulcanization?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Phosphorus</li>
+        <li onclick="check(this, 'B')">B. Carbon Black</li>
+        <li onclick="check(this, 'C')">C. Chlorine gas</li>
+        <li onclick="check(this, 'D')">D. Sulphur</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>98. The specific high-level financial terminology "Capital Adequacy Ratio" (CAR) tracks the ratio of a commercial bank's capital relative to its:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Risk-Weighted Assets</li>
+        <li onclick="check(this, 'B')">B. Total Savings Deposits</li>
+        <li onclick="check(this, 'C')">C. Current Account Holdings</li>
+        <li onclick="check(this, 'D')">D. Foreign Exchange Reserves</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>99. Which constitutional article ensures the creation and structural regulation framework for an independent Election Commission of India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 315</li>
+        <li onclick="check(this, 'B')">B. Article 324</li>
+        <li onclick="check(this, 'C')">C. Article 326</li>
+        <li onclick="check(this, 'D')">D. Article 338</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>100. The famous ancient structural monument layout known as "Vikramashila Monastery" configuration ruins are physically situated in which modern district of Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Nalanda</li>
+        <li onclick="check(this, 'B')">B. Nawada</li>
+        <li onclick="check(this, 'C')">C. Bhagalpur</li>
+        <li onclick="check(this, 'D')">D. Munger</li>
+    </ul>
+</div>
+       
+
+        
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

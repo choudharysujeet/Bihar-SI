@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ - SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Paper 1: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+       
+       
+    <div class="question" data-answer="C">
+    <p>1. Which Committee was formed to establish Veterinary College in Patna in 1927?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Wheeler Committee</li>
+        <li onclick="check(this, 'B')">B. Muir Committee</li>
+        <li onclick="check(this, 'C')">C. Ganesh Dutt Committee</li>
+        <li onclick="check(this, 'D')">D. Russell Committee</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>2. With reference to the Karkota dynasty of Kashmir, which of the following statements is incorrect?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Durlabhavardhana was the founder of the dynasty.</li>
+        <li onclick="check(this, 'B')">B. Lalitaditya Muktapida built the famous Martand Sun Temple.</li>
+        <li onclick="check(this, 'C')">C. Vajraditya's reign marked the maximum peaceful territorial expansion into the Deccan.</li>
+        <li onclick="check(this, 'D')">D. Jayapida's reign faced decline due to excessive fiscal exactions.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>3. In which year was the Vansadhara Water Disputes Tribunal constituted by the Government of India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 2006</li>
+        <li onclick="check(this, 'B')">B. 2010</li>
+        <li onclick="check(this, 'C')">C. 2012</li>
+        <li onclick="check(this, 'D')">D. 2015</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>4. What is the fundamental structural and functional unit of all living organisms?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tissue</li>
+        <li onclick="check(this, 'B')">B. Cell</li>
+        <li onclick="check(this, 'C')">C. Organ</li>
+        <li onclick="check(this, 'D')">D. Organelle</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>5. In ancient Indian administration, especially during the Buddhist era, the term 'Bhandagarika' referred to which office?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chief Commander</li>
+        <li onclick="check(this, 'B')">B. Judicial Minister</li>
+        <li onclick="check(this, 'C')">C. Treasurer / Storehouse-keeper</li>
+        <li onclick="check(this, 'D')">D. Foreign Envoy</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>6. The cell wall of fungi is primarily composed of which complex carbohydrate?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chitin</li>
+        <li onclick="check(this, 'B')">B. Cellulose</li>
+        <li onclick="check(this, 'C')">C. Peptidoglycan</li>
+        <li onclick="check(this, 'D')">D. Glycogen</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>7. Which part of the eukaryotic cell houses genetic material and acts as the control center for cellular activities?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Cytoplasm</li>
+        <li onclick="check(this, 'B')">B. Nucleus</li>
+        <li onclick="check(this, 'C')">C. Golgi Apparatus</li>
+        <li onclick="check(this, 'D')">D. Ribosome</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>8. Baba Ramchandra organized the peasants of which region during the early non-cooperation movement period?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Awadh</li>
+        <li onclick="check(this, 'B')">B. Bihar</li>
+        <li onclick="check(this, 'C')">C. Bengal</li>
+        <li onclick="check(this, 'D')">D. Malabar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>9. In 1851, Lord Dalhousie described which princely state as "a cherry that will drop into our mouth one day", before annexing it in 1856 on charges of misgovernance?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jhansi</li>
+        <li onclick="check(this, 'B')">B. Awadh</li>
+        <li onclick="check(this, 'C')">C. Satara</li>
+        <li onclick="check(this, 'D')">D. Nagpur</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>10. In which year did the partition of Bengal take place under Lord Curzon?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1903</li>
+        <li onclick="check(this, 'B')">B. 1904</li>
+        <li onclick="check(this, 'C')">C. 1905</li>
+        <li onclick="check(this, 'D')">D. 1911</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>11. Who among the following is widely known as the "Father of Local Self-Government" in India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord Mayo</li>
+        <li onclick="check(this, 'B')">B. Lord Dalhousie</li>
+        <li onclick="check(this, 'C')">C. Lord Lytton</li>
+        <li onclick="check(this, 'D')">D. Lord Ripon</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>12. Which of the following cell organelles is responsible for generating energy in the form of ATP molecules?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lysosome</li>
+        <li onclick="check(this, 'B')">B. Mitochondria</li>
+        <li onclick="check(this, 'C')">C. Chloroplast</li>
+        <li onclick="check(this, 'D')">D. Endoplasmic Reticulum</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>13. In which of the following movements did Mahatma Gandhi use a hunger strike as a weapon for the first time in India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Champaran Satyagraha</li>
+        <li onclick="check(this, 'B')">B. Kheda Satyagraha</li>
+        <li onclick="check(this, 'C')">C. Ahmedabad Mill Strike</li>
+        <li onclick="check(this, 'D')">D. Rowlatt Satyagraha</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>14. Which statement accurately represents energy flow and nutrient cycling within an ecosystem?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Energy cycles; nutrients flow unidirectionally.</li>
+        <li onclick="check(this, 'B')">B. Both energy and nutrients cycle continuously.</li>
+        <li onclick="check(this, 'C')">C. Energy flows unidirectionally; nutrients cycle through biotic and abiotic forms.</li>
+        <li onclick="check(this, 'D')">D. Both energy and nutrients flow linearly without conservation.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>15. Which of the following can be classified as an ecosystem?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. A small shallow pond</li>
+        <li onclick="check(this, 'B')">B. A vast tropical forest</li>
+        <li onclick="check(this, 'C')">C. An arid hot desert</li>
+        <li onclick="check(this, 'D')">D. All of the above</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>16. The concept of "Rule of Law" is a distinctive feature of the constitutional system of which country?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Britain</li>
+        <li onclick="check(this, 'B')">B. USA</li>
+        <li onclick="check(this, 'C')">C. France</li>
+        <li onclick="check(this, 'D')">D. Switzerland</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>17. Which fundamental right under the Indian Constitution cannot be suspended even during the proclamation of a National Emergency?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Right to Freedom of Speech (Article 19)</li>
+        <li onclick="check(this, 'B')">B. Right to Life and Personal Liberty (Article 21)</li>
+        <li onclick="check(this, 'C')">C. Right to Move Freely throughout India</li>
+        <li onclick="check(this, 'D')">D. Right to Form Associations</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>18. What is the correct structural order of atmospheric layers starting upward from the surface of the Earth?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Stratosphere &rarr; Troposphere &rarr; Mesosphere</li>
+        <li onclick="check(this, 'B')">B. Troposphere &rarr; Stratosphere &rarr; Mesosphere &rarr; Thermosphere</li>
+        <li onclick="check(this, 'C')">C. Troposphere &rarr; Mesosphere &rarr; Stratosphere</li>
+        <li onclick="check(this, 'D')">D. Stratosphere &rarr; Thermosphere &rarr; Exosphere</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>19. Which of the following is the largest planet by size in our solar system?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jupiter</li>
+        <li onclick="check(this, 'B')">B. Saturn</li>
+        <li onclick="check(this, 'C')">C. Uranus</li>
+        <li onclick="check(this, 'D')">D. Neptune</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>20. The features of "Directive Principles of State Policy" (DPSP) incorporated in the Indian Constitution were borrowed from which country?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. USA</li>
+        <li onclick="check(this, 'B')">B. USSR</li>
+        <li onclick="check(this, 'C')">C. Ireland</li>
+        <li onclick="check(this, 'D')">D. Australia</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>21. Who appoints the Chief Justice of India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The President of India</li>
+        <li onclick="check(this, 'B')">B. The Prime Minister</li>
+        <li onclick="check(this, 'C')">C. The Union Law Minister</li>
+        <li onclick="check(this, 'D')">D. Collegium of Parliament</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>22. Which planet in our solar system is commonly known as the "Red Planet" due to iron oxide on its surface?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Venus</li>
+        <li onclick="check(this, 'B')">B. Mercury</li>
+        <li onclick="check(this, 'C')">C. Mars</li>
+        <li onclick="check(this, 'D')">D. Saturn</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>23. Which of the following events occurs during the process of photosynthesis?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Absorption of light energy by chlorophyll</li>
+        <li onclick="check(this, 'B')">B. Splitting of water molecules into hydrogen and oxygen</li>
+        <li onclick="check(this, 'C')">C. Reduction of carbon dioxide to carbohydrates</li>
+        <li onclick="check(this, 'D')">D. All of the above</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>24. The Fundamental Rights of Indian citizens are enshrined in which part of the Constitution?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Part III</li>
+        <li onclick="check(this, 'B')">B. Part IV</li>
+        <li onclick="check(this, 'C')">C. Part II</li>
+        <li onclick="check(this, 'D')">D. Part VI</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>25. Which of the following serves as the primary external source of energy driving metabolic and atmospheric systems on Earth?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Geothermal energy</li>
+        <li onclick="check(this, 'B')">B. Nuclear energy</li>
+        <li onclick="check(this, 'C')">C. Solar energy</li>
+        <li onclick="check(this, 'D')">D. Tidal energy</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>26. Who is the ex-officio Chairman of the Rajya Sabha?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The President of India</li>
+        <li onclick="check(this, 'B')">B. The Vice-President of India</li>
+        <li onclick="check(this, 'C')">C. The Prime Minister</li>
+        <li onclick="check(this, 'D')">D. The Speaker of Lok Sabha</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>27. Deep, steep-sided valleys created by fast-flowing rivers in their youthful erosional stage are known as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gorges / Canyons</li>
+        <li onclick="check(this, 'B')">B. Oxbow lakes</li>
+        <li onclick="check(this, 'C')">C. Delta channels</li>
+        <li onclick="check(this, 'D')">D. Alluvial fans</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>28. Which of the following statements about Judicial Review in India is true?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. It is a part of the basic structure of the Constitution.</li>
+        <li onclick="check(this, 'B')">B. It gives the judiciary the power to strike down unconstitutional legislation.</li>
+        <li onclick="check(this, 'C')">C. Both A and B are true.</li>
+        <li onclick="check(this, 'D')">D. It cannot evaluate constitutional amendments.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>29. Which of the following coastal states possesses the longest coastline in India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tamil Nadu</li>
+        <li onclick="check(this, 'B')">B. Gujarat</li>
+        <li onclick="check(this, 'C')">C. Andhra Pradesh</li>
+        <li onclick="check(this, 'D')">D. Maharashtra</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>30. The power of Judicial Review in India can be explicitly exercised by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Only the Supreme Court</li>
+        <li onclick="check(this, 'B')">B. Only District Courts</li>
+        <li onclick="check(this, 'C')">C. Both the Supreme Court and High Courts</li>
+        <li onclick="check(this, 'D')">D. Subordinate tribunals exclusively</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>31. The Comptroller and Auditor General (CAG) of India is appointed directly by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The President of India</li>
+        <li onclick="check(this, 'B')">B. The Public Accounts Committee</li>
+        <li onclick="check(this, 'C')">C. The Prime Minister</li>
+        <li onclick="check(this, 'D')">D. The Chief Justice of India</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>32. Which of the following is categorized as a metamorphic rock?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Granite</li>
+        <li onclick="check(this, 'B')">B. Basalt</li>
+        <li onclick="check(this, 'C')">C. Marble</li>
+        <li onclick="check(this, 'D')">D. Sandstone</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>33. Which of the following is a structural feature of Indian Federalism?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dual polity with a written Constitution</li>
+        <li onclick="check(this, 'B')">B. Absolute distribution of powers with no central bias</li>
+        <li onclick="check(this, 'C')">C. Unwritten unitary charter</li>
+        <li onclick="check(this, 'D')">D. Supremacy of state legislatures over the Union</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>34. The "Suez Canal" is an artificial waterway connecting the Mediterranean Sea directly with which sea?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Caspian Sea</li>
+        <li onclick="check(this, 'B')">B. Red Sea</li>
+        <li onclick="check(this, 'C')">C. Black Sea</li>
+        <li onclick="check(this, 'D')">D. Baltic Sea</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>35. According to the Indian Constitution, a Money Bill can be introduced exclusively in:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lok Sabha</li>
+        <li onclick="check(this, 'B')">B. Rajya Sabha</li>
+        <li onclick="check(this, 'C')">C. Joint Sitting of Parliament</li>
+        <li onclick="check(this, 'D')">D. Union Cabinet Session</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>36. The public term "Fourth Estate" is commonly used to refer to which domain?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Judiciary</li>
+        <li onclick="check(this, 'B')">B. Bureaucracy</li>
+        <li onclick="check(this, 'C')">C. Parliament</li>
+        <li onclick="check(this, 'D')">D. The Press / Media</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>37. Which of the following is the highest mountain peak located within the operational territory of India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kanchenjunga</li>
+        <li onclick="check(this, 'B')">B. Nanda Devi</li>
+        <li onclick="check(this, 'C')">C. Kamet</li>
+        <li onclick="check(this, 'D')">D. Anamudi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>38. Which of the following is a primary core function of the Reserve Bank of India (RBI)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Issuance of currency notes</li>
+        <li onclick="check(this, 'B')">B. Regulation of credit and monetary policy</li>
+        <li onclick="check(this, 'C')">C. Acting as banker to the government</li>
+        <li onclick="check(this, 'D')">D. All of the above</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>39. Deficiency of Vitamin D in growing children typically causes which clinical condition?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Scurvy</li>
+        <li onclick="check(this, 'B')">B. Rickets</li>
+        <li onclick="check(this, 'C')">C. Night Blindness</li>
+        <li onclick="check(this, 'D')">D. Beriberi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>40. Which structural sector contributes the maximum percentage share to India's Gross Domestic Product (GDP)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Primary / Agriculture Sector</li>
+        <li onclick="check(this, 'B')">B. Secondary / Manufacturing Sector</li>
+        <li onclick="check(this, 'C')">C. Tertiary / Service Sector</li>
+        <li onclick="check(this, 'D')">D. Mining Sector</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>41. The power to declare an act or ordinance unconstitutional belongs to which organ?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Parliament</li>
+        <li onclick="check(this, 'B')">B. President</li>
+        <li onclick="check(this, 'C')">C. Judiciary</li>
+        <li onclick="check(this, 'D')">D. Prime Minister Office</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>42. Plant cells differ from animal cells primarily due to the presence of:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Cell wall and Chloroplasts</li>
+        <li onclick="check(this, 'B')">B. Plasma Membrane</li>
+        <li onclick="check(this, 'C')">C. Mitochondria</li>
+        <li onclick="check(this, 'D')">D. Cytoplasm</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>43. The permanent settlement of land revenue in Bengal was introduced by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Warren Hastings</li>
+        <li onclick="check(this, 'B')">B. Lord Cornwallis</li>
+        <li onclick="check(this, 'C')">C. Lord Wellesley</li>
+        <li onclick="check(this, 'D')">D. William Bentinck</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>44. Blood is classified as which type of bodily tissue?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Epithelial tissue</li>
+        <li onclick="check(this, 'B')">B. Connective tissue</li>
+        <li onclick="check(this, 'C')">C. Muscular tissue</li>
+        <li onclick="check(this, 'D')">D. Nervous tissue</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>45. In the light of the discovery of the soil-dwelling nematode Crassolabium dhritiae, which of the following statements are true?<br>I. It was discovered in Gujarat.<br>II. It was named after Dr. Malti Mukherjee.<br>III. It plays an important role in soil nutrient cycling.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. I and II</li>
+        <li onclick="check(this, 'B')">B. I and III</li>
+        <li onclick="check(this, 'C')">C. II and III</li>
+        <li onclick="check(this, 'D')">D. I, II and III</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>46. Which of the following statements is incorrect about Erythromycin?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. It is an antibiotic used to treat bacterial infections.</li>
+        <li onclick="check(this, 'B')">B. It belongs to the macrolide class.</li>
+        <li onclick="check(this, 'C')">C. It cannot be produced in fermentation from a strain of Saccharopolyspora erythraea.</li>
+        <li onclick="check(this, 'D')">D. It can be prescribed to patients allergic to penicillin.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>47. Which Article provides that all proceedings in the Supreme Court and in every High Court shall be in the English Language until Parliament provides otherwise?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 343</li>
+        <li onclick="check(this, 'B')">B. Article 348</li>
+        <li onclick="check(this, 'C')">C. Article 351</li>
+        <li onclick="check(this, 'D')">D. Article 352</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>48. The credit-providing frameworks named Shishu, Kishore, and Tarun are categories associated with:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. MUDRA Banks</li>
+        <li onclick="check(this, 'B')">B. NABARD</li>
+        <li onclick="check(this, 'C')">C. Regional Rural Banks</li>
+        <li onclick="check(this, 'D')">D. SIDBI Schemes</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>49. Match the following Regional Festivals with their corresponding States: Myoko, Chapchar Kut, Sekrenyi, Sangai.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Arunachal, Nagaland, Mizoram, Manipur</li>
+        <li onclick="check(this, 'B')">B. Mizoram, Arunachal, Nagaland, Manipur</li>
+        <li onclick="check(this, 'C')">C. Myoko: Arunachal; Chapchar Kut: Mizoram; Sekrenyi: Nagaland; Sangai: Manipur</li>
+        <li onclick="check(this, 'D')">D. Manipur, Mizoram, Nagaland, Arunachal</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>50. With reference to the ruler Trilochana-Pala, consider the following statements:<br>1. He was a prominent ruler of the Hindu Shahi dynasty.<br>2. He fiercely resisted the expansionist invasions of Mahmud of Ghazni.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. Both 1 and 2</li>
+        <li onclick="check(this, 'C')">C. 2 only</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>51. Assertion (A): Since 2021, November 15th is celebrated across India as Janjatiya Gaurav Diwas.<br>Reason (R): It is celebrated to mark the birth anniversary of Tilka Manjhi.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not correct</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>52. Which clause within Article 20 provides that no person accused of any offence shall be compelled to be a witness against himself?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 20(1)</li>
+        <li onclick="check(this, 'B')">B. Article 20(2)</li>
+        <li onclick="check(this, 'C')">C. Article 21</li>
+        <li onclick="check(this, 'D')">D. Article 20(3)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>53. What was the core organizational theme of the Sustainable Energy for All Global Forum held in Barbados?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Green Transition</li>
+        <li onclick="check(this, 'B')">B. Infinite Power</li>
+        <li onclick="check(this, 'C')">C. Just Transformation</li>
+        <li onclick="check(this, 'D')">D. Universal Electrification</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>54. Which of the following natural lakes is situated within the geographical boundaries of Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chilika Lake</li>
+        <li onclick="check(this, 'B')">B. Anupam Lake</li>
+        <li onclick="check(this, 'C')">C. Sambhar Lake</li>
+        <li onclick="check(this, 'D')">D. Vembanad Lake</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>55. An ideal gas is taken around a cyclic path ABCA on a P-V diagram with points (V, p), (3V, p), and (V, 4p). The work done during one complete cycle equals:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 2pV</li>
+        <li onclick="check(this, 'B')">B. pV</li>
+        <li onclick="check(this, 'C')">C. 3pV</li>
+        <li onclick="check(this, 'D')">D. 4pV</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>56. Statement I: The Poligar Revolt (1799–1805) was a violent resistance against East India Company's sovereignty.<br>Statement II: Poligars were traditional feudal landlords holding authority in Southern India.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect</li>
+        <li onclick="check(this, 'B')">B. Statement I is incorrect but Statement II is correct</li>
+        <li onclick="check(this, 'C')">C. Both Statements are correct and II explains I</li>
+        <li onclick="check(this, 'D')">D. Both Statements are correct but II is not the explicit causation for I</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>57. What is the alternative name for the active, partially submerged stratovolcano Whakaari located in New Zealand?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Black Island</li>
+        <li onclick="check(this, 'B')">B. White Island</li>
+        <li onclick="check(this, 'C')">C. Emerald Peak</li>
+        <li onclick="check(this, 'D')">D. Tasman Dome</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>58. Match the Economic Revolutions: a. Black, b. Blue, c. White, d. Green with their products: 1. Milk, 2. Food Crops, 3. Petroleum, 4. Fish.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1, 2, 3, 4</li>
+        <li onclick="check(this, 'B')">B. 3, 4, 1, 2</li>
+        <li onclick="check(this, 'C')">C. 2, 3, 4, 1</li>
+        <li onclick="check(this, 'D')">D. 4, 1, 2, 3</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>59. Match the core Indian Industry Centres: a. Sugar-Maholi, b. Paper-Sawai Madhopur, c. Cement-Chandrahati, d. Iron & Steel-Rourkela.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1, 2, 3, 4</li>
+        <li onclick="check(this, 'B')">B. 2, 4, 3, 1</li>
+        <li onclick="check(this, 'C')">C. 4, 3, 2, 1</li>
+        <li onclick="check(this, 'D')">D. 3, 1, 4, 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>60. Which of the following statements are correct about Vitamin B12?<br>a. It contains cobalt.<br>b. It is essential for red blood cell maturation.<br>c. Its deficiency causes pernicious anemia.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. a, b and c are true statements</li>
+        <li onclick="check(this, 'B')">B. a and b only</li>
+        <li onclick="check(this, 'C')">C. b and c only</li>
+        <li onclick="check(this, 'D')">D. a and c only</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>61. What is the minimum legal age required to qualify for election as the Vice President of India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 25 years</li>
+        <li onclick="check(this, 'B')">B. 30 years</li>
+        <li onclick="check(this, 'C')">C. 35 years</li>
+        <li onclick="check(this, 'D')">D. 40 years</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>62. Match AC Circuit element conditions: i. Pure Resistance (In-phase), ii. Pure Capacitance (Current leads by 90&deg;), iii. Pure Inductance (Current lags by 90&deg;).</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. q, p, s, r</li>
+        <li onclick="check(this, 'B')">B. p, q, r, s</li>
+        <li onclick="check(this, 'C')">C. s, r, q, p</li>
+        <li onclick="check(this, 'D')">D. r, s, p, q</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>63. Union Home Minister Amit Shah unveiled an 11-foot tall statue of which eminent historic personality in Jodhpur?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Subhas Chandra Bose</li>
+        <li onclick="check(this, 'B')">B. Sardar Vallabhbhai Patel</li>
+        <li onclick="check(this, 'C')">C. Mahatma Gandhi</li>
+        <li onclick="check(this, 'D')">D. Bhagat Singh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>64. With reference to the burial practices of the Harappans, which of the following traits are observed?<br>1. Use of wooden coffins in specific graves.<br>2. Fractional and urn burials.<br>3. Pavement of graves with bricks.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 and 2 only</li>
+        <li onclick="check(this, 'B')">B. 2 and 3 only</li>
+        <li onclick="check(this, 'C')">C. 1, 2 and 3</li>
+        <li onclick="check(this, 'D')">D. 1 only</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>65. In higher vascular plants, water and dissolved mineral solutes are mainly transported through which tissue?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Phloem</li>
+        <li onclick="check(this, 'B')">B. Cambium</li>
+        <li onclick="check(this, 'C')">C. Epidermis</li>
+        <li onclick="check(this, 'D')">D. Xylem</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>66. Match the Bilateral Military Exercises: 1. Varuna (France), 2. Dharma Guardian (Japan), 3. Ekuverin (Maldives), 4. Cyclone (Egypt).</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1-a, 2-b, 3-c, 4-d</li>
+        <li onclick="check(this, 'B')">B. 1-b, 2-a, 3-d, 4-c</li>
+        <li onclick="check(this, 'C')">C. 1-c, 2-d, 3-a, 4-b</li>
+        <li onclick="check(this, 'D')">D. 1-d, 2-c, 3-b, 4-a</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>67. Which of the following mechanisms best describes the pressure flow hypothesis for phloem organic solute transport?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Capillary action in sieve tubes</li>
+        <li onclick="check(this, 'B')">B. Transpirational pull forces</li>
+        <li onclick="check(this, 'C')">C. Active ion pump channels</li>
+        <li onclick="check(this, 'D')">D. Osmotic pressure difference generated between source and sink</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>68. Consider the following statements regarding Satyashodhak Samaj:<br>1. Founded by Jyotirao Phule in 1873.<br>2. Aimed at liberating lower castes from exploitation.<br>3. Rejected the intermediary authority of Brahmin priests.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 and 2 only</li>
+        <li onclick="check(this, 'B')">B. 2 and 3 only</li>
+        <li onclick="check(this, 'C')">C. All three statements are correct</li>
+        <li onclick="check(this, 'D')">D. 1 and 3 only</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>69. Barium appears primarily as a functional component in which ore types?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both barite and witherite</li>
+        <li onclick="check(this, 'B')">B. Only bauxite</li>
+        <li onclick="check(this, 'C')">C. Hematite and siderite</li>
+        <li onclick="check(this, 'D')">D. Cinnabar matrix</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>70. Under Phase-I of the Bharatmala Pariyojana launched in October 2017, what was the total length of National Highways approved?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 24,800 km</li>
+        <li onclick="check(this, 'B')">B. 34,800 km</li>
+        <li onclick="check(this, 'C')">C. 44,800 km</li>
+        <li onclick="check(this, 'D')">D. 50,000 km</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>71. Assertion (A): Gauss's law in magnetostatics confirms closed net surface flux equals zero, while in electrostatics it depends on enclosed charge.<br>Reason (R): Magnetic monopoles do not exist.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true but (R) is not the correct explanation</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true and (R) is the correct explanation</li>
+        <li onclick="check(this, 'C')">C. (A) is true, (R) is false</li>
+        <li onclick="check(this, 'D')">D. (A) is false, (R) is true</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>72. Which of the following natural lakes is situated within the geography of Assam?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kolleru Lake</li>
+        <li onclick="check(this, 'B')">B. Chapanala Lake</li>
+        <li onclick="check(this, 'C')">C. Lonar Lake</li>
+        <li onclick="check(this, 'D')">D. Pulicat Lake</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>73. Which of the following structural statements regarding cell glycolysis is correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. It occurs inside mitochondrial matrix.</li>
+        <li onclick="check(this, 'B')">B. It requires oxygen molecules directly.</li>
+        <li onclick="check(this, 'C')">C. It takes place entirely within the cell cytoplasm.</li>
+        <li onclick="check(this, 'D')">D. It produces 36 ATP directly.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>74. India successfully demonstrated an autonomous satellite docking process in LEO, becoming which numerical country to do so?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Third</li>
+        <li onclick="check(this, 'B')">B. Fourth</li>
+        <li onclick="check(this, 'C')">C. Fifth</li>
+        <li onclick="check(this, 'D')">D. Sixth</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>75. Ecological temporary parasites are characterized by which behavior?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Spending their entire lifespan inside a host</li>
+        <li onclick="check(this, 'B')">B. Visiting the host body brief intervals only for feeding</li>
+        <li onclick="check(this, 'C')">C. Existing without causing any negative impact</li>
+        <li onclick="check(this, 'D')">D. Living purely inside plant roots</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>76. Lord Dalhousie's approach to administrative, legal, and educational modifications reflected which imperial trend?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Complete decentralization of provincial power</li>
+        <li onclick="check(this, 'B')">B. Immediate separation of commercial enterprise from administrative governance</li>
+        <li onclick="check(this, 'C')">C. Total abandonment of Western education models</li>
+        <li onclick="check(this, 'D')">D. The consolidation of imperial control through limited liberal reform modernizations</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>77. A car covers displacement x with constant velocity v1, and a subsequent equal displacement x with velocity v2. What is its net average velocity?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. (v1 + v2) / 2</li>
+        <li onclick="check(this, 'B')">B. &radic;(v1 * v2)</li>
+        <li onclick="check(this, 'C')">C. 2 * v1 * v2 / (v1 + v2)</li>
+        <li onclick="check(this, 'D')">D. v1 * v2 / (v1 + v2)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>78. Hemoglobin is a complex biological metalloprotein containing which central coordinate metallic element?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Iron</li>
+        <li onclick="check(this, 'B')">B. Copper</li>
+        <li onclick="check(this, 'C')">C. Magnesium</li>
+        <li onclick="check(this, 'D')">D. Zinc</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>79. As per the current MSME Development Act criteria, the structural definition of small scale industries relies on:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Investment in plant/machinery and annual turnover limits</li>
+        <li onclick="check(this, 'B')">B. Total headcount of laborers alone</li>
+        <li onclick="check(this, 'C')">C. Power consumption values</li>
+        <li onclick="check(this, 'D')">D. Export volume parameters</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>80. Which of the following pigments acts as the primary reaction-center light-harvesting pigment during oxygenic photosynthesis?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chlorophyll b</li>
+        <li onclick="check(this, 'B')">B. Chlorophyll a</li>
+        <li onclick="check(this, 'C')">C. Carotenoids</li>
+        <li onclick="check(this, 'D')">D. Xanthophylls</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>81. The multi-tiered iconic Dudhsagar Waterfalls is located in which Indian state?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Karnataka</li>
+        <li onclick="check(this, 'B')">B. Kerala</li>
+        <li onclick="check(this, 'C')">C. Goa</li>
+        <li onclick="check(this, 'D')">D. Maharashtra</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>82. Match International Awards: 1. Ramon Magsaysay (Asia Honor), 2. Pulitzer (Journalism/Letters), 3. Templeton (Spiritual/Progress), 4. Hugo (Science Fiction).</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1-b, 2-c, 3-a, 4-d</li>
+        <li onclick="check(this, 'B')">B. 1-c, 2-b, 3-d, 4-a</li>
+        <li onclick="check(this, 'C')">C. 1-a, 2-d, 3-c, 4-b</li>
+        <li onclick="check(this, 'D')">D. 1-d, 2-a, 3-b, 4-c</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>83. Arrange the stages of classic Demographic Transition in historical sequence:<br>I. High birth rate with declining death rate.<br>II. High birth rate and high fluctuating death rate.<br>III. Low birth rate and stable low death rate.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. II, I, III</li>
+        <li onclick="check(this, 'B')">B. I, II, III</li>
+        <li onclick="check(this, 'C')">C. III, II, I</li>
+        <li onclick="check(this, 'D')">D. II, III, I</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>84. What is the correct sequence of stages defining incomplete metamorphosis (hemimetabolous) development in insects?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Egg &rarr; Larva &rarr; Pupa &rarr; Adult</li>
+        <li onclick="check(this, 'B')">B. Larva &rarr; Nymph &rarr; Adult</li>
+        <li onclick="check(this, 'C')">C. Egg &rarr; Nymph &rarr; Adult</li>
+        <li onclick="check(this, 'D')">D. Nymph &rarr; Pupa &rarr; Adult</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>85. Consider fundamental forces between two protons separated by 1 femtometer (1 fm). What is the relative order of strength?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Nuclear Force > Electromagnetic Force > Gravitational Force</li>
+        <li onclick="check(this, 'B')">B. Electromagnetic Force > Nuclear Force > Gravitational Force</li>
+        <li onclick="check(this, 'C')">C. Gravitational Force > Nuclear Force</li>
+        <li onclick="check(this, 'D')">D. Nuclear Force > Gravitational Force > Electromagnetic Force</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>86. With reference to the French East India Company's activities in India, how many of the following are correct?<br>1. Established its first factory at Surat.<br>2. Acquired Pondicherry under François Martin.<br>3. Competed closely with the English in the Carnatic Wars.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Only one</li>
+        <li onclick="check(this, 'B')">B. Only three</li>
+        <li onclick="check(this, 'C')">C. Only two</li>
+        <li onclick="check(this, 'D')">D. All four</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>87. The breakthrough "Fluid Mosaic Model" explaining cell plasma membrane structures was proposed by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Watson and Crick</li>
+        <li onclick="check(this, 'B')">B. Schleiden and Schwann</li>
+        <li onclick="check(this, 'C')">C. Robert Brown</li>
+        <li onclick="check(this, 'D')">D. S.J. Singer and G.L. Nicolson</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>88. Which of the following Indian-Americans was officially nominated to lead a critical agency within the Trump 2.0 administration?<br>I. Kashyap "Kash" Patel (FBI Director nominee)</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Neither I nor II</li>
+        <li onclick="check(this, 'B')">B. Only I</li>
+        <li onclick="check(this, 'C')">C. Only II</li>
+        <li onclick="check(this, 'D')">D. Both I and II</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>89. A true physical "supercritical fluid" phase state forms whenever:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. A liquid undergoes flashing crystallization.</li>
+        <li onclick="check(this, 'B')">B. A gas expands below its boiling point.</li>
+        <li onclick="check(this, 'C')">C. A substance is heated above its thermodynamic critical temperature and pressure.</li>
+        <li onclick="check(this, 'D')">D. Solid sub-sublimation occurs.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>90. Assertion (A): Bihar historically exhibits traits of structural economic backwardness.<br>Reason (R): It is characterized by persistent intra-regional disparities in infrastructure distribution.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both statements are correct and R explains A</li>
+        <li onclick="check(this, 'B')">B. Both statements are correct but R does not fully serve as the single explanation for A</li>
+        <li onclick="check(this, 'C')">C. A is true, R is false</li>
+        <li onclick="check(this, 'D')">D. A is false, R is true</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>91. Assertion (A): Institutional corruption is a major systemic threat to active climate action.<br>Reason (R): It directly misallocates resources and acts as a hindrance to enforcement of emissions compliance.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. A is true but R is false</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true and (R) is the correct explanation of (A)</li>
+        <li onclick="check(this, 'C')">C. Both are true but R does not explain A</li>
+        <li onclick="check(this, 'D')">D. A is false</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>92. Which naturalist worked independently in the Malay Archipelago and reached evolutionary conclusions identical to Charles Darwin?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jean-Baptiste Lamarck</li>
+        <li onclick="check(this, 'B')">B. Gregor Mendel</li>
+        <li onclick="check(this, 'C')">C. Alfred Russel Wallace</li>
+        <li onclick="check(this, 'D')">D. Thomas Malthus</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>93. The composite Multi-Dimensional Poverty Index (MPI) tracking health, education, and living standards is published annually within which report?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. World Development Report</li>
+        <li onclick="check(this, 'B')">B. Global Economic Prospects</li>
+        <li onclick="check(this, 'C')">C. World Economic Outlook</li>
+        <li onclick="check(this, 'D')">D. Human Development Report (by UNDP)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>94. Arrange the installation of the following industries in India in chronological order: Cotton Mill, Jute Mill, Paper Mill, Modern Steel Plant.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 2 - 1 - 3 - 4</li>
+        <li onclick="check(this, 'B')">B. 1 - 2 - 3 - 4</li>
+        <li onclick="check(this, 'C')">C. 3 - 4 - 1 - 2</li>
+        <li onclick="check(this, 'D')">D. 4 - 3 - 2 - 1</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>95. Review the structural statements regarding Mendel's laws of genetics:<br>i. Trait factors remain stable and discrete.<br>ii. Law of Segregation is universal for sexually reproducing organisms.<br>iii. Independent assortment applies to traits located on non-homologous or distant loci.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. i and ii only</li>
+        <li onclick="check(this, 'B')">B. ii and iii only</li>
+        <li onclick="check(this, 'C')">C. i, ii and iii are true</li>
+        <li onclick="check(this, 'D')">D. i and iii only</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>96. Who is universally acclaimed as the "Father of Modern Genetics" for discovering the principles of inheritance?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gregor Mendel</li>
+        <li onclick="check(this, 'B')">B. Charles Darwin</li>
+        <li onclick="check(this, 'C')">C. Thomas Hunt Morgan</li>
+        <li onclick="check(this, 'D')">D. Hugo de Vries</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>97. A particle is observed to be completely at rest from reference frame S1, and moving with uniform velocity from S2. What can we conclude?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. S1 is non-inertial</li>
+        <li onclick="check(this, 'B')">B. S2 is accelerating</li>
+        <li onclick="check(this, 'C')">C. Both S1 and S2 function as valid inertial reference frames relative to each other</li>
+        <li onclick="check(this, 'D')">D. Neither is a valid frame</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>98. The chemical reduction process: H2O + C &rarr; H2 + CO represents which classic industrial formulation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Haber Process</li>
+        <li onclick="check(this, 'B')">B. Ostwald Process</li>
+        <li onclick="check(this, 'C')">C. Contact synthesis</li>
+        <li onclick="check(this, 'D')">D. Water Gas reaction</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>99. Which of the following is a primary characteristic defining Mandala IX of the Rigveda?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. It contains the Purusha Sukta hymn exclusively.</li>
+        <li onclick="check(this, 'B')">B. It discusses internal assembly warfare details.</li>
+        <li onclick="check(this, 'C')">C. It details philosophical Upanishadic summaries.</li>
+        <li onclick="check(this, 'D')">D. It contains hymns dedicated entirely to Soma Pavamana, focusing on purification rituals.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>100. Which prolific Indian opening batter won the Best International Women's Cricketer accolade at the BCCI Awards 2025?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Harmanpreet Kaur</li>
+        <li onclick="check(this, 'B')">B. Smriti Mandhana</li>
+        <li onclick="check(this, 'C')">C. Shafali Verma</li>
+        <li onclick="check(this, 'D')">D. Jemimah Rodrigues</li>
+    </ul>
+</div>
+    
+    
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 19 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+       
+       <div class="question" data-answer="C">
+    <p>1. With reference to the revolt of 1857 in Bihar, which of the following statements is/are correct regarding Babu Kunwar Singh?<br>
+    1. He formally assumed command of the revolutionary forces at Arrah in July 1857.<br>
+    2. He defeated the British forces led by Captain Le Grand near Jagdishpur shortly before his death.<br>
+    Select the correct answer using the code given below:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Both 1 and 2</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>2. Arrange the following ancient Mahajanapadas located in the territory of modern Bihar from West to East based on their geographical locations:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Anga — Magadha — Vajji</li>
+        <li onclick="check(this, 'B')">B. Magadha — Vajji — Anga</li>
+        <li onclick="check(this, 'C')">C. Vajji — Magadha — Anga</li>
+        <li onclick="check(this, 'D')">D. Magadha — Anga — Vajji</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>3. Consider the following statements regarding the structural geography of Bihar State:<br>
+    1. The Someshwar hilly range forms the northernmost geographic boundary of West Champaran district.<br>
+    2. The southern plateau region represents the oldest geological rock formations in the state.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Both 1 and 2</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>4. Which one of the following pairs of historic texts and their authors is not correctly matched?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tarikh-i-Shahi — Ahmad Yadgar</li>
+        <li onclick="check(this, 'B')">B. Waqiat-i-Mushtaqi — Rizqullah Mushtaqi</li>
+        <li onclick="check(this, 'C')">C. Afsanah-i-Shahan — Shaikh Kabir</li>
+        <li onclick="check(this, 'D')">D. Basatin-ul-Uns — Minhaj-i-Siraj</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>5. With reference to the historic Champaran Agrarian Act of 1918, match List-I (Personalities) with List-II (Role/Affiliation) and select the correct answer:</p>
+    <table style="width:100%; border:1px solid #ccc; margin-bottom:10px;">
+        <tr><td>**List-I**</td><td>**List-II**</td></tr>
+        <tr><td>a. F. G. Sly</td><td>1. Representative of Planters</td></tr>
+        <tr><td>b. Mahatma Gandhi</td><td>2. Chairman of the Committee</td></tr>
+        <tr><td>c. D. J. Reid</td><td>3. Member representing Ryots</td></tr>
+    </table>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. a-1, b-3, c-2</li>
+        <li onclick="check(this, 'B')">B. a-2, b-1, c-3</li>
+        <li onclick="check(this, 'C')">C. a-2, b-3, c-1</li>
+        <li onclick="check(this, 'D')">D. a-3, b-2, c-1</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>6. Consider the following statements regarding the system of Governance under the Pala Dynasty in early medieval Bihar:<br>
+    1. The administrative unit 'Bhukti' was equivalent to a modern province, headed by an Uparika.<br>
+    2. The village-level administration was entirely centralized without any local community representation.<br>
+    Which of the statements given above is/are incorrect?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Both 1 and 2</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>7. With reference to the distribution of mineral resources in Bihar, which of the following matches is/are correct?<br>
+    1. Bauxite : Munger District<br>
+    2. Limestone : Rohtas District<br>
+    3. Gold : Jamui District<br>
+    Select the correct answer using the code given below:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1, 2 and 3</li>
+        <li onclick="check(this, 'B')">B. 2 and 3 only</li>
+        <li onclick="check(this, 'C')">C. 1 and 2 only</li>
+        <li onclick="check(this, 'D')">D. 3 only</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>8. Who among the following leaders was elected as the regular President of the Bihar Provincial Congress Committee during its momentous session at Monghyr in 1908?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mazharul Haque</li>
+        <li onclick="check(this, 'B')">B. Syed Hasan Imam</li>
+        <li onclick="check(this, 'C')">C. Deep Narayan Singh</li>
+        <li onclick="check(this, 'D')">D. Nawab Sarfaraz Hussain Khan</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>9. Consider the following statements regarding the physical characteristics of the Ganges River plain inside Bihar State:<br>
+    1. The slope of the plain from west to east is extremely gentle, averaging less than 10 cm per kilometer.<br>
+    2. The 'Khadar' soils are subject to regular annual rejuvenation by flooding events.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both 1 and 2</li>
+        <li onclick="check(this, 'B')">B. 1 only</li>
+        <li onclick="check(this, 'C')">C. 2 only</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>10. During the Civil Disobedience Movement in 1930, the dynamic 'Chaukidari Tax' refusal campaign achieved widespread success initially in which specific district zone of Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Shahabad</li>
+        <li onclick="check(this, 'B')">B. Purnia</li>
+        <li onclick="check(this, 'C')">C. Champaran</li>
+        <li onclick="check(this, 'D')">D. Patna</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>11. With reference to the political developments in early 20th-century Bihar, consider the following events:<br>
+    1. Formation of the Bihar Provincial Kisan Sabha<br>
+    2. Publication of 'Bihar Times' advocating separate province status<br>
+    3. Setting up of the Bihar Landholders' Association<br>
+    What is the correct chronological sequence of these developments starting from the earliest?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1—2—3</li>
+        <li onclick="check(this, 'B')">B. 2—3—1</li>
+        <li onclick="check(this, 'C')">C. 3—2—1</li>
+        <li onclick="check(this, 'D')">D. 2—1—3</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>12. The historical stone sculpture 'Didarganj Yakshini', an absolute masterpiece of ancient Indian art found near Patna, is structurally carved out of which material?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Spotted Red Sandstone</li>
+        <li onclick="check(this, 'B')">B. White Marble</li>
+        <li onclick="check(this, 'C')">C. Black Basalt rock</li>
+        <li onclick="check(this, 'D')">D. Buff-colored Chunar Sandstone</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>13. Which of the following statements correctly describes the 'Tal' landforms typically observed across South Bihar geography?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Low-lying waterlogged depression stretches situated parallel to the natural levees of the Ganges</li>
+        <li onclick="check(this, 'B')">B. High-altitude structural plateaus rich in mineral concentrations</li>
+        <li onclick="check(this, 'C')">C. Deep river gorges formed by the Himalayan tributary systems</li>
+        <li onclick="check(this, 'D')">D. Dry desert pockets along the borders of Jharkhand</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>14. Under the rules of procedure of the Bihar Legislative Assembly, who holds the formal power to decide whether a particular legislative bill is a Money Bill or not?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The Governor of Bihar</li>
+        <li onclick="check(this, 'B')">B. The Chief Minister</li>
+        <li onclick="check(this, 'C')">C. The Speaker of the Legislative Assembly</li>
+        <li onclick="check(this, 'D')">D. The Leader of the Opposition</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>15. Consider the following pairs of irrigation canals and their source rivers in Bihar:<br>
+    1. Triveni Canal : Gandak River<br>
+    2. Son Canal : Son River<br>
+    3. Sakri Canal : Kosi River<br>
+    Which of the pairs given above is/are correctly matched?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 1 and 2 only</li>
+        <li onclick="check(this, 'C')">C. 2 and 3 only</li>
+        <li onclick="check(this, 'D')">D. 1, 2 and 3</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>16. Who among the following young revolutionary nationalists from Bihar was actively involved in the historic Muzaffarpur Bomb Case of 1908 along with Khudiram Bose?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Prafulla Chaki</li>
+        <li onclick="check(this, 'B')">B. Baikuntha Shukla</li>
+        <li onclick="check(this, 'C')">C. Jogendra Shukla</li>
+        <li onclick="check(this, 'D')">D. Phunindra Nath Ghosh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>17. With reference to the agro-climatic zoning matrix of Bihar, identify the statement that accurately describes Zone-I (North-Western Plain):</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. It receives the lowest annual rainfall among all zones of the state</li>
+        <li onclick="check(this, 'B')">B. It is characterized primarily by heavy alluvial soil mixed with high iron oxide toxicity</li>
+        <li onclick="check(this, 'C')">C. It has rich alluvial plains suitable for sugarcane, paddy, and wheat production</li>
+        <li onclick="check(this, 'D')">D. It contains extensive dry structural plateau terrain along its southern tip</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>18. Consider the following statements regarding the Bihar Legislative Council (Vidhan Parishad):<br>
+    1. It is a permanent legislative body not subject to structural dissolution.<br>
+    2. One-third of its total member base retires systematically every second year.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Neither 1 nor 2</li>
+        <li onclick="check(this, 'D')">D. Both 1 and 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>19. The dynamic Nalanda Monastic Complex, which attracted international scholars in ancient times, was systematically destroyed in the late 12th century by the forces of:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bakhtiyar Khalji</li>
+        <li onclick="check(this, 'B')">B. Ghiyasuddin Balban</li>
+        <li onclick="check(this, 'C')">C. Shamsuddin Iltutmish</li>
+        <li onclick="check(this, 'D')">D. Kutbuddin Aibak</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>20. With reference to the historic Bihar Provincial Kisan Sabha, which of the following combinations of leaders and roles is correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. President: Rahul Sankrityayan; Secretary: Swami Sahajanand</li>
+        <li onclick="check(this, 'B')">B. President: Swami Sahajanand; Secretary: Sri Krishna Sinha</li>
+        <li onclick="check(this, 'C')">C. President: Karyanand Sharma; Secretary: Yadunandan Sharma</li>
+        <li onclick="check(this, 'D')">D. President: Swami Sahajanand; Secretary: N. G. Ranga</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>21. The prominent geographic wetland ecosystem known as 'Kabar Tal' in Begusarai district was created by the meandering action of which river channel system?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kosi River</li>
+        <li onclick="check(this, 'B')">B. Kamla River</li>
+        <li onclick="check(this, 'C')">C. Burhi Gandak River</li>
+        <li onclick="check(this, 'D')">D. Bagmati River</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>22. Consider the following statements regarding the non-cooperation movement phase inside Bihar:<br>
+    1. Mazharul Haque started the publication of 'The Motherland' newspaper from the Sadaqat Ashram layout.<br>
+    2. Mahatma Gandhi formally inaugurated the Bihar Vidyapith in February 1921.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Neither 1 nor 2</li>
+        <li onclick="check(this, 'D')">D. Both 1 and 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>23. Arrange the following districts of Bihar in descending order based on their total geographic forest cover percentage areas:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kaimur — Jamui — Nawada</li>
+        <li onclick="check(this, 'B')">B. Jamui — Kaimur — Nawada</li>
+        <li onclick="check(this, 'C')">C. Kaimur — Nawada — Jamui</li>
+        <li onclick="check(this, 'D')">D. Nawada — Jamui — Kaimur</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>24. Who was appointed as the formal head of the interim revolutionary provincial Government set up in Bihar during the initial phase of the Quit India Movement in 1942?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Anugrah Narayan Sinha</li>
+        <li onclick="check(this, 'B')">B. Jayaprakash Narayan</li>
+        <li onclick="check(this, 'C')">C. Structural underground bodies did not appoint a single formal provincial premier</li>
+        <li onclick="check(this, 'D')">D. Ram Nandan Mishra</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>25. Consider the following statements regarding the early historic dynamic Karnata Dynasty of Mithila:<br>
+    1. It was founded by King Nanyadeva in the late 11th century.<br>
+    2. Its rulers completely submitted to the Palas without maintaining any separate cultural entity.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Both 1 and 2</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>26. Which of the following waterfalls in Bihar is correctly matched with its respective administrative district location?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kakolat Waterfall : Nawada District</li>
+        <li onclick="check(this, 'B')">B. Telhar Kund : Rohtas District</li>
+        <li onclick="check(this, 'C')">C. Karkat Waterfall : Bhojpur District</li>
+        <li onclick="check(this, 'D')">D. Dhua Kund : Kaimur District</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>27. Who among the following standard chroniclers wrote the monumental account 'Tarikh-i-Firuz Shahi', which sheds light on Tughlaq expansion campaigns across Bihar region?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Al-Biruni</li>
+        <li onclick="check(this, 'B')">B. Ibn Battuta</li>
+        <li onclick="check(this, 'C')">C. Shams-i-Siraj Afif</li>
+        <li onclick="check(this, 'D')">D. Ziauddin Barani</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>28. Consider the following statement parameters. The total number of assembly constituencies reserved for Scheduled Castes (SC) inside the Bihar Vidhan Sabha structure is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 240 Constituencies</li>
+        <li onclick="check(this, 'B')">B. 40 Constituencies</li>
+        <li onclick="check(this, 'C')">C. 38 Constituencies</li>
+        <li onclick="check(this, 'D')">D. 2 Constituencies</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>29. With reference to the historical architecture styles inside Bihar, the famous Tomb of Sher Shah Suri at Sasaram represents a transition phase between:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pure Hindu and Mauryan architecture layouts</li>
+        <li onclick="check(this, 'B')">B. Traditional Lodi architectural styles and subsequent grand Mughal patterns</li>
+        <li onclick="check(this, 'C')">C. Pala dynamic sculpture works and Sunga masonry layers</li>
+        <li onclick="check(this, 'D')">D. Bengal Sultanate styles and Western Chalukya formats</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>30. Which of the following statements is correct regarding the unique structural properties of 'Balsundari' soil distributed across parts of North Bihar plains?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. It is predominantly sandy alluvial soil containing significant lime proportions</li>
+        <li onclick="check(this, 'B')">B. It is highly acidic soil with zero organic content properties</li>
+        <li onclick="check(this, 'C')">C. It is dark black clayey soil with zero moisture retention capability</li>
+        <li onclick="check(this, 'D')">D. It is exclusively found along the rocky edges of Rohtas plateau</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>31. Consider the following statements regarding the constitutional position of the Union Council of Ministers in India:<br>
+    1. Ministers hold office during the pleasure of the Prime Minister.<br>
+    2. The Council of Ministers is collectively responsible specifically to the Lok Sabha chamber.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Neither 1 nor 2</li>
+        <li onclick="check(this, 'D')">D. Both 1 and 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>32. Which of the following standard writs can be issued by the higher judiciary to compel a public institutional body or officer to perform a mandatory statutory duty?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Habeas Corpus</li>
+        <li onclick="check(this, 'B')">B. Quo Warranto</li>
+        <li onclick="check(this, 'C')">C. Mandamus</li>
+        <li onclick="check(this, 'D')">D. Prohibition</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>33. Consider the following statement metrics regarding the dynamic feature of Joint Sitting of Parliament in India:<br>
+    1. It can be convened to resolve deadlocks over any category of Bill including Money Bills and Constitution Amendment Bills.<br>
+    2. It is invariably presided over by the Speaker of the Lok Sabha chamber.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Both 1 and 2</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>34. By which specific Constitutional Amendment Act were the original fundamental duties systematically integrated into the text of the Constitution of India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 42nd Constitutional Amendment Act</li>
+        <li onclick="check(this, 'B')">B. 44th Constitutional Amendment Act</li>
+        <li onclick="check(this, 'C')">C. 86th Constitutional Amendment Act</li>
+        <li onclick="check(this, 'D')">D. 73rd Constitutional Amendment Act</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>35. Consider the following statement structures regarding the judicial independence of High Court judges in India:<br>
+    1. A High Court judge can be removed from office by the Governor of the state on grounds of proved misbehavior.<br>
+    2. The salaries and allowances of High Court judges are charged directly on the Consolidated Fund of India.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Both 1 and 2</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>36. Which of the following items or subjects is/are included within the functional ambit of the Concurrent List (List III) of the Seventh Schedule?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Public Health and Sanitation</li>
+        <li onclick="check(this, 'B')">B. Education and Forests</li>
+        <li onclick="check(this, 'C')">C. Banking and Insurance operations</li>
+        <li onclick="check(this, 'D')">D. Police and Public Order parameters</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>37. What constitutional status or feature characterizes the nature of the Preamble to the Constitution of India according to the historic Kesavananda Bharati judgment?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. It is not an integral structural part of the Constitution at all</li>
+        <li onclick="check(this, 'B')">B. It is a part of the Constitution but can never be amended under Article 368</li>
+        <li onclick="check(this, 'C')">C. It is an intrinsic part of the Constitution and can be amended subject to the basic structure doctrine</li>
+        <li onclick="check(this, 'D')">D. It can override explicit operational provisions of the Fundamental Rights</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>38. Consider the following high-level constitutional setups. The structural model for the Inter-State Council framework outlined in Article 263 is formally established by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The President of India</li>
+        <li onclick="check(this, 'B')">B. The Parliament via statutory notification</li>
+        <li onclick="check(this, 'C')">C. The Prime Minister as Chairman</li>
+        <li onclick="check(this, 'D')">D. The Union Home Minister</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>39. Which constitutional operational principle ensures that the executive authority of every state complies with the laws made by the Parliament under Article 256?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Judicial Review supremacy</li>
+        <li onclick="check(this, 'B')">B. Administrative directions from the Union to the States</li>
+        <li onclick="check(this, 'C')">C. Financial Emergency proclamations</li>
+        <li onclick="check(this, 'D')">D. Inter-state treaty mechanism applications</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>40. The structural configuration of the Comptroller and Auditor General of India (CAG) is described by which functional statement parameters?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. He is a member of the Union Cabinet with full voting rights</li>
+        <li onclick="check(this, 'B')">B. He holds office during the absolute pleasure of the Finance Minister</li>
+        <li onclick="check(this, 'C')">C. He can audit central financial assets but has no jurisdiction over state government books</li>
+        <li onclick="check(this, 'D')">D. He serves for a tenure of 6 years or up to 65 years of age, whichever is earlier</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>41. Consider the following statements regarding the early Harappan site architectural artifacts:<br>
+    1. Terracotta models of the plow have been discovered at Banawali.<br>
+    2. A sophisticated water harvesting and management system was uncovered at Dholavira.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Both 1 and 2</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>42. The classic ancient system of philosophy known as 'Samkhya', which heavily influenced early Indian thought, was founded by which visionary sage?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kapila</li>
+        <li onclick="check(this, 'B')">B. Gautama</li>
+        <li onclick="check(this, 'C')">C. Kanada</li>
+        <li onclick="check(this, 'D')">D. Jaimini</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>43. With reference to the administrative structure of the Mauryan Empire, the senior official designated as 'Samaharta' was responsible for:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Managing the royal household and palace guards</li>
+        <li onclick="check(this, 'B')">B. Dispensing civil justice across provincial towns</li>
+        <li onclick="check(this, 'C')">C. Managing the state treasury mint layout</li>
+        <li onclick="check(this, 'D')">D. Collection of revenues and maintaining general accounts</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>44. Consider the following pairs of ancient rulers and the foreign travelers who visited their royal courts:<br>
+    1. Deimachus : Bindusara<br>
+    2. Heliodorus : Bhagabhadra<br>
+    3. Fa-Hien : Chandragupta I<br>
+    Which of the pairs given above is/are correctly matched?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 1 and 2 only</li>
+        <li onclick="check(this, 'C')">C. 2 and 3 only</li>
+        <li onclick="check(this, 'D')">D. 1, 2 and 3</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>45. Under the early medieval Chola administrative setup, the assembly consisting explicitly of landowning Brahmin scholars was called:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ur</li>
+        <li onclick="check(this, 'B')">B. Nagaram</li>
+        <li onclick="check(this, 'C')">C. Sabha or Mahasabha</li>
+        <li onclick="check(this, 'D')">D. Perunderu</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>46. Consider the following statements regarding the dynamic architectural additions introduced by the Delhi Sultanate rulers:<br>
+    1. The true arch and dome features based on arcuate design principles were introduced systematically.<br>
+    2. Sloping walls features, known as 'Batter', were a distinct structural element of Tughlaq architecture.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both 1 and 2</li>
+        <li onclick="check(this, 'B')">B. 1 only</li>
+        <li onclick="check(this, 'C')">C. 2 only</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>47. Which Mughal Emperor systematically discontinued the historical practice of 'Jharokha Darshan' and the computation of the Ilahi calendar system across the empire?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Akbar</li>
+        <li onclick="check(this, 'B')">B. Shah Jahan</li>
+        <li onclick="check(this, 'C')">C. Jahangir</li>
+        <li onclick="check(this, 'D')">D. Aurangzeb</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>48. With reference to the economic policies of the British East India Company, the infamous 'De-industrialization' of India in the 19th century was primarily driven by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Strict legislative bans on manufacturing any local textile articles</li>
+        <li onclick="check(this, 'B')">B. One-way free trade framework forcing British machine-made goods into India with minimal duties</li>
+        <li onclick="check(this, 'C')">C. Total migration of skilled Indian artisanal forces to European factories</li>
+        <li onclick="check(this, 'D')">D. General decline in agricultural yield across all cropping matrices</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>49. Consider the following historical organizations:<br>
+    1. The British Indian Association<br>
+    2. The Poona Sarvajanik Sabha<br>
+    3. The Indian Association of Calcutta<br>
+    What is the correct chronological sequence of their founding years from earliest to latest?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1—2—3</li>
+        <li onclick="check(this, 'B')">B. 2—1—3</li>
+        <li onclick="check(this, 'C')">C. 3—1—2</li>
+        <li onclick="check(this, 'D')">D. 1—3—2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>50. Who among the following legendary nationalist figures authored the eye-opening text 'Poverty and Un-British Rule in India' to explain the Economic Drain Theory?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Romesh Chunder Dutt</li>
+        <li onclick="check(this, 'B')">B. Gopal Krishna Gokhale</li>
+        <li onclick="check(this, 'C')">C. Dadabhai Naoroji</li>
+        <li onclick="check(this, 'D')">D. Dinshaw Wacha</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>51. Consider the following statement structural models regarding the theory of Continental Drift advanced by Alfred Wegener:<br>
+    1. Pangea initially split into two massive landmass frameworks called Laurentia and Gondwanaland.<br>
+    2. The primary driving forces for drift according to Wegener were tidal forces and polar-fleeing forces.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Both 1 and 2</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>52. Which of the following geomorphic landforms is/are created explicitly by the erosional action of glacier systems?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Stalactites and Stalagmites</li>
+        <li onclick="check(this, 'B')">B. Sinkholes and Lapies</li>
+        <li onclick="check(this, 'C')">C. Yardangs and Zeugens</li>
+        <li onclick="check(this, 'D')">D. Cirques, Arêtes, and Horns</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>53. Consider the atmospheric layout layers. The temperature inversion phenomenon, where temperature begins to rise with increasing altitude, is consistently observed across:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Stratosphere</li>
+        <li onclick="check(this, 'B')">B. Troposphere</li>
+        <li onclick="check(this, 'C')">C. Mesosphere</li>
+        <li onclick="check(this, 'D')">D. Exosphere layers completely</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>54. Match the following localized wind currents with their primary regional operational zones across the world map:</p>
+    <table style="width:100%; border:1px solid #ccc; margin-bottom:10px;">
+        <tr><td>**Wind Type**</td><td>**Region**</td></tr>
+        <tr><td>a. Chinook</td><td>1. Adriatic Coast</td></tr>
+        <tr><td>b. Mistral</td><td>2. Rocky Mountains USA</td></tr>
+        <tr><td>c. Bora</td><td>3. Central France / Alps</td></tr>
+    </table>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. a-1, b-2, c-3</li>
+        <li onclick="check(this, 'B')">B. a-2, b-1, c-3</li>
+        <li onclick="check(this, 'C')">C. a-2, b-3, c-1</li>
+        <li onclick="check(this, 'D')">D. a-3, b-2, c-1</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>55. Which of the following parameters explains why the high-pressure subtropical zones are geographically characterized by arid desert conditions?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Constant convergence of moist air systems</li>
+        <li onclick="check(this, 'B')">B. Sinking air masses that compress and warm, preventing cloud formation</li>
+        <li onclick="check(this, 'C')">C. Extreme cyclonic disturbances that strip away top soil layout</li>
+        <li onclick="check(this, 'D')">D. Low incoming solar insulation parameters</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>56. Consider the geological layout of the Himalayas. The structural boundary line separating the Lesser Himalayas from the Great Himalayan range is known as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Main Central Thrust (MCT)</li>
+        <li onclick="check(this, 'B')">B. Main Boundary Thrust (MBT)</li>
+        <li onclick="check(this, 'C')">C. Himalayan Frontal Fault (HFF)</li>
+        <li onclick="check(this, 'D')">D. Indus-Tsangpo Suture Zone</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>57. Which of the following soil categories in India exhibits a highly distinct self-plowing characteristic due to deep cracking traits upon drying?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Alluvial Soil</li>
+        <li onclick="check(this, 'B')">B. Laterite Soil</li>
+        <li onclick="check(this, 'C')">C. Red and Yellow Soil</li>
+        <li onclick="check(this, 'D')">D. Black Cotton Soil (Regur)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>58. Consider the following statements regarding the unique monsoon dynamics over the Indian subcontinent:<br>
+    1. The burst of the southwest monsoon is structurally linked to the shift of the Inter-Tropical Convergence Zone (ITCZ) northward.<br>
+    2. The Tamil Nadu coast remains relatively dry during the southwest monsoon season due to its rain-shadow location.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Both 1 and 2</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>59. Arrange the following major multi-purpose river valley assets of India from North to South based on their geographical coordinates:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bhakra Nangal — Damodar Valley — Nagarjuna Sagar</li>
+        <li onclick="check(this, 'B')">B. Damodar Valley — Bhakra Nangal — Nagarjuna Sagar</li>
+        <li onclick="check(this, 'C')">C. Bhakra Nangal — Nagarjuna Sagar — Damodar Valley</li>
+        <li onclick="check(this, 'D')">D. Nagarjuna Sagar — Damodar Valley — Bhakra Nangal</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>60. Which type of natural vegetation forest ecosystem dominates the largest total geographic area across the Indian landmass parameters?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tropical Evergreen Rain Forests</li>
+        <li onclick="check(this, 'B')">B. Tropical Moist and Dry Deciduous Forests</li>
+        <li onclick="check(this, 'C')">C. Mangrove Tidal Forests</li>
+        <li onclick="check(this, 'D')">D. Montane Sub-tropical Pine Forests</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>61. Which structural category of economic unemployment occurs due to long-term mismatch parameters between the skills available and the skills demanded in the labor market?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Frictional Unemployment</li>
+        <li onclick="check(this, 'B')">B. Cyclical Unemployment</li>
+        <li onclick="check(this, 'C')">C. Structural Unemployment</li>
+        <li onclick="check(this, 'D')">D. Disguised Unemployment</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>62. Consider the following statements regarding the implementation of the Goods and Services Tax (GST) framework in India:<br>
+    1. It is a destination-based consumption tax collected at the final point of consumption.<br>
+    2. Petroleum products, alcohol for human consumption, and electricity are entirely outside the core GST tax net currently.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both 1 and 2</li>
+        <li onclick="check(this, 'B')">B. 1 only</li>
+        <li onclick="check(this, 'C')">C. 2 only</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>63. The structural measure known as 'Gini Coefficient' operates with mathematical value parameters ranging explicitly between:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $-1\text{ to }+1$</li>
+        <li onclick="check(this, 'B')">B. $1\text{ to }100$</li>
+        <li onclick="check(this, 'C')">C. $0\text{ to }10$</li>
+        <li onclick="check(this, 'D')">D. $0\text{ to }1$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>64. In the balance of payments statement layout of a country, which of the following standard entries is/are classified under the Capital Account framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Export and Import of services</li>
+        <li onclick="check(this, 'B')">B. Foreign Direct Investment (FDI) and External Commercial Borrowings (ECB)</li>
+        <li onclick="check(this, 'C')">C. Unilateral inward private remittances</li>
+        <li onclick="check(this, 'D')">D. Investment income payouts on assets</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>65. Under the operational guidelines of the Reserve Bank of India, what structural purpose does the 'Statutory Liquidity Ratio' (SLR) serve?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. It forces banks to keep a fixed cash deposit reserve absolute inside RBI vaults</li>
+        <li onclick="check(this, 'B')">B. It dictates the interest rate at which banks can borrow overnight capital from RBI</li>
+        <li onclick="check(this, 'C')">C. It requires commercial banks to maintain a fixed percentage of their net demand and time liabilities in safe liquid assets like Government securities</li>
+        <li onclick="check(this, 'D')">D. It regulates the direct volume of short-term agricultural loans to rural areas</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>66. Consider the following statement structures regarding the dynamic concept of 'Fiscal Deficit' in public finance budget equations:<br>
+    1. It represents the total excess of a government's total expenditure over its non-borrowed structural receipts.<br>
+    2. A high fiscal deficit inevitably leads to an expansion of the total sovereign debt burden accumulation.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both 1 and 2</li>
+        <li onclick="check(this, 'B')">B. 1 only</li>
+        <li onclick="check(this, 'C')">C. 2 only</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>67. Which international economic organization systematically publishes the annual 'Global Economic Prospects' report framework tracking global output velocity?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. International Monetary Fund (IMF)</li>
+        <li onclick="check(this, 'B')">B. World Economic Forum (WEF)</li>
+        <li onclick="check(this, 'C')">C. World Trade Organization (WTO)</li>
+        <li onclick="check(this, 'D')">D. World Bank Group</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>68. An inflationary trend triggered explicitly by an escalation in the prices of critical inputs like wages or raw material elements is classified as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Demand-Pull Inflation</li>
+        <li onclick="check(this, 'B')">B. Cost-Push Inflation</li>
+        <li onclick="check(this, 'C')">C. Structural Core Deflation</li>
+        <li onclick="check(this, 'D')">D. Built-in Hypervelocity Inflation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>69. Consider the historical targets. The legendary 'FRBM Act' (Fiscal Responsibility and Budget Management) enacted in 2003 aimed to achieve:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Complete elimination of all direct taxation modes</li>
+        <li onclick="check(this, 'B')">B. Institutionalization of unified bank merger layouts</li>
+        <li onclick="check(this, 'C')">C. Institutional financial discipline by scaling down fiscal and revenue deficits to sustainable limits</li>
+        <li onclick="check(this, 'D')">D. Absolute privatization of public sector infrastructure assets</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>70. Which indicator mechanism is used as the headline benchmark parameter by the RBI to formulate and calibrate its core monetary policy inflation targets?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Consumer Price Index (CPI) Combined</li>
+        <li onclick="check(this, 'B')">B. Wholesale Price Index (WPI) Core</li>
+        <li onclick="check(this, 'C')">C. Index of Industrial Production (IIP)</li>
+        <li onclick="check(this, 'D')">D. GDP Deflator matrix</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>71. A block of wood floats in a liquid layer with exactly half of its volume submerged beneath the surface. If the entire system accelerates upwards with uniform acceleration $a$, what happens to the submerged volume ratio of the block?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. It becomes completely submerged under the liquid surface</li>
+        <li onclick="check(this, 'B')">B. It pops out further, reducing the submerged part</li>
+        <li onclick="check(this, 'C')">C. The block sinks instantly to the absolute bottom</li>
+        <li onclick="check(this, 'D')">D. It remains precisely unchanged at half the volume submerged</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>72. Consider the physical traits of sound waves. Why do sound waves propagate at a higher velocity across a damp humid air layer compared to completely dry air conditions?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Humid air has a significantly higher average density profile</li>
+        <li onclick="check(this, 'B')">B. The presence of water vapor lowers the density of air, thereby escalating sound velocity</li>
+        <li onclick="check(this, 'C')">C. Humid air absorbs sound energy, amplifying the pitch</li>
+        <li onclick="check(this, 'D')">D. Pressure values increase exponentially in humid pockets</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>73. Which of the following lens configurations is explicitly used by ophthalmologists to correct the vision defect known as Astigmatism?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Simple Concave Lens</li>
+        <li onclick="check(this, 'B')">B. Bifocal Lens array</li>
+        <li onclick="check(this, 'C')">C. Cylindrical Lens</li>
+        <li onclick="check(this, 'D')">D. Plano-Convex Lens format</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>74. Consider the following structural statements regarding the phenomenon of radioactivity:<br>
+    1. Alpha particles are composed of helium nuclei carrying a $+2e$ charge index.<br>
+    2. Beta decay occurs without any alteration in the atomic mass number of the parent nucleus.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both 1 and 2</li>
+        <li onclick="check(this, 'B')">B. 1 only</li>
+        <li onclick="check(this, 'C')">C. 2 only</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>75. Why is a standard fuse wire systematically manufactured out of an alloy composition that has a high resistance index combined with a low melting point?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. To allow indefinite current flow during short-circuits</li>
+        <li onclick="check(this, 'B')">B. To prevent voltage fluctuations from reaching sub-stations</li>
+        <li onclick="check(this, 'C')">C. To melt and break the circuit safely when current loads cross threshold safety limits</li>
+        <li onclick="check(this, 'D')">D. To store electric charges during grid breakdown events</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>76. Which of the following structural pairs represents classic example entries of chemical Isomers possessing identical molecular formulas but distinct structural arrangements?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Methane and Ethane</li>
+        <li onclick="check(this, 'B')">B. n-Butane and Isobutane</li>
+        <li onclick="check(this, 'C')">C. Ethene and Ethyne</li>
+        <li onclick="check(this, 'D')">D. Benzene and Toluene</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>77. Consider the following statement parameters regarding the dynamic behavior of weak acids:<br>
+    1. A solution with a pH value of 3 is exactly twice as acidic as a solution possessing a pH value of 6.<br>
+    2. Litmus paper turns a deep red color when exposed to safe alkaline baking soda solutions.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Both 1 and 2</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>78. The industrial process configuration utilized for the manufacturing of Ammonia on a massive scale by combining nitrogen and hydrogen gas is known as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Haber-Bosch Process</li>
+        <li onclick="check(this, 'B')">B. Contact Process</li>
+        <li onclick="check(this, 'C')">C. Ostwald Process</li>
+        <li onclick="check(this, 'D')">D. Solvay Process structural loop</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>79. Which of the following gas entries is primarily responsible for the structural corrosion of historical marble monuments, a phenomenon known as 'Marble Cancer'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chlorofluorocarbons</li>
+        <li onclick="check(this, 'B')">B. Methane emissions</li>
+        <li onclick="check(this, 'C')">C. Sulfur Dioxide ($\text{SO}_2$) reacting to form acid rain</li>
+        <li onclick="check(this, 'D')">D. Pure Nitrogen gas condensation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>80. The primary chemical ore compound from which aluminum metal is extracted commercially on a global scale is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hematite</li>
+        <li onclick="check(this, 'B')">B. Bauxite</li>
+        <li onclick="check(this, 'C')">C. Galena</li>
+        <li onclick="check(this, 'D')">D. Cinnabar ore</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>81. Consider the following biological statements regarding human blood circulatory mechanics:<br>
+    1. Pulmonary arteries are unique because they carry deoxygenated blood streams away from the heart to the lungs.<br>
+    2. Human red blood cells lack structural cell nuclei at mature operational stages to maximize space for hemoglobin payload.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both 1 and 2</li>
+        <li onclick="check(this, 'B')">B. 1 only</li>
+        <li onclick="check(this, 'C')">C. 2 only</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>82. The genetic disorder deficiency disease known as Hemophilia is classified fundamentally under which pathological category?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Autosomal Dominant Trait</li>
+        <li onclick="check(this, 'B')">B. Bacterial infectious mutation</li>
+        <li onclick="check(this, 'C')">C. Nutritional mineral deficiency anomaly</li>
+        <li onclick="check(this, 'D')">D. X-linked Recessive Genetic Disorder</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>83. Which specific functional component inside plant cell systems gives them structural rigidity, allowing them to withstand osmotic pressure variations?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Plasma membrane lipoid layers</li>
+        <li onclick="check(this, 'B')">B. Cell wall composed predominantly of cellulose</li>
+        <li onclick="check(this, 'C')">C. Centrosome array filaments</li>
+        <li onclick="check(this, 'D')">D. Cytoplasmic fluid matrix</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>84. Consider the following statement pairs of human vitamin entries and their classical deficiency diseases:<br>
+    1. Vitamin C : Scurvy<br>
+    2. Vitamin D : Rickets<br>
+    3. Vitamin B1 : Pellagra<br>
+    Which of the pairs given above is/are correctly matched?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 3 only</li>
+        <li onclick="check(this, 'C')">C. 1 and 2 only</li>
+        <li onclick="check(this, 'D')">D. 1, 2 and 3</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>85. The biological process layout where complex double-stranded DNA codes are copied into single-stranded RNA sequences by RNA Polymerase is termed as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Transcription</li>
+        <li onclick="check(this, 'B')">B. Translation</li>
+        <li onclick="check(this, 'C')">C. Replication loop</li>
+        <li onclick="check(this, 'D')">D. Mutation sequencing</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>86. Which of the following human brain components acts as the chief integration center for regulating involuntary autonomic functions like respiration, heartbeat, and blood pressure?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Cerebrum frontal cortex</li>
+        <li onclick="check(this, 'B')">B. Cerebellum balance loops</li>
+        <li onclick="check(this, 'C')">C. Hypothalamus thermal center</li>
+        <li onclick="check(this, 'D')">D. Medulla Oblongata</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>87. Consider the following statement profiles regarding plant hormone actions:<br>
+    1. Gibberellins are primarily responsible for inducing seed dormancy and cell senescence pathways.<br>
+    2. Auxins promote apical dominance traits by suppressing lateral bud development.<br>
+    Which of the statements given above is/are correct?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1 only</li>
+        <li onclick="check(this, 'B')">B. 2 only</li>
+        <li onclick="check(this, 'C')">C. Both 1 and 2</li>
+        <li onclick="check(this, 'D')">D. Neither 1 nor 2</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>88. The symbiotic association observed inside Lichen ecosystems involves a structural mutualistic relationship between which organisms?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. An Alga and a Fungus</li>
+        <li onclick="check(this, 'B')">B. A Fungus and a bryophyte root</li>
+        <li onclick="check(this, 'C')">C. A Virus and a terrestrial bacterial colony</li>
+        <li onclick="check(this, 'D')">D. Protozoa and gymnosperm tissues</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>89. Which enzyme present inside human gastric juice secretions breaks down complex protein chains into simpler peptone sequences inside acidic configurations?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Amylase</li>
+        <li onclick="check(this, 'B')">B. Lipase</li>
+        <li onclick="check(this, 'C')">C. Pepsin</li>
+        <li onclick="check(this, 'D')">D. Trypsin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>90. In the five-kingdom classification scheme proposed by Robert Whittaker, single-celled eukaryotic organisms are grouped into which kingdom?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Monera</li>
+        <li onclick="check(this, 'B')">B. Protista</li>
+        <li onclick="check(this, 'C')">C. Fungi</li>
+        <li onclick="check(this, 'D')">D. Plantae</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>91. A train running at a constant speed of 90 km/h crosses a static platform measuring 250 meters in exactly 22 seconds. What is the length of the train?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 200 meters</li>
+        <li onclick="check(this, 'B')">B. 250 meters</li>
+        <li onclick="check(this, 'C')">C. 300 meters</li>
+        <li onclick="check(this, 'D')">D. 350 meters</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>92. If the price of an essential commodity escalates by 25 percent, by what percentage must a household reduce its consumption to keep its total expenditure unchanged?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 20 percent</li>
+        <li onclick="check(this, 'B')">B. 25 percent</li>
+        <li onclick="check(this, 'C')">C. 15 percent</li>
+        <li onclick="check(this, 'D')">D. 33.33 percent</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>93. A sum of money invested under compound interest tracks doubles itself in exactly 4 years. In how many years will it amount to 8 times its initial principal sum under the identical interest rate baseline?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 8 years</li>
+        <li onclick="check(this, 'B')">B. 10 years</li>
+        <li onclick="check(this, 'C')">C. 16 years</li>
+        <li onclick="check(this, 'D')">D. 12 years</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>94. Pointing to a photograph, a gentleman remarked, "I have no brother or sister, but this man's father is my father's son." Whose photograph was it?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. His own photograph</li>
+        <li onclick="check(this, 'B')">B. His son's photograph</li>
+        <li onclick="check(this, 'C')">C. His father's photograph</li>
+        <li onclick="check(this, 'D')">D. His nephew's photograph</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>95. In a certain code language, if the word 'EALBM' is written instead of 'PATER', how will the word 'SMART' be coded under the identical logic transformation parameters?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. WQEVX</li>
+        <li onclick="check(this, 'B')">B. OIXNV</li>
+        <li onclick="check(this, 'C')">C. Exact structural coding maps depend on positional values using custom logic</li>
+        <li onclick="check(this, 'D')">D. ZMDNV</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>96. Arrange the following fractions in ascending chronological values: 3/5, 7/9, 5/7, 2/3. Identify the correct sequence pattern:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 3/5 < 2/3 < 5/7 < 7/9</li>
+        <li onclick="check(this, 'B')">B. 2/3 < 3/5 < 5/7 < 7/9</li>
+        <li onclick="check(this, 'C')">C. 3/5 < 5/7 < 2/3 < 7/9</li>
+        <li onclick="check(this, 'D')">D. 7/9 < 5/7 < 2/3 < 3/5</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>97. A clock is set perfectly right at 5:00 AM. It systematically loses 16 minutes in 24 hours. What will be the true time when the clock indicates 10:00 PM on the subsequent day?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 10:45 PM</li>
+        <li onclick="check(this, 'B')">B. 11:00 PM</li>
+        <li onclick="check(this, 'C')">C. 9:15 PM</li>
+        <li onclick="check(this, 'D')">D. 10:30 PM</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>98. Find the missing term in the sequence: 4, 9, 25, 49, 121, (?,), 289, 361.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 144</li>
+        <li onclick="check(this, 'B')">B. 196</li>
+        <li onclick="check(this, 'C')">C. 169</li>
+        <li onclick="check(this, 'D')">D. 225</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>99. A container holds 40 liters of pure milk. Exactly 4 liters are extracted and replaced with water. This operational loop is performed two more times. How much pure milk remains?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 32.40 liters</li>
+        <li onclick="check(this, 'B')">B. 30.12 liters</li>
+        <li onclick="check(this, 'C')">C. 28.00 liters</li>
+        <li onclick="check(this, 'D')">D. 29.16 liters</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>100. If 6 parallel lines are intersected by another set of 5 parallel lines on a flat geometric surface, what is the maximum total number of distinct parallelograms formed?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 150</li>
+        <li onclick="check(this, 'B')">B. 30</li>
+        <li onclick="check(this, 'C')">C. 60</li>
+        <li onclick="check(this, 'D')">D. 120</li>
+    </ul>
+</div>
+
+        
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

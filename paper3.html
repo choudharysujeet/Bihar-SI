@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 3 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+      
+        <div class="question" data-answer="B">
+    <p>1. Which of the following constitutional provisions was borrowed by the Indian Constitution from the French Constitution?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Directive Principles of State Policy</li>
+        <li onclick="check(this, 'B')">B. Ideals of Liberty, Equality, and Fraternity</li>
+        <li onclick="check(this, 'C')">C. Fundamental Duties</li>
+        <li onclick="check(this, 'D')">D. Procedure established by Law</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>2. What is the SI unit of magnetic flux?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tesla</li>
+        <li onclick="check(this, 'B')">B. Henry</li>
+        <li onclick="check(this, 'C')">C. Weber</li>
+        <li onclick="check(this, 'D')">D. Faraday</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>3. Who among the following founded the 'Atmiya Sabha' in 1815 to propagate monotheistic ideals?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Raja Ram Mohan Roy</li>
+        <li onclick="check(this, 'B')">B. Debendranath Tagore</li>
+        <li onclick="check(this, 'C')">C. Ishwar Chandra Vidyasagar</li>
+        <li onclick="check(this, 'D')">D. Dayanand Saraswati</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>4. Which of the following instruments is used to measure structural ground deformation and the slope of a volcano?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Seismograph</li>
+        <li onclick="check(this, 'B')">B. Barometer</li>
+        <li onclick="check(this, 'C')">C. Altimeter</li>
+        <li onclick="check(this, 'D')">D. Tiltmeter</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>5. The condition 'Myopia' or nearsightedness can be systematically corrected by using a lens of which type?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Convex lens</li>
+        <li onclick="check(this, 'B')">B. Concave lens</li>
+        <li onclick="check(this, 'C')">C. Cylindrical lens</li>
+        <li onclick="check(this, 'D')">D. Bifocal lens</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>6. Under which article of the Indian Constitution is the 'Annual Financial Statement' (Union Budget) presented to the Parliament?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 112</li>
+        <li onclick="check(this, 'B')">B. Article 110</li>
+        <li onclick="check(this, 'C')">C. Article 265</li>
+        <li onclick="check(this, 'D')">D. Article 360</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>7. Which cell structure acts as the primary site for structural lipid synthesis and detoxification of drugs inside eukaryotic cells?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Rough Endoplasmic Reticulum</li>
+        <li onclick="check(this, 'B')">B. Golgi Apparatus</li>
+        <li onclick="check(this, 'C')">C. Smooth Endoplasmic Reticulum</li>
+        <li onclick="check(this, 'D')">D. Nucleolus</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>8. The fundamental economic phenomenon where high inflation coexists with stagnant economic growth and high unemployment is called:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hyperinflation</li>
+        <li onclick="check(this, 'B')">B. Stagflation</li>
+        <li onclick="check(this, 'C')">C. Deflation</li>
+        <li onclick="check(this, 'D')">D. Reflation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>9. The famous 'Dhuandhar Falls' is located on which river in Madhya Pradesh?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tapi</li>
+        <li onclick="check(this, 'B')">B. Mahanadi</li>
+        <li onclick="check(this, 'C')">C. Betwa</li>
+        <li onclick="check(this, 'D')">D. Narmada</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>10. During whose viceroyalty was the dynamic vernacular press act repealed in the year 1882?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lord Ripon</li>
+        <li onclick="check(this, 'B')">B. Lord Lytton</li>
+        <li onclick="check(this, 'C')">C. Lord Dufferin</li>
+        <li onclick="check(this, 'D')">D. Lord Curzon</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>11. What is the primary chemical component of structural pearls harvested from oysters?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Calcium Sulfate</li>
+        <li onclick="check(this, 'B')">B. Calcium Carbonate</li>
+        <li onclick="check(this, 'C')">C. Magnesium Oxide</li>
+        <li onclick="check(this, 'D')">D. Sodium Chloride</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>12. Which schedule of the Indian Constitution deals with the structural allocation of seats in the Rajya Sabha to the States and Union Territories?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Second Schedule</li>
+        <li onclick="check(this, 'B')">B. Third Schedule</li>
+        <li onclick="check(this, 'C')">C. Fourth Schedule</li>
+        <li onclick="check(this, 'D')">D. Fifth Schedule</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>13. Who was the biological pioneer to discover the structural process of vaccination while working on the smallpox vaccine?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Edward Jenner</li>
+        <li onclick="check(this, 'B')">B. Louis Pasteur</li>
+        <li onclick="check(this, 'C')">C. Alexander Fleming</li>
+        <li onclick="check(this, 'D')">D. Robert Koch</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>14. The historic 'Ashtadhyayi', a masterwork on ancient Sanskrit grammar structure, was composed by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Patanjali</li>
+        <li onclick="check(this, 'B')">B. Kalidasa</li>
+        <li onclick="check(this, 'C')">C. Varahamihira</li>
+        <li onclick="check(this, 'D')">D. Panini</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>15. Which planet in our solar system possesses the shortest structural orbital period around the Sun?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Venus</li>
+        <li onclick="check(this, 'B')">B. Mercury</li>
+        <li onclick="check(this, 'C')">C. Mars</li>
+        <li onclick="check(this, 'D')">D. Jupiter</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>16. What physical concept states that the pressure of a fluid decreases simultaneously as the speed of the fluid increases?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pascal's Law</li>
+        <li onclick="check(this, 'B')">B. Archimedes' Principle</li>
+        <li onclick="check(this, 'C')">C. Bernoulli's Principle</li>
+        <li onclick="check(this, 'D')">D. Torricelli's Law</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>17. Under the provisions of which article can the President of India establish an Inter-State Council to handle structural coordination?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 263</li>
+        <li onclick="check(this, 'B')">B. Article 280</li>
+        <li onclick="check(this, 'C')">C. Article 300</li>
+        <li onclick="check(this, 'D')">D. Article 249</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>18. Defective production or absence of which chemical pigment is responsible for the genetic condition known as Albinism?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hemoglobin</li>
+        <li onclick="check(this, 'B')">B. Chlorophyll</li>
+        <li onclick="check(this, 'C')">C. Carotene</li>
+        <li onclick="check(this, 'D')">D. Melanin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>19. The dynamic 'Permanent Settlement' revenue administrative structure was introduced in Bengal by Lord Cornwallis in which year?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1773</li>
+        <li onclick="check(this, 'B')">B. 1793</li>
+        <li onclick="check(this, 'C')">C. 1813</li>
+        <li onclick="check(this, 'D')">D. 1833</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>20. Which prominent imaginary line passes almost halfway through the geographical territorial layout of India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Equator</li>
+        <li onclick="check(this, 'B')">B. Tropic of Capricorn</li>
+        <li onclick="check(this, 'C')">C. Tropic of Cancer</li>
+        <li onclick="check(this, 'D')">D. Prime Meridian</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>21. The systematic process of filtering a muddy fluid mixture through a porous membrane to separate solid particles is termed:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Filtration</li>
+        <li onclick="check(this, 'B')">B. Evaporation</li>
+        <li onclick="check(this, 'C')">C. Decantation</li>
+        <li onclick="check(this, 'D')">D. Centrifugation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>22. In the context of economic metrics, 'Repo Rate' structurally signifies the interest rate at which:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Commercial banks lend money to general consumers</li>
+        <li onclick="check(this, 'B')">B. RBI borrows overnight liquidity from commercial banks</li>
+        <li onclick="check(this, 'C')">C. Public deposits are secured inside state treasuries</li>
+        <li onclick="check(this, 'D')">D. RBI lends money to commercial banks against government securities</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>23. Who among the following ancient scholars served as the legendary royal court physician to King Kanishka?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Susruta</li>
+        <li onclick="check(this, 'B')">B. Charvaka</li>
+        <li onclick="check(this, 'C')">C. Charaka</li>
+        <li onclick="check(this, 'D')">D. Dhanvantari</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>24. The fundamental structural method of heat transfer that does not require any material medium to travel is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Radiation</li>
+        <li onclick="check(this, 'B')">B. Conduction</li>
+        <li onclick="check(this, 'C')">C. Convection</li>
+        <li onclick="check(this, 'D')">D. Advection</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>25. Under the provisions of Article 21A, free and compulsory education must be structurally provided to children of which age group?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 5 to 12 years</li>
+        <li onclick="check(this, 'B')">B. 6 to 14 years</li>
+        <li onclick="check(this, 'C')">C. 3 to 18 years</li>
+        <li onclick="check(this, 'D')">D. 6 to 12 years</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>26. What structural biological fluid component transports dissolved oxygen inside mammalian vascular systems?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Blood Plasma</li>
+        <li onclick="check(this, 'B')">B. White Blood Cells</li>
+        <li onclick="check(this, 'C')">C. Blood Platelets</li>
+        <li onclick="check(this, 'D')">D. Red Blood Cells</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>27. Which geographical fault line separates the structural landmass of India from the island nation of Sri Lanka?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Palk Strait</li>
+        <li onclick="check(this, 'B')">B. Duncan Passage</li>
+        <li onclick="check(this, 'C')">C. Ten Degree Channel</li>
+        <li onclick="check(this, 'D')">D. Nine Degree Channel</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>28. The famous chemical reaction used to convert vegetable oil into solid vanaspati ghee is structurally known as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Oxidation</li>
+        <li onclick="check(this, 'B')">B. Saponification</li>
+        <li onclick="check(this, 'C')">C. Hydrogenation</li>
+        <li onclick="check(this, 'D')">D. Esterification</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>29. Who was the formal founder of the radical 'Swaraj Party' established within the national movement framework in January 1923?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mahatma Gandhi and Jawaharlal Nehru</li>
+        <li onclick="check(this, 'B')">B. Chittaranjan Das and Motilal Nehru</li>
+        <li onclick="check(this, 'C')">C. Subhas Chandra Bose and Lala Lajpat Rai</li>
+        <li onclick="check(this, 'D')">D. Bal Gangadhar Tilak and Bipin Chandra Pal</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>30. The foundational concept of 'Procedures established by Law' found in the Indian Constitution was adapted from which nation's legal framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. United States</li>
+        <li onclick="check(this, 'B')">B. United Kingdom</li>
+        <li onclick="check(this, 'C')">C. Japan</li>
+        <li onclick="check(this, 'D')">D. Germany</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>31. Which of the following atmospheric parameters is measured using a specialized psychrometer?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Relative Humidity</li>
+        <li onclick="check(this, 'B')">B. Atmospheric Pressure</li>
+        <li onclick="check(this, 'C')">C. Wind Velocity</li>
+        <li onclick="check(this, 'D')">D. Solar Radiation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>32. What structural type of economic system features combined resource management properties of both private enterprise and state planning?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Capitalist Economy</li>
+        <li onclick="check(this, 'B')">B. Socialist Economy</li>
+        <li onclick="check(this, 'C')">C. Traditional Barter System</li>
+        <li onclick="check(this, 'D')">D. Mixed Economy</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>33. The legendary battle of Haldighati in 1576 was fought between Rana Pratap of Mewar and the Mughal army led by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bairam Khan</li>
+        <li onclick="check(this, 'B')">B. Raja Man Singh</li>
+        <li onclick="check(this, 'C')">C. Abul Fazl</li>
+        <li onclick="check(this, 'D')">D. Prince Salim</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>34. Which part of the human eye contains the maximum concentration of photoreceptor cells, serving as the area of sharpest structural vision?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Cornea</li>
+        <li onclick="check(this, 'B')">B. Optic Disc</li>
+        <li onclick="check(this, 'C')">C. Fovea Centralis (Macula)</li>
+        <li onclick="check(this, 'D')">D. Iris</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>35. The foundational legal principle of 'Judicial Review' incorporated into the Indian Constitution was modeled after the constitution of:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. United States</li>
+        <li onclick="check(this, 'B')">B. USSR</li>
+        <li onclick="check(this, 'C')">C. Australia</li>
+        <li onclick="check(this, 'D')">D. Canada</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>36. What chemical gas is liberated when an active metal reacts structurally with a dilute acid solution?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Oxygen</li>
+        <li onclick="check(this, 'B')">B. Hydrogen</li>
+        <li onclick="check(this, 'C')">C. Carbon Dioxide</li>
+        <li onclick="check(this, 'D')">D. Nitrogen</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>37. The highest peak of the peninsular Indian plateau structure is known as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dodabetta</li>
+        <li onclick="check(this, 'B')">B. Mahendragiri</li>
+        <li onclick="check(this, 'C')">C. Guru Shikhar</li>
+        <li onclick="check(this, 'D')">D. Anamudi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>38. Under which constitutional article can the Governor of an Indian state promulgate ordinances during the recess of the state legislature?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 123</li>
+        <li onclick="check(this, 'B')">B. Article 356</li>
+        <li onclick="check(this, 'C')">C. Article 213</li>
+        <li onclick="check(this, 'D')">D. Article 167</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>39. Which biological tissue forms the structural protective outer covering layout across all vegetative plant organs?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Epidermis</li>
+        <li onclick="check(this, 'B')">B. Xylem</li>
+        <li onclick="check(this, 'C')">C. Phloem</li>
+        <li onclick="check(this, 'D')">D. Cambium</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>40. The iconic 'Allhabad Pillar Inscription' (Prayag Prashasti) composed by Harisena details the military structural achievements of:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Chandragupta Maurya</li>
+        <li onclick="check(this, 'B')">B. Samudragupta</li>
+        <li onclick="check(this, 'C')">C. Ashoka</li>
+        <li onclick="check(this, 'D')">D. Harshavardhana</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>41. What physical metric measures the actual quantity of mass contained inside a unit volume of a given structural substance?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Weight</li>
+        <li onclick="check(this, 'B')">B. Viscosity</li>
+        <li onclick="check(this, 'C')">C. Density</li>
+        <li onclick="check(this, 'D')">D. Porosity</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>42. The regulatory mechanism of the 'Lorenz Curve' is visually utilized to show the distribution of which economic variable?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Employment levels vs production</li>
+        <li onclick="check(this, 'B')">B. Inflation adjustments</li>
+        <li onclick="check(this, 'C')">C. Foreign exchange reserve trends</li>
+        <li onclick="check(this, 'D')">D. Income or wealth inequality</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>43. Which fundamental constitutional provision cannot be structurally altered even through a valid constitutional amendment under the basic structure doctrine?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Directive Principles of State Policy</li>
+        <li onclick="check(this, 'B')">B. Judicial Review and Republican form of Government</li>
+        <li onclick="check(this, 'C')">C. Fundamental Duties</li>
+        <li onclick="check(this, 'D')">D. Provisions regarding official language</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>44. What type of dynamic biological organism lacks a structural nuclear membrane and membrane-bound internal organelles?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Prokaryote</li>
+        <li onclick="check(this, 'B')">B. Eukaryote</li>
+        <li onclick="check(this, 'C')">C. Protozoan</li>
+        <li onclick="check(this, 'D')">D. Metazoan</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>45. The iconic regional lake 'Loktak Lake', famous for its floating structural mass components (phumdis), is situated in which state?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mizoram</li>
+        <li onclick="check(this, 'B')">B. Assam</li>
+        <li onclick="check(this, 'C')">C. Manipur</li>
+        <li onclick="check(this, 'D')">D. Meghalaya</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>46. Which chemical substance is the chief active ingredient inside natural vinegar solution?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Acetic Acid</li>
+        <li onclick="check(this, 'B')">B. Citric Acid</li>
+        <li onclick="check(this, 'C')">C. Maleic Acid</li>
+        <li onclick="check(this, 'D')">D. Oxalic Acid</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>47. Who among the following historical figures organized the famous tribal 'Santhal Rebellion' of 1855 against British oppression?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Birsa Munda</li>
+        <li onclick="check(this, 'B')">B. Alluri Sitarama Raju</li>
+        <li onclick="check(this, 'C')">C. Jatra Bhagat</li>
+        <li onclick="check(this, 'D')">D. Sidhu and Kanhu Murmu</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>48. The structural device used to manually change the level of electrical resistance inside a circuit tracking uniform currents is called a:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Voltmeter</li>
+        <li onclick="check(this, 'B')">B. Rheostat</li>
+        <li onclick="check(this, 'C')">C. Ammeter</li>
+        <li onclick="check(this, 'D')">D. Galvanometer</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>49. Under which constitutional schedule are the structural lists of federal legislative subjects (Union, State, and Concurrent) detailed?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Seventh Schedule</li>
+        <li onclick="check(this, 'B')">B. Eighth Schedule</li>
+        <li onclick="check(this, 'C')">C. Ninth Schedule</li>
+        <li onclick="check(this, 'D')">D. Sixth Schedule</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>50. What type of physical lens is systematically used to rectify the complex structural vision defect termed Astigmatism?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Concave lens</li>
+        <li onclick="check(this, 'B')">B. Convex lens</li>
+        <li onclick="check(this, 'C')">C. Cylindrical lens</li>
+        <li onclick="check(this, 'D')">D. Bifocal lens</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>51. Which specialized physiological structural cell variety produces the biological fluid component insulin inside human bodies?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Alpha cells of pancreatic islets</li>
+        <li onclick="check(this, 'B')">B. Beta cells of pancreatic islets</li>
+        <li onclick="check(this, 'C')">C. Hepatocytes</li>
+        <li onclick="check(this, 'D')">D. Nephrons</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>52. The ancient historical dynamic center of 'Taxila' was structurally located between which two major rivers?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jhelum and Chenab</li>
+        <li onclick="check(this, 'B')">B. Ravi and Beas</li>
+        <li onclick="check(this, 'C')">C. Ganga and Yamuna</li>
+        <li onclick="check(this, 'D')">D. Indus and Jhelum</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>53. Which global ocean basin features a distinct structural oceanic ridge system known as the 'Mid-Atlantic Ridge'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Atlantic Ocean</li>
+        <li onclick="check(this, 'B')">B. Pacific Ocean</li>
+        <li onclick="check(this, 'C')">C. Indian Ocean</li>
+        <li onclick="check(this, 'D')">D. Arctic Ocean</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>54. What chemical element is widely used inside structural vulcanization processes to strengthen natural raw rubber polymer masses?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Phosphorus</li>
+        <li onclick="check(this, 'B')">B. Carbon Carbon</li>
+        <li onclick="check(this, 'C')">C. Sulfur</li>
+        <li onclick="check(this, 'D')">D. Nitrogen</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>55. Under the legal guidelines of the Indian Constitution, an emergency declared under Article 352 is structurally classified as a:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. State Emergency (President's Rule)</li>
+        <li onclick="check(this, 'B')">B. National Emergency</li>
+        <li onclick="check(this, 'C')">C. Financial Emergency</li>
+        <li onclick="check(this, 'D')">D. Administrative Breakdown</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>56. What type of physical wave requires a material medium to propagate, moving via structural compression and rarefaction zones?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Longitudinal mechanical wave</li>
+        <li onclick="check(this, 'B')">B. Transverse wave</li>
+        <li onclick="check(this, 'C')">C. Electromagnetic wave</li>
+        <li onclick="check(this, 'D')">D. Radio wave</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>57. In the context of economic indexes, the metric tracking variations in the aggregate price levels of a basket of consumer commodities is the:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Wholesale Price Index (WPI)</li>
+        <li onclick="check(this, 'B')">B. GDP Deflator</li>
+        <li onclick="check(this, 'C')">C. Index of Industrial Production (IIP)</li>
+        <li onclick="check(this, 'D')">D. Consumer Price Index (CPI)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>58. The first partition of Bengal was executed by Lord Curzon in which historical year?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1901</li>
+        <li onclick="check(this, 'B')">B. 1903</li>
+        <li onclick="check(this, 'C')">C. 1905</li>
+        <li onclick="check(this, 'D')">D. 1911</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>59. Which physical structural component of mammalian blood provides the biological defense mechanism against systemic pathogens by producing antibodies?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Lymphocytes</li>
+        <li onclick="check(this, 'B')">B. Erythrocytes</li>
+        <li onclick="check(this, 'C')">C. Thrombocytes</li>
+        <li onclick="check(this, 'D')">D. Monocytes</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>60. The structural legislative power to create or abolish a Legislative Council inside an Indian state rests exclusively with:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The Governor of the State</li>
+        <li onclick="check(this, 'B')">B. The Parliament of India (on recommendation of the State Assembly)</li>
+        <li onclick="check(this, 'C')">C. The President of India</li>
+        <li onclick="check(this, 'D')">D. The Union Cabinet</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>61. What chemical compound is widely utilized as the fundamental active compound inside common matchstick heads?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sodium Carbonate</li>
+        <li onclick="check(this, 'B')">B. Potassium Iodide</li>
+        <li onclick="check(this, 'C')">C. Potassium Chlorate (with Antimony Trisulfide)</li>
+        <li onclick="check(this, 'D')">D. Calcium Phosphate</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>62. Which geographical river basin contains the structural physical formation known as the 'Chotanagpur Plateau' region?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Damodar River basin</li>
+        <li onclick="check(this, 'B')">B. Krishna River basin</li>
+        <li onclick="check(this, 'C')">C. Godavari River basin</li>
+        <li onclick="check(this, 'D')">D. Cauvery River basin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>63. The landmark ancient document 'Indica', providing a descriptive analysis of Mauryan administrative structure, was authored by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kautilya</li>
+        <li onclick="check(this, 'B')">B. Fa-Hien</li>
+        <li onclick="check(this, 'C')">C. Hiuen Tsang</li>
+        <li onclick="check(this, 'D')">D. Megasthenes</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>64. What physical principle explains why a glass prism splits white light into a rainbow sequence?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Total internal reflection</li>
+        <li onclick="check(this, 'B')">B. Differential refraction of different wavelengths</li>
+        <li onclick="check(this, 'C')">C. Rectilinear propagation</li>
+        <li onclick="check(this, 'D')">D. Polarized light scattering</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>65. Under the framework of the Indian Constitution, the functional procedure for amending the constitutional provisions under Article 368 was borrowed from:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ireland</li>
+        <li onclick="check(this, 'B')">B. Canada</li>
+        <li onclick="check(this, 'C')">C. South Africa</li>
+        <li onclick="check(this, 'D')">D. Australia</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>66. Which structural plant tissue is fundamentally responsible for transporting synthesized organic nutrients from leaves down to vegetative organs?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Phloem</li>
+        <li onclick="check(this, 'B')">B. Xylem vessels</li>
+        <li onclick="check(this, 'C')">C. Parenchyma</li>
+        <li onclick="check(this, 'D')">D. Sclerenchyma</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>67. The dynamic international environmental treaty focusing on reducing global greenhouse gas emissions to combat climate change is the:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Montreal Protocol</li>
+        <li onclick="check(this, 'B')">B. Basel Convention</li>
+        <li onclick="check(this, 'C')">C. CITES</li>
+        <li onclick="check(this, 'D')">D. Kyoto Protocol / Paris Agreement</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>68. Who was the formal pioneer behind the launching of the regional 'Ramosi Peasant Force' against British rule in Maharashtra in 1879?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jyotirao Phule</li>
+        <li onclick="check(this, 'B')">B. Vasudev Balwant Phadke</li>
+        <li onclick="check(this, 'C')">C. Bal Gangadhar Tilak</li>
+        <li onclick="check(this, 'D')">D. Gopal Krishna Gokhale</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>69. What physical structural device is used to measure the specific altitude or elevation level of aircraft flights above sea level?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Altimeter</li>
+        <li onclick="check(this, 'B')">B. Anemometer</li>
+        <li onclick="check(this, 'C')">C. Hydrometer</li>
+        <li onclick="check(this, 'D')">D. Chronometer</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>70. Which specific fundamental rights article inside the Indian Constitution cannot be suspended even during a validly declared National Emergency?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 14 and 19</li>
+        <li onclick="check(this, 'B')">B. Article 19 and 21</li>
+        <li onclick="check(this, 'C')">C. Article 20 and 21</li>
+        <li onclick="check(this, 'D')">D. Article 22 and 25</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>71. The chemical process of heating raw sulfide ore structures heavily in the presence of excess air to convert them into oxides is termed:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Calcination</li>
+        <li onclick="check(this, 'B')">B. Roasting</li>
+        <li onclick="check(this, 'C')">C. Smelting</li>
+        <li onclick="check(this, 'D')">D. Reduction</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>72. Which iconic geographical valley structural system separates the Zanskar range from the high Himalayan range layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kangra Valley</li>
+        <li onclick="check(this, 'B')">B. Kulu Valley</li>
+        <li onclick="check(this, 'C')">C. Doon Valley</li>
+        <li onclick="check(this, 'D')">D. Indus Valley / Kashmir Valley zones</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>73. The historic 'Asoka' rock edict that presents a detailed narrative of his internal conversion following the Kalinga War is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Major Rock Edict XIII</li>
+        <li onclick="check(this, 'B')">B. Major Rock Edict X</li>
+        <li onclick="check(this, 'C')">C. Pillar Edict VII</li>
+        <li onclick="check(this, 'D')">D. Minor Rock Edict I</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>74. What type of physical structural reflection happens when parallel incident rays strike a rough or irregular surface matrix?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Specular reflection</li>
+        <li onclick="check(this, 'B')">B. Regular reflection</li>
+        <li onclick="check(this, 'C')">C. Diffuse reflection</li>
+        <li onclick="check(this, 'D')">D. Total reflection</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>75. Under the administrative rules of the Indian Parliament, the concept of 'Zero Hour' structurally denotes the timeline when:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The official daily agenda is formally laid down</li>
+        <li onclick="check(this, 'B')">B. Members can raise matters of urgent public importance without prior notice</li>
+        <li onclick="check(this, 'C')">C. Voting on budgetary demands takes place</li>
+        <li onclick="check(this, 'D')">D. The house is adjourned for recess</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>76. Which structural biological cell variety found inside bone structures is responsible for systematic bone matrix reabsorption and breakdown?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Osteoblasts</li>
+        <li onclick="check(this, 'B')">B. Osteocytes</li>
+        <li onclick="check(this, 'C')">C. Chondrocytes</li>
+        <li onclick="check(this, 'D')">D. Osteoclasts</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>77. In economic systems, a condition where the prices of commodities continuously fall over time along with contracting credit volume is called:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Deflation</li>
+        <li onclick="check(this, 'B')">B. Inflation</li>
+        <li onclick="check(this, 'C')">C. Reflation</li>
+        <li onclick="check(this, 'D')">D. Disinflation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>78. The historic 'Ghadar Movement' published its revolutionary weekly nationalist journal primarily in which script or language first?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gurmukhi</li>
+        <li onclick="check(this, 'B')">B. English</li>
+        <li onclick="check(this, 'C')">C. Urdu</li>
+        <li onclick="check(this, 'D')">D. Hindi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>79. What physical parameter tracks the exact rate of structural work executed or energy converted over a specific time limit?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Force</li>
+        <li onclick="check(this, 'B')">B. Power</li>
+        <li onclick="check(this, 'C')">C. Momentum</li>
+        <li onclick="check(this, 'D')">D. Torque</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>80. Which article inside the Indian Constitution guarantees structural equality of opportunity to citizens in matters of public employment?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 16</li>
+        <li onclick="check(this, 'B')">B. Article 14</li>
+        <li onclick="check(this, 'C')">C. Article 15</li>
+        <li onclick="check(this, 'D')">D. Article 17</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>81. What chemical indicator turns distinctively bright pink when mixed into a structural base solution?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Methyl Orange</li>
+        <li onclick="check(this, 'B')">B. Litmus paper paper</li>
+        <li onclick="check(this, 'C')">C. Turmeric paste extract</li>
+        <li onclick="check(this, 'D')">D. Phenolphthalein</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>82. The historic pass 'Lipulekh Pass', which serving as an active route for the Mansarovar pilgrimage, is located in which state?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Himachal Pradesh</li>
+        <li onclick="check(this, 'B')">B. Uttarakhand</li>
+        <li onclick="check(this, 'C')">C. Sikkim</li>
+        <li onclick="check(this, 'D')">D. Arunachal Pradesh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>83. Who among the following Delhi Sultans formally introduced the structural agrarian market control and pricing regulatory mechanism?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Alauddin Khalji</li>
+        <li onclick="check(this, 'B')">B. Iltutmish</li>
+        <li onclick="check(this, 'C')">C. Muhammad bin Tughluq</li>
+        <li onclick="check(this, 'D')">D. Firoz Shah Tughlaq</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>84. What physical phenomenon explains why a thin film of oil floating on water displays brilliant iridescent color bands under sunlight?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Diffraction</li>
+        <li onclick="check(this, 'B')">B. Scattering</li>
+        <li onclick="check(this, 'C')">C. Interference</li>
+        <li onclick="check(this, 'D')">D. Polarization</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>85. Which of the following constitutional functional structures is checked as the ultimate guardian of the Fundamental Rights of Indian citizens?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The Parliament</li>
+        <li onclick="check(this, 'B')">B. The President of India</li>
+        <li onclick="check(this, 'C')">C. The Prime Minister Office</li>
+        <li onclick="check(this, 'D')">D. The Supreme Court and High Courts</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>86. What functional biological enzyme inside human gastric juice converts soluble milk casein proteins into insoluble curd forms?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pepsin</li>
+        <li onclick="check(this, 'B')">B. Rennin</li>
+        <li onclick="check(this, 'C')">C. Amylase</li>
+        <li onclick="check(this, 'D')">D. Trypsin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>87. The regulatory conceptual metric called 'Phillips Curve' models a historical inverse trade-off connection between:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Inflation and Unemployment</li>
+        <li onclick="check(this, 'B')">B. Income growth and taxation taxation</li>
+        <li onclick="check(this, 'C')">C. Deficit spending and global trades</li>
+        <li onclick="check(this, 'D')">D. Savings levels and domestic investment rates</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>88. The iconic national movement event, the 'Chauri Chaura incident' in February 1922, directly forced Mahatma Gandhi to suspend which struggle?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Civil Disobedience Movement</li>
+        <li onclick="check(this, 'B')">B. Quit India Movement</li>
+        <li onclick="check(this, 'C')">C. Non-Cooperation Movement</li>
+        <li onclick="check(this, 'D')">D. Champaran Satyagraha</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>89. What physical unit measures the precise level of electrical power usage across general residential properties?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Joule per second</li>
+        <li onclick="check(this, 'B')">B. Ampere hour</li>
+        <li onclick="check(this, 'C')">C. Volt ampere</li>
+        <li onclick="check(this, 'D')">D. Kilowatt-hour (kWh)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>90. Under which article of the Indian Constitution can the Union Government provide specific discretionary financial grants-in-aid to needy states?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 275</li>
+        <li onclick="check(this, 'B')">B. Article 282</li>
+        <li onclick="check(this, 'C')">C. Article 265</li>
+        <li onclick="check(this, 'D')">D. Article 300</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>91. What chemical element exhibits the highest structural melting point specification among all known pure elemental metals?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Platinum</li>
+        <li onclick="check(this, 'B')">B. Osmium</li>
+        <li onclick="check(this, 'C')">C. Tungsten</li>
+        <li onclick="check(this, 'D')">D. Titanium</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>92. Which geographical physical channel splits the island layout of Great Andaman away from the Nicobar archipelago?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Nine Degree Channel</li>
+        <li onclick="check(this, 'B')">B. Ten Degree Channel</li>
+        <li onclick="check(this, 'C')">C. Duncan Passage</li>
+        <li onclick="check(this, 'D')">D. Palk Strait</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>93. The historical monument 'Buland Darwaza' at Fatehpur Sikri was constructed by Akbar to commemorate his military conquest of:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gujarat</li>
+        <li onclick="check(this, 'B')">B. Bengal</li>
+        <li onclick="check(this, 'C')">C. Mewar</li>
+        <li onclick="check(this, 'D')">D. Malwa</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>94. What physical law states that the total mass of reactants matches the total mass of generated components inside closed chemical actions?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Law of Definite Proportions</li>
+        <li onclick="check(this, 'B')">B. Law of Multiple Proportions</li>
+        <li onclick="check(this, 'C')">C. Avogadro's Law</li>
+        <li onclick="check(this, 'D')">D. Law of Conservation of Mass</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>95. Under the parameters of the Indian Constitution, the executive authority to determine whether a legislative bill is a valid 'Money Bill' rests with:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The President of India</li>
+        <li onclick="check(this, 'B')">B. The Speaker of the Lok Sabha</li>
+        <li onclick="check(this, 'C')">C. The Chairman of the Rajya Sabha</li>
+        <li onclick="check(this, 'D')">D. The Union Finance Minister</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>96. What specialized physiological organ structural segment extracts metabolic urea waste components directly out of human blood?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Spleen</li>
+        <li onclick="check(this, 'B')">B. Urinary Bladder</li>
+        <li onclick="check(this, 'C')">C. Glomerulus (inside Nephrons)</li>
+        <li onclick="check(this, 'D')">D. Hepatic vein</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>97. In macroeconomics, the functional monetary resource parameter termed 'M3' broad money is computed structurally as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. M1 + Time deposits with commercial banks</li>
+        <li onclick="check(this, 'B')">B. M1 + Post office savings bank accounts</li>
+        <li onclick="check(this, 'C')">C. Currency with public + bank reserves</li>
+        <li onclick="check(this, 'D')">D. Total assets of national development banks</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>98. The famous revolutionary trial historically known as the 'Kakori Train Conspiracy Case' took place in which year?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1923</li>
+        <li onclick="check(this, 'B')">B. 1925</li>
+        <li onclick="check(this, 'C')">C. 1929</li>
+        <li onclick="check(this, 'D')">D. 1931</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>99. What physical structural parameters are measured inside a solid conductor to define its baseline Resistivity level?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Voltage drop per unit current</li>
+        <li onclick="check(this, 'B')">B. Absolute thermal capacity limits</li>
+        <li onclick="check(this, 'C')">C. Resistance of a conductor of unit length and unit cross-sectional area</li>
+        <li onclick="check(this, 'D')">D. Induced magnetic moment flux</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>100. Which foundational constitutional article states that it is the fundamental executive duty of the Union to protect every State against external aggression?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 355</li>
+        <li onclick="check(this, 'B')">B. Article 352</li>
+        <li onclick="check(this, 'C')">C. Article 356</li>
+        <li onclick="check(this, 'D')">D. Article 360</li>
+    </ul>
+</div>
+       
+
+        
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

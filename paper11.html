@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 11 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+       
+       <div class="question" data-answer="B">
+    <p>1. Which country officially assumed the permanent chair of the Colombo Security Conclave (CSC) Secretariat in 2024 following the signing of its structural charter?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sri Lanka</li>
+        <li onclick="check(this, 'B')">B. India</li>
+        <li onclick="check(this, 'C')">C. Maldives</li>
+        <li onclick="check(this, 'D')">D. Mauritius</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>2. The dynamic deep-tech startup infrastructure engine 'SpARK' initiative, launched recently by the Indian government, primary focuses on accelerating innovations in:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Space Technology and Defense Ecosystems</li>
+        <li onclick="check(this, 'B')">B. Agritech and Soil Rejuvenation Networks</li>
+        <li onclick="check(this, 'C')">C. Bio-manufacturing and Genetic Therapy Layouts</li>
+        <li onclick="check(this, 'D')">D. Semi-conductor Packaging and Foundry Units</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>3. Who was honored with the prestigious 58th Jnanpith Award for their monumental contribution to literature?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Damodar Mauzo</li>
+        <li onclick="check(this, 'B')">B. Nilmani Phookan</li>
+        <li onclick="check(this, 'C')">C. Amitav Ghosh</li>
+        <li onclick="check(this, 'D')">D. Gulzar and Jagadguru Rambhadracharya</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>4. Which state government in India recently launched the 'Mahtari Vandan Yojana' to deliver structured financial monthly assistance to married women?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Madhya Pradesh</li>
+        <li onclick="check(this, 'B')">B. Odisha</li>
+        <li onclick="check(this, 'C')">C. Chhattisgarh</li>
+        <li onclick="check(this, 'D')">D. Jharkhand</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>5. India's first indigenous Prototype Fast Breeder Reactor (PFBR), which recently initiated its core loading operations, is located at which structural facility?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Narora, Uttar Pradesh</li>
+        <li onclick="check(this, 'B')">B. Kalpakkam, Tamil Nadu</li>
+        <li onclick="check(this, 'C')">C. Kakrapar, Gujarat</li>
+        <li onclick="check(this, 'D')">D. Kaiga, Karnataka</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>6. What is the structural name of the advanced multi-target tracking radar engine deployed under India's newly tested 'Agni-V' missile framework with MIRV technology?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Divyastra</li>
+        <li onclick="check(this, 'B')">B. Agni-Shield</li>
+        <li onclick="check(this, 'C')">C. Rudram-II</li>
+        <li onclick="check(this, 'D')">D. Astra-Net</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>7. Which global country officially joined the North Atlantic Treaty Organization (NATO) as its 32nd alliance member state in early 2024?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Finland</li>
+        <li onclick="check(this, 'B')">B. Ukraine</li>
+        <li onclick="check(this, 'C')">C. Sweden</li>
+        <li onclick="check(this, 'D')">D. Austria</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>8. The United Nations dynamic climate resilience framework recently declared 2024 to 2033 as the International Decade of Sciences for:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Global Desalination Progress</li>
+        <li onclick="check(this, 'B')">B. Atmospheric Carbon Neutrality</li>
+        <li onclick="check(this, 'C')">C. Artificial Intelligence Governance</li>
+        <li onclick="check(this, 'D')">D. Sustainable Development</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>9. According to the absolute data estimates of the 'World Air Quality Report', which Indian capital urban cluster was designated as the most polluted capital globally?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A">A. New Delhi</li>
+        <li onclick="check(this, 'B')">B. Begusarai</li>
+        <li onclick="check(this, 'C')">C. Patna</li>
+        <li onclick="check(this, 'D')">D. Ghaziabad</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>10. India's dynamic space research engine ISRO successfully performed the 'Pushpak' landing experiment. What structural type of vehicle layout is Pushpak?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Low Earth Orbit spy satellite</li>
+        <li onclick="check(this, 'B')">B. Reusable Launch Vehicle (RLV)</li>
+        <li onclick="check(this, 'C')">C. Cryogenic upper-stage booster</li>
+        <li onclick="check(this, 'D')">D. Deep space deep-sea communication capsule</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>11. Who was appointed as the new Chairman of the 16th Finance Commission framework of India by the central executive branch?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. N.K. Singh</li>
+        <li onclick="check(this, 'B')">B. Y.V. Reddy</li>
+        <li onclick="check(this, 'C')">C. Dr. Arvind Panagariya</li>
+        <li onclick="check(this, 'D')">D. Dr. Bibek Debroy</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>12. The Indian Navy formally commissioned its new premium structural base infrastructure layout 'INS Jatayu' on which specific island territory group?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Minicoy Island, Lakshadweep</li>
+        <li onclick="check(this, 'B')">B. Car Nicobar, Andaman Islands</li>
+        <li onclick="check(this, 'C')">C. Diu Island Complex</li>
+        <li onclick="check(this, 'D')">D. Kadmat Island setup</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>13. Which major international state successfully operationalized the 'Sura' generative AI video foundation engine model to create complex cinematic narrative layouts?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Google DeepMind</li>
+        <li onclick="check(this, 'B')">B. Anthropic Corp</li>
+        <li onclick="check(this, 'C')">C. Meta AI Engine</li>
+        <li onclick="check(this, 'D')">D. OpenAI Corporation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>14. India signed a historic Trade and Economic Partnership Agreement (TEPA) worth billions with EFTA. Which nation is NOT an active member of EFTA?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Switzerland</li>
+        <li onclick="check(this, 'B')">B. United Kingdom</li>
+        <li onclick="check(this, 'C')">C. Iceland</li>
+        <li onclick="check(this, 'D')">D. Liechtenstein</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>15. What specific geographic site in Bihar was recently approved to receive a massive comprehensive structural transformation as a world-class archaeological corridor?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Barabar Caves Complex</li>
+        <li onclick="check(this, 'B')">B. Vikramshila University Ruins</li>
+        <li onclick="check(this, 'C')">C. Cyclopean Wall of Rajgir</li>
+        <li onclick="check(this, 'D')">D. Sher Shah Suri Tomb Precinct</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>16. Which Indian security organization launched 'Operation Border-Cleanse' to completely disrupt structural illicit cross-border smuggling networks?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Border Security Force (BSF)</li>
+        <li onclick="check(this, 'B')">B. Indian Coast Guard</li>
+        <li onclick="check(this, 'C')">C. Directorate of Revenue Intelligence</li>
+        <li onclick="check(this, 'D')">D. Assam Rifles</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>17. Who has been officially chosen to receive the prestigious 2024 Abel Prize for mathematics for breakthrough research in structural probability theory?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dennis Sullivan</li>
+        <li onclick="check(this, 'B')">B. Luis Caffarelli</li>
+        <li onclick="check(this, 'C')">C. Avi Wigderson</li>
+        <li onclick="check(this, 'D')">D. Michel Talagrand</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>18. India's first dynamic 'National Dolphin Research Centre' (NDRC) was formally structuralized and inaugurated in which city?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Varanasi</li>
+        <li onclick="check(this, 'B')">B. Patna</li>
+        <li onclick="check(this, 'C')">C. Guwahati</li>
+        <li onclick="check(this, 'D')">D. Bhagalpur</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>19. What is the structural operational range capability of the newly tested Agni-5 missile layout incorporating dynamic MIRV technology configurations?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 2,500 to 3,000 km</li>
+        <li onclick="check(this, 'B')">B. 3,500 to 4,000 km</li>
+        <li onclick="check(this, 'C')">C. 5,000 to 5,500 km</li>
+        <li onclick="check(this, 'D')">D. 7,000 to 8,000 km</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>20. Which dynamic global corporation partnered with India's Tata Electronics to establish the country's first major commercial semiconductor fabrication facility in Dholera, Gujarat?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. PSMC (Powerchip Semiconductor Manufacturing Corp)</li>
+        <li onclick="check(this, 'B')">B. TSMC (Taiwan Semiconductor Manufacturing Co)</li>
+        <li onclick="check(this, 'C')">C. Intel Foundry Services</li>
+        <li onclick="check(this, 'D')">D. Samsung Electronics</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>21. The Union Ministry recently granted a specialized GI tag to the dynamic handloom textile layout known as 'Rupa Tarakasi'. Which region produces it?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Varanasi, Uttar Pradesh</li>
+        <li onclick="check(this, 'B')">B. Murshidabad, West Bengal</li>
+        <li onclick="check(this, 'C')">C. Pochampally, Telangana</li>
+        <li onclick="check(this, 'D')">D. Cuttack, Odisha</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>22. What is the unique thematic focus of the extensive multinational military naval exercise engine 'MILAN' coordinated along the eastern seaboard?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Submarine Warfare Exclusively</li>
+        <li onclick="check(this, 'B')">B. Camaraderie, Cohesion, and Collaboration across oceans</li>
+        <li onclick="check(this, 'C')">C. Anti-Piracy and UAV Neutralization</li>
+        <li onclick="check(this, 'D')">D. Deep-sea Mining Security Frameworks</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>23. Who was selected as the new Chief Election Commissioner (CEC) of India to manage upcoming democratic structural polling layouts?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Rajiv Kumar</li>
+        <li onclick="check(this, 'B')">B. Gyanesh Kumar</li>
+        <li onclick="check(this, 'C')">C. Sukhbir Singh Sandhu</li>
+        <li onclick="check(this, 'D')">D. Arun Goel</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>24. The massive 'Sudarshan Setu' cable-stayed bridge network, recently dedicated to the nation, links Okha mainland with which island layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Diu Island</li>
+        <li onclick="check(this, 'B')">B. Majuli Island</li>
+        <li onclick="check(this, 'C')">C. Beyt Dwarka Island</li>
+        <li onclick="check(this, 'D')">D. Elephanta Complex</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>25. According to Bihar's recent state infrastructure layout plans, the destination 'Simaria Dham' is undergoing comprehensive structural development pattern along the banks of which river?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kosi River</li>
+        <li onclick="check(this, 'B')">B. Ganga River</li>
+        <li onclick="check(this, 'C')">C. Gandak River</li>
+        <li onclick="check(this, 'D')">D. Sone River</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>26. Which structural Indian portal framework was deployed by the government to handle registration processes under the Citizenship Amendment Act (CAA)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. DigitalIndia.gov.in</li>
+        <li onclick="check(this, 'B')">B. CAA-Vahan Portal</li>
+        <li onclick="check(this, 'C')">C. Pravasi-Registration Engine</li>
+        <li onclick="check(this, 'D')">D. IndianCitizenshipOnline.nic.in</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>27. What structural name was given to India's dynamic medical mission network targeting elimination of Sickle Cell Anemia across tribal zones by 2047?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. National Sickle Cell Anemia Elimination Mission</li>
+        <li onclick="check(this, 'B')">B. Mission Hemoglobin-Plus</li>
+        <li onclick="check(this, 'C')">C. Project Rakta-Sanjeevani</li>
+        <li onclick="check(this, 'D')">D. Ayushman Anemia Engine</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>28. The premium architectural landscape layout 'Bharat Mandapam' hosted which historic high-level global convergence summit setup?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. SCO Summit 2024</li>
+        <li onclick="check(this, 'B')">B. COP-29 Climate Forum</li>
+        <li onclick="check(this, 'C')">C. G20 Leaders' Summit</li>
+        <li onclick="check(this, 'D')">D. ASEAN India Trade Meet</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>29. Who is the current dynamic executive head serving as the Managing Director (MD) of the International Monetary Fund (IMF)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gita Gopinath</li>
+        <li onclick="check(this, 'B')">B. Kristalina Georgieva</li>
+        <li onclick="check(this, 'C')">C. Ajay Banga</li>
+        <li onclick="check(this, 'D')">D. Christine Lagarde</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>30. The extensive dynamic 'Kosi-Mechi Interlinking Project' across Bihar is designed to provide structural irrigation and flood management relief to which region?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Seemanchal Plain Units</li>
+        <li onclick="check(this, 'B')">B. Magadh Alluvial Belt</li>
+        <li onclick="check(this, 'C')">C. Anga Territory Layouts</li>
+        <li onclick="check(this, 'D')">D. Mithila West Plains</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>31. Which advanced operational engine layout was engineered by ISRO to provide atmospheric oxygen breathing propulsion mechanisms for space exploration systems?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. CE-20 Cryogenic Stage</li>
+        <li onclick="check(this, 'B')">B. Vikas Liquid Engine Layout</li>
+        <li onclick="check(this, 'C')">C. GSLV-MK3 Core</li>
+        <li onclick="check(this, 'D')">D. Scramjet Engine Demonstrator</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>32. The global legal body ICJ recently issued orders regarding geopolitical actions in Gaza. Where is the absolute headquarters of the International Court of Justice located?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Geneva, Switzerland</li>
+        <li onclick="check(this, 'B')">B. The Hague, Netherlands</li>
+        <li onclick="check(this, 'C')">C. New York, USA</li>
+        <li onclick="check(this, 'D')">D. Vienna, Austria</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>33. Which sovereign state framework became the first country in the world to make abortion a guaranteed constitutional right inside its legal charter in 2024?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. France</li>
+        <li onclick="check(this, 'B')">B. Germany</li>
+        <li onclick="check(this, 'C')">C. Canada</li>
+        <li onclick="check(this, 'D')">D. New Zealand</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>34. What specific rank did India secure within the global analytical index framework of the 'International Intellectual Property (IP) Index'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 38th</li>
+        <li onclick="check(this, 'B')">B. 40th</li>
+        <li onclick="check(this, 'C')">C. 42nd</li>
+        <li onclick="check(this, 'D')">D. 45th</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>35. The newly conceptualized multi-modal 'Buxar Thermal Power Project' layout in Bihar is being engineered under the corporate management engine of:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. NTPC Limited</li>
+        <li onclick="check(this, 'B')">B. SJVN (Satluj Jal Vidyut Nigam)</li>
+        <li onclick="check(this, 'C')">C. NHPC Limited</li>
+        <li onclick="check(this, 'D')">D. Tata Power Corporation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>36. What structural technical specification distinguishes the digital currency asset 'e-Rupee' introduced by the Reserve Bank of India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. It requires an active internet network connection for physical peer tracking</li>
+        <li onclick="check(this, 'B')">B. It operates as a decentralized cryptographic token structure</li>
+        <li onclick="check(this, 'C')">C. It acts as an interest-bearing financial bond instrument</li>
+        <li onclick="check(this, 'D')">D. It serves as digital legal tender backed directly by the sovereign central bank using blockchain</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>37. Which state government initialized the first implementation structure of the 'Uniform Civil Code' (UCC) Bill inside its state legislative house in 2024?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Uttarakhand</li>
+        <li onclick="check(this, 'B')">B. Goa</li>
+        <li onclick="check(this, 'C')">C. Assam</li>
+        <li onclick="check(this, 'D')">D. Gujarat</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>38. The landmark archaeological discovery site 'Vangchhia' which revealed structural ancient megaliths and heritage complexes is located in which state?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Manipur</li>
+        <li onclick="check(this, 'B')">B. Nagaland</li>
+        <li onclick="check(this, 'C')">C. Mizoram</li>
+        <li onclick="check(this, 'D')">D. Arunachal Pradesh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>39. Who among the following dynamic global personalities was conferred with India's highest civilian honor, the 'Bharat Ratna' posthumously in 2024?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pranab Mukherjee</li>
+        <li onclick="check(this, 'B')">B. Karpoori Thakur</li>
+        <li onclick="check(this, 'C')">C. Kalyan Singh</li>
+        <li onclick="check(this, 'D')">D. Bhupen Hazarika</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>40. The specialized economic evaluation report labeled 'State of Logistics India' tracks performance parameters across states. Which category does Bihar occupy?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Achievers Group</li>
+        <li onclick="check(this, 'B')">B. Fast Movers Complex</li>
+        <li onclick="check(this, 'C')">C. High-Density Corridors</li>
+        <li onclick="check(this, 'D')">D. Aspirers Category</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>41. Which dynamic international solar network framework welcomed its 100th full member state with the ratification of the ISA layout instrument?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Malta</li>
+        <li onclick="check(this, 'B')">B. Panama</li>
+        <li onclick="check(this, 'C')">C. Chile</li>
+        <li onclick="check(this, 'D')">D. Hungary</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>42. The structural advanced global communications network asset named 'MethaneSAT' was deployed into space orbits primarily to map and track:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Deep ocean floor tectonic shifts</li>
+        <li onclick="check(this, 'B')">B. Agricultural crop canopy health variables</li>
+        <li onclick="check(this, 'C')">C. Global oil and gas facility methane gas leakages</li>
+        <li onclick="check(this, 'D')">D. Polar ice cap melting speeds</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>43. Which iconic country won the dynamic international cricket challenge trophy 'ICC Under-19 Men's Cricket World Cup'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. India</li>
+        <li onclick="check(this, 'B')">B. Australia</li>
+        <li onclick="check(this, 'C')">C. South Africa</li>
+        <li onclick="check(this, 'D')">D. Pakistan</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>44. What is the structural operational goal of India's newly announced 'PM-Surya Ghar: Muft Bijli Yojana' clean energy scheme framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Establishing solar microgrids across every rural panchayat layout</li>
+        <li onclick="check(this, 'B')">B. Providing solar water pumps to small farmers</li>
+        <li onclick="check(this, 'C')">C. Deploying solar wind hybrid setups near border zones</li>
+        <li onclick="check(this, 'D')">D. Assisting 1 crore households in setting up rooftop solar installations</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>45. Bihar's new industrial promotional engine framework focuses massively on expanding production layouts for which specific sector?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Textile, Leather, and Biofuels</li>
+        <li onclick="check(this, 'B')">B. Heavy Machinery Foundry Units</li>
+        <li onclick="check(this, 'C')">C. Electronic Component SMT lines</li>
+        <li onclick="check(this, 'D')">D. Automotive Chassis Assembly</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>46. The structural financial policy evaluation index known as 'Financial Inclusion Index' (FI-Index) is calculated and updated by which body?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. NITI Aayog</li>
+        <li onclick="check(this, 'B')">B. Ministry of Finance</li>
+        <li onclick="check(this, 'C')">C. Reserve Bank of India (RBI)</li>
+        <li onclick="check(this, 'D')">D. National Development Council</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>47. Who became the first female officer to be appointed to the prestigious operational post of Director General of the medical services engine of the Armed Forces?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Deepika Misra</li>
+        <li onclick="check(this, 'B')">B. Vice Admiral Arti Sarin</li>
+        <li onclick="check(this, 'C')">C. Geeta Rana</li>
+        <li onclick="check(this, 'D')">D. Shaliza Dhami</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>48. The global structural conservation project designated as the 'Big Cat Alliance' (IBCA) was formally spearheaded by which nation to protect seven major big cat species?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kenya</li>
+        <li onclick="check(this, 'B')">B. South Africa</li>
+        <li onclick="check(this, 'C')">C. Brazil</li>
+        <li onclick="check(this, 'D')">D. India</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>49. What structural name is assigned to India's first complete indigenous multi-role combat helicopter framework designed for high-altitude operations?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Prachand</li>
+        <li onclick="check(this, 'B')">B. Rudra</li>
+        <li onclick="check(this, 'C')">C. LCH-Tejas</li>
+        <li onclick="check(this, 'D')">D. Cheetah-XL</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>50. The dynamic regional development program labeled 'Vibrant Villages Programme' prioritizes infrastructure expansion across which structural zone of India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Left-Wing Extremism affected districts</li>
+        <li onclick="check(this, 'B')">B. Coastal fishing communities</li>
+        <li onclick="check(this, 'C')">C. Northern border villages with sparse population layout</li>
+        <li onclick="check(this, 'D')">D. Drought-prone internal desert zones</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>51. Which international space enterprise successfully executed the historic 'Intuitive Machines IM-1' mission, landing the first commercial vehicle on the lunar south pole?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. SpaceX</li>
+        <li onclick="check(this, 'B')">B. NASA contracted Intuitive Machines</li>
+        <li onclick="check(this, 'C')">C. JAXA Space Operations</li>
+        <li onclick="check(this, 'D')">D. Blue Origin Engineering</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>52. Under the Union government's structural 'PM-MITRA' industrial scheme framework, massive integrated production hubs are being established for which industry?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Pharmaceutical APIs</li>
+        <li onclick="check(this, 'B')">B. Electric Vehicle Powertrains</li>
+        <li onclick="check(this, 'C')">C. Defense Unmanned Systems</li>
+        <li onclick="check(this, 'D')">D. Mega Textiles and Apparel Garments</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>53. Who was appointed as the new master director framework head of the elite internal intelligence enforcement executive engine, the 'Enforcement Directorate' (ED)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Rahul Navin</li>
+        <li onclick="check(this, 'B')">B. Sanjay Kumar Mishra</li>
+        <li onclick="check(this, 'C')">C. Praveen Sood</li>
+        <li onclick="check(this, 'D')">D. Tapan Deka</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>54. Which premium structural global port facility layout 'Chabahar Port' was reinforced via a new 10-year bilateral operational lease contract signed by India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Oman Port Complex</li>
+        <li onclick="check(this, 'B')">B. Gwadar Infrastructure</li>
+        <li onclick="check(this, 'C')">C. Shahid Beheshti Terminal, Iran</li>
+        <li onclick="check(this, 'D')">D. Bandar Abbas Layout</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>55. What specific milestone did Bihar achieve according to the latest national energy framework updates for rural power connectivity modules?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Achieving complete dependency on wind hybrid units</li>
+        <li onclick="check(this, 'B')">B. Near 100% household electrification with dedicated agricultural feeders</li>
+        <li onclick="check(this, 'C')">C. Establishing the largest floating solar grid array in Asia</li>
+        <li onclick="check(this, 'D')">D. Complete elimination of traditional transmission line setups</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>56. The technical regulatory framework designated as 'Digital Personal Data Protection (DPDP) Act' introduces structural obligations for entities classified as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Data Miners</li>
+        <li onclick="check(this, 'B')">B. Information Warehouses</li>
+        <li onclick="check(this, 'C')">C. Digital Intermediaries</li>
+        <li onclick="check(this, 'D')">D. Data Fiduciaries</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>57. Which country hosted the high-level collaborative multination security framework meeting 'Quad Leaders' Summit'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. United States</li>
+        <li onclick="check(this, 'B')">B. Japan</li>
+        <li onclick="check(this, 'C')">C. Australia</li>
+        <li onclick="check(this, 'D')">D. India</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>58. The highly advanced dynamic marine security vessel 'INS Sandhayak', recently inducted into the Indian Navy, is structurally categorized as a:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Nuclear-powered attack submarine</li>
+        <li onclick="check(this, 'B')">B. Stealth guided-missile destroyer</li>
+        <li onclick="check(this, 'C')">C. Large-scale Hydrographic Survey Vessel</li>
+        <li onclick="check(this, 'D')">D. Aircraft Carrier Flagship</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>59. Who was named the recipient of the premium 2024 Erasmus Prize for their monumental literary work on climate narrative architectures and global heritage structures?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Salman Rushdie</li>
+        <li onclick="check(this, 'B')">B. Amitav Ghosh</li>
+        <li onclick="check(this, 'C')">C. Arundhati Roy</li>
+        <li onclick="check(this, 'D')">D. Vikram Seth</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>60. The major environmental wetlands layout site designated as 'Ankasamudra Bird Conservation Reserve' recently achieved international Ramsar classification. Which state houses it?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Karnataka</li>
+        <li onclick="check(this, 'B')">B. Tamil Nadu</li>
+        <li onclick="check(this, 'C')">C. Kerala</li>
+        <li onclick="check(this, 'D')">D. Andhra Pradesh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>61. What is the fundamental target engine of the central government's structural policy scheme named 'PRITHVI VIGYAN' (PRITHVI)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Deep space communication mapping matrix</li>
+        <li onclick="check(this, 'B')">B. Complete digitization of land records across agrarian sectors</li>
+        <li onclick="check(this, 'C')">C. Sub-surface rare earth element mining guidelines</li>
+        <li onclick="check(this, 'D')">D. Comprehensive long-term earth system sciences and climate modeling research</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>62. Which dynamic corporate entity achieved the distinction of building India's first completely automated private sector small satellite assembly line factory in Hyderabad?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Skyroot Aerospace</li>
+        <li onclick="check(this, 'B')">B. Dhruva Space</li>
+        <li onclick="check(this, 'C')">C. Pixxel Space Corp</li>
+        <li onclick="check(this, 'D')">D. Agnikul Cosmos</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>63. The premium world sport tournament engine '2026 ICC Men's T20 World Cup' is structuralized to be jointly organized across which countries?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. India and Sri Lanka</li>
+        <li onclick="check(this, 'B')">B. Australia and New Zealand</li>
+        <li onclick="check(this, 'C')">C. West Indies and USA</li>
+        <li onclick="check(this, 'D')">D. England and Scotland</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>64. Who was elected as the new Prime Minister of the dynamic European nation of Portugal following recent legislative alignments?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Antonio Costa</li>
+        <li onclick="check(this, 'B')">B. Pedro Sanchez</li>
+        <li onclick="check(this, 'C')">C. Luis Montenegro</li>
+        <li onclick="check(this, 'D')">D. Gabriel Attal</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>65. Bihar's dedicated premium cultural craft promotion zone layout 'Mithila Haat' was structurally established to scale market footprints for which specific item?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bhagalpuri Silk Linens</li>
+        <li onclick="check(this, 'B')">B. Madhubani Paintings and Regional Handicrafts</li>
+        <li onclick="check(this, 'C')">C. Sikki Grass woven structures</li>
+        <li onclick="check(this, 'D')">D. Tikuli Art decor modules</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>66. The newly deployed astronomical tracking laboratory engine 'XPoSat' by ISRO is engineered to perform cosmic observations on:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Solar wind structural velocity fluxes</li>
+        <li onclick="check(this, 'B')">B. Lunar subterranean water ice coordinates</li>
+        <li onclick="check(this, 'C')">C. Exoplanetary atmospheric gaseous signatures</li>
+        <li onclick="check(this, 'D')">D. Polarization orientation of intense cosmic X-ray emitters</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>67. Which country officially launched the structuralized multi-border security tracking project named 'Operation Lone Star' to curb illegal cross-border entries?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. United States</li>
+        <li onclick="check(this, 'B')">B. United Kingdom</li>
+        <li onclick="check(this, 'C')">C. Australia</li>
+        <li onclick="check(this, 'D')">D. Greece</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>68. What specific structural focus area defines the newly launched central scheme 'PM-VISHWAKARMA' across artisan socio-economic setups?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Providing advanced computational toolkits to engineering graduates</li>
+        <li onclick="check(this, 'B')">B. Funding heavy manufacturing defense fabrication lines</li>
+        <li onclick="check(this, 'C')">C. End-to-end support, modern training, and soft credit lines for traditional craftspeople</li>
+        <li onclick="check(this, 'D')">D. Financial crop insurance structures for marginal plantation farmers</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>69. Who assumed the structural post of Chief Justice of the newly designed High Court layout configuration of Jharkhand?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Justice Sanjaya Kumar Mishra</li>
+        <li onclick="check(this, 'B')">B. Justice B.R. Sarangi</li>
+        <li onclick="check(this, 'C')">C. Justice Alok Aradhe</li>
+        <li onclick="check(this, 'D')">D. Justice Devendra Kumar Upadhyaya</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>70. The historical heritage complex site 'Gupteshwar Forest', which was recently designated as a major Biodiversity Heritage Site, is located in which state?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Odisha</li>
+        <li onclick="check(this, 'B')">B. Madhya Pradesh</li>
+        <li onclick="check(this, 'C')">C. Maharashtra</li>
+        <li onclick="check(this, 'D')">D. West Bengal</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>71. The technical analytical index layout labeled 'Corruption Perceptions Index' (CPI) is published annually by which independent international organization?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. World Economic Forum</li>
+        <li onclick="check(this, 'B')">B. Amnesty International</li>
+        <li onclick="check(this, 'C')">C. United Nations Office on Drugs and Crime</li>
+        <li onclick="check(this, 'D')">D. Transparency International</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>72. Which Indian state government officially declared the unique dynamic citrus species 'Kaji Nemu' as its formal State Fruit?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tripura</li>
+        <li onclick="check(this, 'B')">B. Assam</li>
+        <li onclick="check(this, 'C')">C. Meghalaya</li>
+        <li onclick="check(this, 'D')">D. Manipur</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>73. What structural milestone was achieved by India's dynamic renewable energy framework regarding total installed green capacity targets by early 2024?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Crossing 180 GW total capacity (including large hydro)</li>
+        <li onclick="check(this, 'B')">B. Reaching absolute zero reliance on thermal grid inputs</li>
+        <li onclick="check(this, 'C')">C. Fully powering every Tier-1 urban metro grid with solar energy</li>
+        <li onclick="check(this, 'D')">D. Scaling offshore wind fields to 50 GW</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>74. Who won the prestigious best actor trophy at the 77th BAFTA Awards for their performance in a structural biopic layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Bradley Cooper</li>
+        <li onclick="check(this, 'B')">B. Cillian Murphy</li>
+        <li onclick="check(this, 'C')">C. Robert Downey Jr.</li>
+        <li onclick="check(this, 'D')">D. Paul Giamatti</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>75. The extensive mega structural layout 'Kosi River Bridge Project' (Bakhtiyarpur-Tajpur linkage) is designed to slash transit times across which zone of Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Eastern Border Plain Units</li>
+        <li onclick="check(this, 'B')">B. Central North to South Bihar Connectivity Corridors</li>
+        <li onclick="check(this, 'C')">C. Chota Nagpur foothills transition layers</li>
+        <li onclick="check(this, 'D')">D. Western Plain Alluvial borders</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>76. What structural technical element describes the advanced planetary exploration vehicle engine 'SLIM' deployed successfully on the moon by Japan?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Heavy robotic mining rover unit</li>
+        <li onclick="check(this, 'B')">B. Nuclear powered thermal orbiter assembly</li>
+        <li onclick="check(this, 'C')">C. Kinetic impactor satellite structure</li>
+        <li onclick="check(this, 'D')">D. Smart Lander for Investigating Moon with high-precision landing tech</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>77. Which state government in India recently launched the extensive youth skilling and structural employment placement portal program 'Yuva Nidhi'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Karnataka</li>
+        <li onclick="check(this, 'B')">B. Telangana</li>
+        <li onclick="check(this, 'C')">C. Andhra Pradesh</li>
+        <li onclick="check(this, 'D')">D. Odisha</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>78. The specialized multilateral naval defense exercise engine framework designated as 'Exercise DESERT KNIGHT' was conducted across air limits by India, France, and:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Saudi Arabia</li>
+        <li onclick="check(this, 'B')">B. Oman</li>
+        <li onclick="check(this, 'C')">C. United Arab Emirates (UAE)</li>
+        <li onclick="check(this, 'D')">D. Egypt</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>79. Who among the following world chess champions broke elite scoring thresholds to secure the top structural position as India's No. 1 Chess player?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gukesh D</li>
+        <li onclick="check(this, 'B')">B. R Praggnanandhaa</li>
+        <li onclick="check(this, 'C')">C. Vidit Gujrathi</li>
+        <li onclick="check(this, 'D')">D. Arjun Erigaisi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>80. Bihar state's premium dynamic environmental forestry engine recently finalized the establishment framework for the state's second Tiger Reserve layout inside which district?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kaimur District</li>
+        <li onclick="check(this, 'B')">B. Rohtas District</li>
+        <li onclick="check(this, 'C')">C. West Champaran</li>
+        <li onclick="check(this, 'D')">D. Gaya District</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>81. The regulatory aviation framework asset 'Akasa Air' became the first Indian airline to execute international operations starting flights to which destination layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dubai, UAE</li>
+        <li onclick="check(this, 'B')">B. Singapore Changi</li>
+        <li onclick="check(this, 'C')">C. Doha, Qatar</li>
+        <li onclick="check(this, 'D')">D. Colombo, Sri Lanka</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>82. What specific structural focus area defines the newly set up 'Central Tribal University' infrastructure layer named after tribal deities Samakka Sarakka?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Andhra Pradesh Coastal Belts</li>
+        <li onclick="check(this, 'B')">B. Mulugu, Telangana</li>
+        <li onclick="check(this, 'C')">C. Bastar, Chhattisgarh</li>
+        <li onclick="check(this, 'D')">D. Rayagada, Odisha</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>83. Which country won the dynamic international soccer tournament engine 'AFC Asian Cup' title after a historic victory?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Jordan</li>
+        <li onclick="check(this, 'B')">B. Japan</li>
+        <li onclick="check(this, 'C')">C. South Korea</li>
+        <li onclick="check(this, 'D')">D. Qatar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>84. What structural data metric is deployed under the newly tested 'E-Sakshyam' mobile software application framework launched by the Union Ministry?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Recording evidence, capturing geo-tagged multimedia details for criminal investigations</li>
+        <li onclick="check(this, 'B')">B. Tracking agricultural fertilizer inventory layouts at village outlets</li>
+        <li onclick="check(this, 'C')">C. Direct benefit cash transfer ledger logs for senior citizens</li>
+        <li onclick="check(this, 'D')">D. Monitoring real-time rolling train speed parameters for railway modules</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>85. The historical mega project layout known as the 'Amrapali Buddha Relic Stupa' and museum infrastructure is nearing operational status inside which specific district of Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Patna</li>
+        <li onclick="check(this, 'B')">B. Gaya</li>
+        <li onclick="check(this, 'C')">C. Vaishali</li>
+        <li onclick="check(this, 'D')">D. Nalanda</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>86. The high-level international global clean technology convergence summit framework 'India Energy Week' was successfully hosted inside which state?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gujarat</li>
+        <li onclick="check(this, 'B')">B. Goa</li>
+        <li onclick="check(this, 'C')">C. Maharashtra</li>
+        <li onclick="check(this, 'D')">D. New Delhi</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>87. Who was named as the new dynamic structural President of the global democratic body 'International Court of Justice' (ICJ) for a three-year term?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Judge Nawaf Salam</li>
+        <li onclick="check(this, 'B')">B. Judge Joan Donoghue</li>
+        <li onclick="check(this, 'C')">C. Judge Dalveer Bhandari</li>
+        <li onclick="check(this, 'D')">D. Judge Albert Hoffmann</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>88. The premium strategic cross-border military training exercise engine framework 'KHAN QUEST' was conducted with extensive multi-nation assets inside which territory?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kazakhstan</li>
+        <li onclick="check(this, 'B')">B. Kyrgyzstan</li>
+        <li onclick="check(this, 'C')">C. Uzbekistan</li>
+        <li onclick="check(this, 'D')">D. Mongolia</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>89. What is the explicit statutory objective behind the central government's newly initiated structural framework scheme labeled 'Vatsalya' under Mission Vatsalya?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Providing specialized nutritional supplement access for pregnant women</li>
+        <li onclick="check(this, 'B')">B. Comprehensive child protection services, institutional care safety nets</li>
+        <li onclick="check(this, 'C')">C. Free secondary school education tracking loops for rural girls</li>
+        <li onclick="check(this, 'D')">D. Developing localized pediatric primary healthcare clinics</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>90. According to the state economic survey reports of Bihar, which specific urban micro-cluster emerged as the top structural contributor to urban GDP inside the state engine?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Muzaffarpur</li>
+        <li onclick="check(this, 'B')">B. Bhagalpur</li>
+        <li onclick="check(this, 'C')">C. Patna</li>
+        <li onclick="check(this, 'D')">D. Begusarai</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>91. Which international scientific space agency successfully operationalized the advanced climate ecosystem observation platform satellite named 'PACE'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. NASA</li>
+        <li onclick="check(this, 'B')">B. ESA</li>
+        <li onclick="check(this, 'C')">C. ISRO</li>
+        <li onclick="check(this, 'D')">D. JAXA</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>92. The high-level financial tracking asset framework 'Financial Action Task Force' (FATF) recently shifted which country out of its strategic gray watch list?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Myanmar</li>
+        <li onclick="check(this, 'B')">B. South Africa</li>
+        <li onclick="check(this, 'C')">C. Pakistan</li>
+        <li onclick="check(this, 'D')">D. United Arab Emirates (UAE)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>93. Which historic sports venue hosted the final match showdown of the highly anticipated premium structural event 'Ranji Trophy' tournament?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. M. Chinnaswamy Stadium, Bengaluru</li>
+        <li onclick="check(this, 'B')">B. Wankhede Stadium, Mumbai</li>
+        <li onclick="check(this, 'C')">C. Eden Gardens, Kolkata</li>
+        <li onclick="check(this, 'D')">D. Narendra Modi Stadium, Ahmedabad</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>94. What specific structural concept underpins the working model of the central government's newly introduced digital security grid engine 'Chakshu'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tracking deepfake video distributions across social channels</li>
+        <li onclick="check(this, 'B')">B. Port monitoring framework for maritime custom checks</li>
+        <li onclick="check(this, 'C')">C. Citizen reporting platform to log suspected fraudulent communication inputs on Sanchar Saathi</li>
+        <li onclick="check(this, 'D')">D. Drone mapping of illegal structural forest clearings</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>95. The highly anticipated comprehensive industrial logistics infrastructure network asset 'Digha-Sonepur Elevated Road corridor' project in Bihar is designed to accelerate trade loops towards:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. North Bihar Transit Plain Units</li>
+        <li onclick="check(this, 'B')">B. Jharkhand bordering heavy industry hubs</li>
+        <li onclick="check(this, 'C')">C. Eastern plain alluvial ports</li>
+        <li onclick="check(this, 'D')">D. Kaimur hill sanctuaries</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>96. Which globally recognized financial ranking matrix designated the premium high-speed public rail asset 'Namo Bharat' trains as India's first complete:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Semi-high speed freight locomotive module</li>
+        <li onclick="check(this, 'B')">B. Hyperloop experimental platform capsule</li>
+        <li onclick="check(this, 'C')">C. Regional Rapid Transit System (RRTS) network corridor</li>
+        <li onclick="check(this, 'D')">D. Magnetically levitated high-capacity metropolitan grid</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>97. Who among the following global world leaders was honored with the prestigious premium strategic recognition 'Order of the Druk Gyalpo', Bhutan's highest civilian award?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Emmanuel Macron</li>
+        <li onclick="check(this, 'B')">B. Narendra Modi</li>
+        <li onclick="check(this, 'C')">C. Joe Biden</li>
+        <li onclick="check(this, 'D')">D. Fumio Kishida</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>98. The specific international conservation tracking report labeled 'Status of Snow Leopards in India' (SPAI) established that the highest population of this species resides inside:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Uttarakhand Foothills</li>
+        <li onclick="check(this, 'B')">B. Himachal Pradesh Sanctum Matrix</li>
+        <li onclick="check(this, 'C')">C. Sikkim Alpine Zones</li>
+        <li onclick="check(this, 'D')">D. Ladakh Union Territory Layout</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>99. What structural operational property defines the unique framework of India's newly conceptualized high-speed defense interceptor asset 'INS Sandhayak'?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Executing high-resolution hydrographic charts, deep ocean bed contour mapping</li>
+        <li onclick="check(this, 'B')">B. Surface-to-air missile guidance operations</li>
+        <li onclick="check(this, 'C')">C. Fleet replenishment, heavy diesel fuel supply coordination</li>
+        <li onclick="check(this, 'D')">D. Specialized electronic jamming, radar camouflage systems</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>100. The monumental cultural heritage site 'Mahendru Ghat' building matrix situated along the riverfront in Patna was built under which architectural style during colonial trade expansions?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Indo-Saracenic Architecture</li>
+        <li onclick="check(this, 'B')">B. Gothic Revival Layouts</li>
+        <li onclick="check(this, 'C')">C. Anglo-Indian Renaissance and Dutch-British structural layouts</li>
+        <li onclick="check(this, 'D')">D. Neo-Classical Palladian Frames</li>
+    </ul>
+</div>
+
+        
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

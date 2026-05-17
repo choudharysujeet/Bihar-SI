@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 18 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+       <div class="question" data-answer="C">
+    <p>1. With reference to the historic multi-state enterprise projects in Bihar, the Amrapali Industrial Area development matrix is primarily located in which district?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Patna</li>
+        <li onclick="check(this, 'B')">B. Muzaffarpur</li>
+        <li onclick="check(this, 'C')">C. Vaishali</li>
+        <li onclick="check(this, 'D')">D. Darbhanga</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>2. Who among the following leaders from Bihar presided over the historic special session of the Indian National Congress held in Bombay in August 1918?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mazharul Haque</li>
+        <li onclick="check(this, 'B')">B. Syed Hasan Imam</li>
+        <li onclick="check(this, 'C')">C. Sachchidanand Sinha</li>
+        <li onclick="check(this, 'D')">D. Rajendra Prasad</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>3. Consider the following geological formations of Bihar. The Dharwar rock systems are predominantly distributed across which geographical zone of the state?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. South-Eastern region</li>
+        <li onclick="check(this, 'B')">B. North-Western region</li>
+        <li onclick="check(this, 'C')">C. South-Western region</li>
+        <li onclick="check(this, 'D')">D. Trans-Gandak plain</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>4. Under which specific Article of the Constitution of India does the Governor of Bihar state reserve a state assembly bill for the consideration of the President?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Article 163</li>
+        <li onclick="check(this, 'B')">B. Article 174</li>
+        <li onclick="check(this, 'C')">C. Article 201</li>
+        <li onclick="check(this, 'D')">D. Article 200</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>5. The famous ancient text 'Mithila Mahatmya', which provides deep insights into the early geographical and cultural boundaries of North Bihar, is structurally a part of which Purana?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vishnu Purana</li>
+        <li onclick="check(this, 'B')">B. Vayu Purana</li>
+        <li onclick="check(this, 'C')">C. Brihaddharma Purana</li>
+        <li onclick="check(this, 'D')">D. Padma Purana</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>6. According to the Köppen climate classification system, the vast northern territory of Bihar falls precisely under which climatic category designation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Aw</li>
+        <li onclick="check(this, 'B')">B. Cwg</li>
+        <li onclick="check(this, 'C')">C. Am</li>
+        <li onclick="check(this, 'D')">D. BShw</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>7. During the Non-Cooperation Movement in Bihar, the 'Sadaqat Ashram' in Patna was established on land donated by which nationalist personality?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Khairu Mian</li>
+        <li onclick="check(this, 'B')">B. Mazharul Haque</li>
+        <li onclick="check(this, 'C')">C. Maulana Abul Kalam Azad</li>
+        <li onclick="check(this, 'D')">D. Shah Mohammad Zubair</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>8. What is the precise statutory tenure length of the State Information Commissioners appointed to the Bihar State Information Commission structure?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 5 years or up to 65 years of age</li>
+        <li onclick="check(this, 'B')">B. 6 years or up to 62 years of age</li>
+        <li onclick="check(this, 'C')">C. 3 years or up to 62 years of age</li>
+        <li onclick="check(this, 'D')">D. 3 years or up to 65 years of age</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>9. The high-grade mineralized pyrite reserves of Bihar, which supply raw feedstocks for chemical sulfuric acid production, are concentrated in which formation zone?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Amjhore in Rohtas district</li>
+        <li onclick="check(this, 'B')">B. Kharagpur hills in Munger district</li>
+        <li onclick="check(this, 'C')">C. Rajauli complex in Nawada district</li>
+        <li onclick="check(this, 'D')">D. Parasnath perimeter bands</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>10. Who among the following chroniclers arrived in ancient Pataliputra during the reign of Chandragupta Maurya as an ambassador sent by Seleucus I Nicator?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Deimachus</li>
+        <li onclick="check(this, 'B')">B. Faxian</li>
+        <li onclick="check(this, 'C')">C. Megasthenes</li>
+        <li onclick="check(this, 'D')">D. Xuanzang</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>11. In which of the following years was the Bihar Provincial Kisan Sabha formalised at the Sonepur Fair under the presidency of Swami Sahajanand Saraswati?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1928</li>
+        <li onclick="check(this, 'B')">B. 1929</li>
+        <li onclick="check(this, 'C')">C. 1934</li>
+        <li onclick="check(this, 'D')">D. 1936</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>12. The historical 'Saptarishi' sculpture group discovered in Bihar, which represents exceptional artistic craftsmanship, belongs to which major historical era?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mauryan Era</li>
+        <li onclick="check(this, 'B')">B. Sunga Period</li>
+        <li onclick="check(this, 'C')">C. Gupta Golden Age</li>
+        <li onclick="check(this, 'D')">D. Pala Medieval Period</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>13. Which specific river system forms the precise, long-running natural international boundary corridor separating the West Champaran district of Bihar from Nepal?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gandak River</li>
+        <li onclick="check(this, 'B')">B. Mechi River</li>
+        <li onclick="check(this, 'C')">C. Bagmati River</li>
+        <li onclick="check(this, 'D')">D. Kamala River</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>14. What is the formal quorum requirement necessary to initiate and legally conduct a meeting of the Bihar Legislative Assembly (Vidhan Sabha)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. One-fifth of the total membership base</li>
+        <li onclick="check(this, 'B')">B. 25 elected legislative members absolute</li>
+        <li onclick="check(this, 'C')">C. One-tenth of the total membership base or 10 members, whichever is greater</li>
+        <li onclick="check(this, 'D')">D. Two-thirds of the actively present members</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>15. The specialized silk manufacturing craft hub producing exquisite varieties of 'Tussar' silk in Bihar is historically centered in which industrial city locus?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hajipur</li>
+        <li onclick="check(this, 'B')">B. Bhagalpur</li>
+        <li onclick="check(this, 'C')">C. Gaya</li>
+        <li onclick="check(this, 'D')">D. Purnia</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>16. Which legendary revolutionary underground nationalist from Bihar organized and led the 'Patna Youth League' movement in the year 1927?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gyan Saha</li>
+        <li onclick="check(this, 'B')">B. Rambriksh Benipuri</li>
+        <li onclick="check(this, 'C')">C. Ambika Kant Sinha</li>
+        <li onclick="check(this, 'D')">D. Phulan Prasad Varma</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>17. The thermal power generation facility located in the Begusarai district of Bihar, operated under the Central Sector framework, is known as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kahalgaon Super Thermal Power Station</li>
+        <li onclick="check(this, 'B')">B. Nabinagar Power Generating Company</li>
+        <li onclick="check(this, 'C')">C. Barauni Thermal Power Station</li>
+        <li onclick="check(this, 'D')">D. Kanti Thermal Power Station</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>18. According to the modern administrative spatial structure of Bihar, how many distinct administrative divisions (Mandals) compose the state framework?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 7 Divisions</li>
+        <li onclick="check(this, 'B')">B. 8 Divisions</li>
+        <li onclick="check(this, 'C')">C. 10 Divisions</li>
+        <li onclick="check(this, 'D')">D. 9 Divisions</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>19. The world-renowned archeological ruins of Vikramashila University, founded by King Dharmapala, are situated adjacent to which modern village settlement?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Antichak</li>
+        <li onclick="check(this, 'B')">B. Telhara</li>
+        <li onclick="check(this, 'C')">C. Kumhrar</li>
+        <li onclick="check(this, 'D')">D. Taradih</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>20. Who was appointed as the first formal Prime Minister (Premier) of Bihar province under the provincial autonomy framework of the Government of India Act, 1935?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Sri Krishna Sinha</li>
+        <li onclick="check(this, 'B')">B. Mohammad Yunus</li>
+        <li onclick="check(this, 'C')">C. Sachchidanand Sinha</li>
+        <li onclick="check(this, 'D')">D. Anugrah Narayan Sinha</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>21. The specific soil classification zone of Bihar characterized by heavy clay structures, rich moisture retention, and high acidity indices in the sub-Himalayan belt is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Karail-Kewal Soil</li>
+        <li onclick="check(this, 'B')">B. Balsundari Soil</li>
+        <li onclick="check(this, 'C')">C. Terai Soil</li>
+        <li onclick="check(this, 'D')">D. Tal Soil matrix</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>22. In which year was the partition of Bihar and Orissa officially proclaimed by the British Crown during the Delhi Durbar configuration?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1905</li>
+        <li onclick="check(this, 'B')">B. 1912</li>
+        <li onclick="check(this, 'C')">C. 1936</li>
+        <li onclick="check(this, 'D')">D. 1911</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>23. The total length of the international border line shared directly between the sovereign nation of Nepal and the state territory of Bihar extends to approximately:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 726 kilometers</li>
+        <li onclick="check(this, 'B')">B. 601 kilometers</li>
+        <li onclick="check(this, 'C')">C. 815 kilometers</li>
+        <li onclick="check(this, 'D')">D. 550 kilometers</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>24. Who was the chief engineer and architect responsible for drafting the monumental structural design profiles of the modern Patna High Court building, completed in 1916?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Edwin Lutyens</li>
+        <li onclick="check(this, 'B')">B. Henry Irwin</li>
+        <li onclick="check(this, 'C')">C. J. F. Munnings</li>
+        <li onclick="check(this, 'D')">D. Martin Burn</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>25. The Barabar Caves located in Jehanabad district contain historic rock-cut inscriptions confirming they were dedicated to which ancient religious sect by Emperor Ashoka?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Digambara Jains</li>
+        <li onclick="check(this, 'B')">B. Ajivika Sect</li>
+        <li onclick="check(this, 'C')">C. Hinayana Buddhists</li>
+        <li onclick="check(this, 'D')">D. Mahayana Order</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>26. Which specific river channel enters the plains of Bihar at Chausa, acting as a natural geographic separator between Bihar and Uttar Pradesh?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Karmanasa River</li>
+        <li onclick="check(this, 'B')">B. Ghaghara River</li>
+        <li onclick="check(this, 'C')">C. Son River</li>
+        <li onclick="check(this, 'D')">D. Punpun River</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>27. Who was chosen as the formal dictator to orchestrate the Civil Disobedience Satyagraha inside the Saran district zone during the 1930 mobilization?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Rajendra Prasad</li>
+        <li onclick="check(this, 'B')">B. Ganga Sharan Sinha</li>
+        <li onclick="check(this, 'C')">C. Bipin Bihari Varma</li>
+        <li onclick="check(this, 'D')">D. Narayan Prasad Singh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>28. The legal allocation framework dictates that the state of Bihar contributes how many representative members directly to the Rajya Sabha chamber of Parliament?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 40 Members</li>
+        <li onclick="check(this, 'B')">B. 22 Members</li>
+        <li onclick="check(this, 'C')">C. 16 Members</li>
+        <li onclick="check(this, 'D')">D. 12 Members</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>29. The extensive multi-purpose Kosi Project, managed via cooperative pacts between India and Nepal, was originally formalized through an execution treaty in which year?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 1947</li>
+        <li onclick="check(this, 'B')">B. 1954</li>
+        <li onclick="check(this, 'C')">C. 1962</li>
+        <li onclick="check(this, 'D')">D. 1971</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>30. The early medieval text 'Kirtilata', which paints a vivid picture of the socio-political terrain of Tirhut region, was authored by which phenomenal maestro?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vidyapati</li>
+        <li onclick="check(this, 'B')">B. Jyotirishwar Thakur</li>
+        <li onclick="check(this, 'C')">C. Chandeshvara Thakkura</li>
+        <li onclick="check(this, 'D')">D. Vachaspati Mishra</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>31. Which of the following constitutional functional options lists the exact chronological sequence of the Governors of Bihar who later assumed office as President of India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dr. Zakir Husain and Ram Nath Kovind</li>
+        <li onclick="check(this, 'B')">B. R. R. Diwakar and Dr. Zakir Husain</li>
+        <li onclick="check(this, 'C')">C. Devanand Konwar and Ram Nath Kovind</li>
+        <li onclick="check(this, 'D')">D. Dr. Zakir Husain, Ram Nath Kovind, and Droupadi Murmu</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>32. The natural water lake 'Kanwar Lake Bird Sanctuary', a designated Ramsar site of international significance, is located in which specific district of Bihar?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Saharsa</li>
+        <li onclick="check(this, 'B')">B. Khagaria</li>
+        <li onclick="check(this, 'C')">C. Begusarai</li>
+        <li onclick="check(this, 'D')">D. Katihar</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>33. During the Quit India Movement in 1942, the parallel underground revolutionary network known as 'Azad Dasta' was organized in the Marang hills forest by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ram Nandan Mishra</li>
+        <li onclick="check(this, 'B')">B. Jayaprakash Narayan</li>
+        <li onclick="check(this, 'C')">C. Yogendra Shukla</li>
+        <li onclick="check(this, 'D')">D. Suraj Narayan Singh</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>34. The historic 'Gopala' line of rulers, who established the Pala Empire across Bihar and Bengal, were initially elected to the throne to end which political anarchy phase?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Matsyanyaya Period</li>
+        <li onclick="check(this, 'B')">B. Tripartite Struggle</li>
+        <li onclick="check(this, 'C')">C. Huna Invasion Phase</li>
+        <li onclick="check(this, 'D')">D. Shashanka's Hegemony</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>35. What is the total geographical area of Bihar state as per official land record registries?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $98,440\text{ sq km}$</li>
+        <li onclick="check(this, 'B')">B. $92,210\text{ sq km}$</li>
+        <li onclick="check(this, 'C')">C. $88,182\text{ sq km}$</li>
+        <li onclick="check(this, 'D')">D. $94,163\text{ sq km}$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>36. Under the decentralized Panchayati Raj framework of Bihar, what structural proportion of total seats is legally reserved for female candidates across all tiers?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 33 percent</li>
+        <li onclick="check(this, 'B')">B. 50 percent</li>
+        <li onclick="check(this, 'C')">C. 40 percent</li>
+        <li onclick="check(this, 'D')">D. 25 percent</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>37. The famous ancient stone structure fortification site known as 'Cyclopean Wall', measuring over 40 km in total perimeter length, is situated in:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vaishali</li>
+        <li onclick="check(this, 'B')">B. Bodh Gaya</li>
+        <li onclick="check(this, 'C')">C. Rajgir</li>
+        <li onclick="check(this, 'D')">D. Sasaram</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>38. Which nationalist leader from Bihar launched the weekly revolutionary journal titled 'The Motherland' in September 1921 to propagate non-cooperation ideals?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mazharul Haque</li>
+        <li onclick="check(this, 'B')">B. Brajkishore Prasad</li>
+        <li onclick="check(this, 'C')">C. Krishna Ballabh Sahay</li>
+        <li onclick="check(this, 'D')">D. Janak Dhari Prasad</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>39. The highly localized hot dry wind stream that blows across the plains of Bihar during the peak summer months of May and June is regionally termed as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mango Showers</li>
+        <li onclick="check(this, 'B')">B. Loo</li>
+        <li onclick="check(this, 'C')">C. Kalbaisakhi</li>
+        <li onclick="check(this, 'D')">D. Elephant Gale</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>40. Who was the immediate ruler of the Karnata dynasty of Mithila when Ghiyasuddin Tughlaq launched his military campaign against Bihar in 1324-25 CE?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A> Nanyadeva</li>
+        <li onclick="check(this, 'B')">B. Gangadeva</li>
+        <li onclick="check(this, 'C')">C. Narasimhadeva</li>
+        <li onclick="check(this, 'D')">D. Harisimhadeva</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>41. Which of the following fundamental rights guaranteed by the Constitution of India is available exclusively to Indian citizens and denied to foreign nationals?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Equality before law (Article 14)</li>
+        <li onclick="check(this, 'B')">B. Protection of life and personal liberty (Article 21)</li>
+        <li onclick="check(this, 'C')">C. Prohibition of discrimination on grounds of religion, race, caste, sex or place of birth (Article 15)</li>
+        <li onclick="check(this, 'D')">D. Freedom to manage religious affairs (Article 26)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>42. The historic 'Sarkaria Commission' was formally appointed by the Government of India in 1983 to comprehensively review and recommend transformations in:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Centre-State relations mapping</li>
+        <li onclick="check(this, 'B')">B. Inter-state river water disputes tracking</li>
+        <li onclick="check(this, 'C')">C. Administrative reforms profile</li>
+        <li onclick="check(this, 'D')">D. Local self-government autonomy</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>43. By which specific Constitutional Amendment Act was the institutional status of Urban Local Bodies (Municipalities) integrated into the Indian Constitution?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 73rd Constitutional Amendment Act</li>
+        <li onclick="check(this, 'B')">B. 42nd Constitutional Amendment Act</li>
+        <li onclick="check(this, 'C')">C. 86th Constitutional Amendment Act</li>
+        <li onclick="check(this, 'D')">D. 74th Constitutional Amendment Act</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>44. What constitutional mechanism determines the structural allocation of legislative seats to different states inside the Lok Sabha chamber currently?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Based on land area metrics of the states</li>
+        <li onclick="check(this, 'B')">B. Based on the population census tracking of 1971</li>
+        <li onclick="check(this, 'C')">C. Based on the recent population metrics of 2011</li>
+        <li onclick="check(this, 'D')">D. Equal representation framework across all states</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>45. Under the standard operating procedures of the Indian Parliament, what does the legislative procedural device known as 'Guillotine' imply?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. To censure a cabinet minister for institutional failure</li>
+        <li onclick="check(this, 'B')">B. To suspend a disruptive member from the floor</li>
+        <li onclick="check(this, 'C')">C. To put all remaining undiscussed demands for grants to immediate vote without further debate</li>
+        <li onclick="check(this, 'D')">D. To adjourn the house indefinitely before schedule</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>46. The power of judicial review exercised by the Supreme Court of India is rooted fundamentally in which underlying legal doctrine structural matrix?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Procedure established by law</li>
+        <li onclick="check(this, 'B')">B. Due process of law</li>
+        <li onclick="check(this, 'C')">C. Rule of Law absolute</li>
+        <li onclick="check(this, 'D')">D. Absolute Sovereign Prerogative</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>47. Which of the following high-level bodies is explicitly classified as a statutory organization rather than a constitutional entity under Indian law?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Finance Commission</li>
+        <li onclick="check(this, 'B')">B. National Commission for Scheduled Castes</li>
+        <li onclick="check(this, 'C')">C. Election Commission</li>
+        <li onclick="check(this, 'D')">D. National Human Rights Commission</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>48. According to the Tenth Schedule of the Constitution of India (Anti-Defection Law), who holds the final authority to decide disqualification questions?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. The President of India</li>
+        <li onclick="check(this, 'B')">B. The Speaker of Lok Sabha or Chairman of Rajya Sabha respectively</li>
+        <li onclick="check(this, 'C')">C. The Election Commission of India</li>
+        <li onclick="check(this, 'D')">D. The Supreme Court of India</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>49. The Directive Principles of State Policy (DPSP) tracking framework contained inside Part IV of the Indian Constitution was adapted from which constitution?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Irish Constitution</li>
+        <li onclick="check(this, 'B')">B. Australian Constitution</li>
+        <li onclick="check(this, 'C')">C. Canadian Constitution</li>
+        <li onclick="check(this, 'D')">D. Weimar Constitution of Germany</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>50. What is the minimum constitutional age index specified for an individual to be eligible for appointment as the Governor of a state in India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 25 years</li>
+        <li onclick="check(this, 'B')">B. 30 years</li>
+        <li onclick="check(this, 'C')">C. 35 years</li>
+        <li onclick="check(this, 'D')">D. 40 years</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>51. The specific historical site of the Indus Valley Civilization where archaeologists discovered an extensive brick dockyard structure is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kalibangan</li>
+        <li onclick="check(this, 'B')">B. Lothal</li>
+        <li onclick="check(this, 'C')">C. Dholavira</li>
+        <li onclick="check(this, 'D')">D. Banawali</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>52. In ancient Indian history, the famous third Buddhist Council was convened at Pataliputra under the royal patronage of which monarch?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ajatashatru</li>
+        <li onclick="check(this, 'B')">B. Kalashoka</li>
+        <li onclick="check(this, 'C')">C. Kanishka</li>
+        <li onclick="check(this, 'D')">D. Ashoka</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>53. The classical Sanskrit masterpiece 'Mudrarakshasa', which details the political maneuvers leading to the ascent of Chandragupta Maurya, was authored by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Vishakhadatta</li>
+        <li onclick="check(this, 'B')">B. Bhasa</li>
+        <li onclick="check(this, 'C')">C. Kalidasa</li>
+        <li onclick="check(this, 'D')">D. Shudraka</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>54. Which of the following early medieval Muslim rulers introduced the structural tax classification system known as 'Zakat' and 'Jizya' on a systematic scale?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Alauddin Khalji</li>
+        <li onclick="check(this, 'B')">B. Ghiyasuddin Balban</li>
+        <li onclick="check(this, 'C')">C. Firoz Shah Tughlaq</li>
+        <li onclick="check(this, 'D')">D. Iltutmish</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>55. The definitive land revenue settlement mechanism known as the 'Zabt System' or 'Dahsala System' during Akbar's reign was engineered by:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Raja Man Singh</li>
+        <li onclick="check(this, 'B')">B. Raja Todar Mal</li>
+        <li onclick="check(this, 'C')">C. Abul Fazl</li>
+        <li onclick="check(this, 'D')">D. Tansen</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>56. Who among the following legendary social reformers founded the 'Prarthana Samaj' in Bombay in the year 1867?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Atmaram Pandurang</li>
+        <li onclick="check(this, 'B')">B. Jyotirao Phule</li>
+        <li onclick="check(this, 'C')">C. Devendranath Tagore</li>
+        <li onclick="check(this, 'D')">D. Raja Ram Mohan Roy</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>57. The historic resolution for 'Purna Swaraj' (Complete Independence) was officially adopted by the Indian National Congress during which annual session?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Calcutta Session 1928</li>
+        <li onclick="check(this, 'B')">B. Karachi Session 1931</li>
+        <li onclick="check(this, 'C')">C. Faizpur Session 1937</li>
+        <li onclick="check(this, 'D')">D. Lahore Session 1929</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>58. The major peasant tribal uprising known as the 'Santhal Hool' (1855-56) was directed and orchestrated by which twin leaders?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Birsa Munda and Gaya Munda</li>
+        <li onclick="check(this, 'B')">B. Jatra Bhagat and Tana Bhagat</li>
+        <li onclick="check(this, 'C')">C. Sidhu and Kanhu Murmu</li>
+        <li onclick="check(this, 'D')">D. Alluri Sitarama Raju brothers</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>59. Which British Governor-General formally enacted the policy of 'Subsidiary Alliance' to extend British paramountcy over Indian princely states?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Warren Hastings</li>
+        <li onclick="check(this, 'B')">B. Lord Wellesley</li>
+        <li onclick="check(this, 'C')">C. Lord Dalhousie</li>
+        <li onclick="check(this, 'D')">D. Lord Cornwallis</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>60. The highly influential radical nationalist publication 'Ghadar', which sparked revolutionary activities, was first published in which language?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Urdu</li>
+        <li onclick="check(this, 'B')">B. Punjabi</li>
+        <li onclick="check(this, 'C')">C. Hindi</li>
+        <li onclick="check(this, 'D')">D. English</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>61. The structural boundary line separating the physical crust layer from the underlying mantle layer inside the Earth's interior is known as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gutenberg Discontinuity</li>
+        <li onclick="check(this, 'B')">B. Conrad Discontinuity</li>
+        <li onclick="check(this, 'C')">C. Mohorovicic (Moho) Discontinuity</li>
+        <li onclick="check(this, 'D')">D. Lehman Discontinuity</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>62. Which of the following planetary bodies in our Solar System exhibits a unique retrogressive rotation pattern from East to West about its axis?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Mars</li>
+        <li onclick="check(this, 'B')">B. Venus</li>
+        <li onclick="check(this, 'C')">C. Jupiter</li>
+        <li onclick="check(this, 'D')">D. Mercury</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>63. The deep oceanic structural depression known as the 'Mariana Trench', the lowest point on Earth, is situated in which ocean basin?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Indian Ocean</li>
+        <li onclick="check(this, 'B')">B. Atlantic Ocean</li>
+        <li onclick="check(this, 'C')">C. Arctic Ocean</li>
+        <li onclick="check(this, 'D')">D. Pacific Ocean</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>64. What type of physical rainfall pattern occurs when warm, moisture-laden air masses are forced upwards by a mountain barrier layout?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Orographic Rainfall</li>
+        <li onclick="check(this, 'B')">B. Convective Rainfall</li>
+        <li onclick="check(this, 'C')">C. Cyclonic Rainfall</li>
+        <li onclick="check(this, 'D')">D. Frontal Precipitation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>65. The famous 'Grand Bank' fishing zone, one of the richest marine zones globally, is formed by the convergence of which oceanic currents?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Kuroshio and Oyashio currents</li>
+        <li onclick="check(this, 'B')">B. Benguela and Agulhas currents</li>
+        <li onclick="check(this, 'C')">C. Gulf Stream and Labrador Current</li>
+        <li onclick="check(this, 'D')">D. Canaries and Brazil currents</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>66. Which specific pass connects the Kashmir Valley directly to the high-altitude Ladakh region across the Great Himalayan range?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Shipki La</li>
+        <li onclick="check(this, 'B')">B. Zoji La</li>
+        <li onclick="check(this, 'C')">C. Nathu La</li>
+        <li onclick="check(this, 'D')">D. Lipulekh Pass</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>67. The extensive Black Soil (Regur) region of India, exceptionally suited for cotton cultivation, is geologically derived from:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Metamorphic gneiss weathering</li>
+        <li onclick="check(this, 'B')">B. Alluvial deposition tracking</li>
+        <li onclick="check(this, 'C')">C. Sedimentary limestone layers</li>
+        <li onclick="check(this, 'D')">D. Weathering of Deccan trap basaltic lava rocks</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>68. Which of the following major Indian river systems flows through a structural rift valley corridor between the Vindhyan and Satpura ranges?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Narmada River</li>
+        <li onclick="check(this, 'B')">B. Tapi River</li>
+        <li onclick="check(this, 'C')">C. Mahanadi River</li>
+        <li onclick="check(this, 'D')">D. Godavari River</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>69. The multi-purpose 'Dravidian' multi-state hydroelectric infrastructure asset known as 'Hirakud Dam' is constructed across which river?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Krishna River</li>
+        <li onclick="check(this, 'B')">B. Cauvery River</li>
+        <li onclick="check(this, 'C')">C. Mahanadi River</li>
+        <li onclick="check(this, 'D')">D. Godavari River</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>70. Which of the following biosphere reserves in India is recognized as an international biosphere hub under UNESCO's Man and Biosphere (MAB) registry?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Dibru-Saikhowa</li>
+        <li onclick="check(this, 'B')">B. Gulf of Mannar</li>
+        <li onclick="check(this, 'C')">C. Cold Desert</li>
+        <li onclick="check(this, 'D')">D. Manas</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>71. The economic phenomenon characterized by a persistent combination of stagnant economic growth alongside high inflation indices is termed as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Hyperinflation</li>
+        <li onclick="check(this, 'B')">B. Deflation</li>
+        <li onclick="check(this, 'C')">C. Reflation</li>
+        <li onclick="check(this, 'D')">D. Stagflation</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>72. Which monetary policy committee index serves as the definitive anchor rate for commercial loan benchmarks inside the Indian banking system currently?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Repo Rate</li>
+        <li onclick="check(this, 'B')">B. Reverse Repo Rate</li>
+        <li onclick="check(this, 'C')">C. Bank Rate</li>
+        <li onclick="check(this, 'D')">D. Statutory Liquidity Ratio (SLR)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>73. The famous 'Lorenz Curve' model is a fundamental mathematical tool used by economists primarily to measure and illustrate:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Unemployment rate changes</li>
+        <li onclick="check(this, 'B')">B. Inflation index trends</li>
+        <li onclick="check(this, 'C')">C. Income or wealth inequality metrics</li>
+        <li onclick="check(this, 'D')">D. Foreign exchange reserve velocity</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>74. In the calculation metrics of India's Gross Domestic Product (GDP), what structural adjustment distinguishes GDP from Gross National Product (GNP)?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Depreciation metrics</li>
+        <li onclick="check(this, 'B')">B. Net Factor Income from Abroad (NFIA)</li>
+        <li onclick="check(this, 'C')">C. Indirect subsidies allocation</li>
+        <li onclick="check(this, 'D')">D. Capital consumption index</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>75. Which high-level regulatory agency regulates and oversees the systematic operations of stock exchanges and capital markets inside India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. RBI</li>
+        <li onclick="check(this, 'B')">B. IRDAI</li>
+        <li onclick="check(this, 'C')">C. PFRDA</li>
+        <li onclick="check(this, 'D')">D. SEBI</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>76. A classic 'Veblen Good' is an economic commodity that breaks the standard Law of Demand primarily because its consumer demand increases when:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Its price increases, indicating status</li>
+        <li onclick="check(this, 'B')">B. Its price falls sharply</li>
+        <li onclick="check(this, 'C')">C. Consumer income level drops</li>
+        <li onclick="check(this, 'D')">D. Substitutes become highly accessible</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>77. The foundational concept of 'Universal Basic Income' (UBI) relies on providing regular cash transfers that are explicitly:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Linked to employment performance metrics</li>
+        <li onclick="check(this, 'B')">B. Targeted only to BPL families</li>
+        <li onclick="check(this, 'C')">C. Unconditional and universal to all citizens</li>
+        <li onclick="check(this, 'D')">D. Disbursed purely via consumer food stamps</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>78. Which financial calculation index tracking system represents the exact total value of final goods produced within a country minus depreciation factors?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Gross Domestic Product</li>
+        <li onclick="check(this, 'B')">B. Net Domestic Product (NDP)</li>
+        <li onclick="check(this, 'C')">C. Personal Income</li>
+        <li onclick="check(this, 'D')">D. National Gross Surplus</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>79. The base year configuration utilized currently by the Central Statistics Office (CSO) to calculate national income trends in India is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 2011-12</li>
+        <li onclick="check(this, 'B')">B. 2004-05</li>
+        <li onclick="check(this, 'C')">C. 2018-19</li>
+        <li onclick="check(this, 'D')">D. 2021-22</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>80. What structural category of tax revenue accounts for the single largest contributor to the central tax pool of the Government of India?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Customs Duties</li>
+        <li onclick="check(this, 'B')">B. Corporate Income Tax</li>
+        <li onclick="check(this, 'C')">C. Wealth Taxation frameworks</li>
+        <li onclick="check(this, 'D')">D. Goods and Services Tax (GST)</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>81. Which of the following fundamental physical quantities remains perfectly constant when a satellite orbits the Earth in a uniform circular path?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Linear Velocity</li>
+        <li onclick="check(this, 'B')">B. Linear Momentum</li>
+        <li onclick="check(this, 'C')">C. Kinetic Energy</li>
+        <li onclick="check(this, 'D')">D. Centripetal Acceleration vector</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>82. The phenomenon of total internal reflection of light waves can occur only when light travels from a:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Optically denser medium to a rarer medium</li>
+        <li onclick="check(this, 'B')">B. Optically rarer medium to a denser medium</li>
+        <li onclick="check(this, 'C')">C. Medium of identical refractive index</li>
+        <li onclick="check(this, 'D')">D. Vacuum to any gaseous phase</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>83. Why does an iron nail sink in water while a massive steel ship floats smoothly on the ocean surface?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Steel is structurally lighter than iron block formats</li>
+        <li onclick="check(this, 'B')">B. The average density of the ship including enclosed air is lower than water density</li>
+        <li onclick="check(this, 'C')">C. Viscous drag forces hold the ship structure up</li>
+        <li onclick="check(this, 'D')">D. Surface tension effects are greater on large objects</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>84. Which of the following chemical elements is primarily added to raw natural rubber during the vulcanization process to increase structural elasticity?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Phosphorus</li>
+        <li onclick="check(this, 'B')">B. Carbon Black</li>
+        <li onclick="check(this, 'C')">C. Silicon oxide</li>
+        <li onclick="check(this, 'D')">D. Sulfur</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>85. The chemical substance commercially known as 'Plaster of Paris', extensively used in bone setting, is structurally:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Calcium Sulfate Dihydrate</li>
+        <li onclick="check(this, 'B')">B. Calcium Carbonate</li>
+        <li onclick="check(this, 'C')">C. Calcium Sulfate Hemihydrate</li>
+        <li onclick="check(this, 'D')">D. Magnesium Chloride matrix</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>86. Which organic acid is naturally present in significant concentrations inside mature tamarind fruits?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Tartaric Acid</li>
+        <li onclick="check(this, 'B')">B. Citric Acid</li>
+        <li onclick="check(this, 'C')">C. Oxalic Acid</li>
+        <li onclick="check(this, 'D')">D. Lactic Acid</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>87. The vital human cell organelle responsible for intracellular respiration and adenosine triphosphate (ATP) packaging is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Golgi Apparatus</li>
+        <li onclick="check(this, 'B')">B. Mitochondria</li>
+        <li onclick="check(this, 'C')">C. Lysosome</li>
+        <li onclick="check(this, 'D')">D. Endoplasmic Reticulum</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>88. What specific biological fluid vector transmits the protozoan parasite responsible for causing Malaria disease in humans?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Male Anopheles mosquito</li>
+        <li onclick="check(this, 'B')">B. Female Aedes aegypti mosquito</li>
+        <li onclick="check(this, 'C')">C. Culex mosquito vectors</li>
+        <li onclick="check(this, 'D')">D. Female Anopheles mosquito</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>89. The structural biological plant tissue responsible for transporting manufactured organic nutrients from leaves down to roots is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Xylem vessel layers</li>
+        <li onclick="check(this, 'B')">B. Sclerenchyma sheets</li>
+        <li onclick="check(this, 'C')">C. Phloem complex tissues</li>
+        <li onclick="check(this, 'D')">D. Cambium rings</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>90. Which of the following human endocrine glands is often referred to as the 'Master Gland' because it controls multiple hormone secretors?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Thyroid Gland</li>
+        <li onclick="check(this, 'B')">B. Pituitary Gland</li>
+        <li onclick="check(this, 'C')">C. Adrenal Cortex</li>
+        <li onclick="check(this, 'D')">D. Pancreatic islets</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>91. A car accelerates uniformly from rest along a straight line path. If it travels a distance $d$ in the first 2 seconds, what distance does it cover in the next 2 seconds?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. $3d$</li>
+        <li onclick="check(this, 'B')">B. $2d$</li>
+        <li onclick="check(this, 'C')">C. $4d$</li>
+        <li onclick="check(this, 'D')">D. $1.5d$</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>92. What functional change occurs to the focal length of a human eye lens when ciliary muscles contract to look at nearby objects closely?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Focal length increases significantly</li>
+        <li onclick="check(this, 'B')">B. Lens becomes completely flat</li>
+        <li onclick="check(this, 'C')">C. Focal length decreases as the lens becomes more convex</li>
+        <li onclick="check(this, 'D')">D. Remains perfectly unchanged</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>93. The structural alloy known as 'Stainless Steel' acquires its exceptional corrosion resistance properties primarily from the addition of:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Carbon and Zinc</li>
+        <li onclick="check(this, 'B')">B. Chromium and Nickel</li>
+        <li onclick="check(this, 'C')">C. Manganese and Copper</li>
+        <li onclick="check(this, 'D')">D. Tin and Lead elements</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>94. Which of the following functional organic compounds is the principal constituent found inside commercial nail polish remover formulations?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Ethanol</li>
+        <li onclick="check(this, 'B')">B. Acetic acid</li>
+        <li onclick="check(this, 'C')">C. Diethyl ether</li>
+        <li onclick="check(this, 'D')">D. Acetone</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>95. In human physiology, the vital respiratory pigment Hemoglobin forms a highly stable, toxic compound when exposed to which gas, causing asphyxiation?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Carbon Monoxide (CO)</li>
+        <li onclick="check(this, 'B')">B. Carbon Dioxide ($\text{CO}_2$)</li>
+        <li onclick="check(this, 'C')">C. Nitrogen Dioxide</li>
+        <li onclick="check(this, 'D')">D. Sulfur Dioxide</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>96. Plant growth movements that occur in response to a directional stimulus of touch or physical contact are scientifically classified as:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Phototropism</li>
+        <li onclick="check(this, 'B')">B. Geotropism</li>
+        <li onclick="check(this, 'C')">C. Thigmotropism</li>
+        <li onclick="check(this, 'D')">D. Chemotropism</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>97. If a person travels to a high-altitude mountain peak, what biological compensatory adaptation occurs to their red blood cell profile over time?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. RBC size decreases to conserve volume</li>
+        <li onclick="check(this, 'B')">B. The total number of RBCs increases to pick up more oxygen</li>
+        <li onclick="check(this, 'C')">C. RBC count drops significantly</li>
+        <li onclick="check(this, 'D')">D. Hemoglobin transforms into an active white cell matrix</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>98. The specific component of human blood plasma responsible for triggering blood clotting mechanics at an open wound interface is:</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Fibrinogen</li>
+        <li onclick="check(this, 'B')">B. Albumin</li>
+        <li onclick="check(this, 'C')">C. Globulin</li>
+        <li onclick="check(this, 'D')">D. Hemocyanin</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="D">
+    <p>99. Which functional organic plant hormone plays the primary role in triggering the ripening process of fruits on a commercial scale?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Auxin</li>
+        <li onclick="check(this, 'B')">B. Gibberellin</li>
+        <li onclick="check(this, 'C')">C. Abscisic Acid</li>
+        <li onclick="check(this, 'D')">D. Ethylene</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>100. What is the standard pH index value of healthy human blood plasma under standard physiological baselines?</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. 6.2 to 6.4</li>
+        <li onclick="check(this, 'B')">B. 7.0 absolute</li>
+        <li onclick="check(this, 'C')">C. 7.35 to 7.45</li>
+        <li onclick="check(this, 'D')">D. 8.1 to 8.3</li>
+    </ul>
+</div>
+       
+
+        
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

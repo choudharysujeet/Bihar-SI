@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 4 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+       
+        <div class="question" data-answer="A">
+    <p>1. <b>Assertion (A):</b> The Indian Constitution borrowed the ideals of Liberty, Equality, and Fraternity from the French Constitution.<br>
+    <b>Reason (R):</b> The French Revolution of 1789 popularized these ideals globally, influencing democratic frameworks worldwide.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>2. <b>Statement I:</b> The SI unit of magnetic flux is the Weber.<br>
+    <b>Statement II:</b> One Weber is equal to one Tesla per square meter.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>3. <b>Assertion (A):</b> Raja Ram Mohan Roy founded the 'Atmiya Sabha' in 1815.<br>
+    <b>Reason (R):</b> The primary objective of the Atmiya Sabha was to campaign against the introduction of Western scientific education in India.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>4. <b>Statement I:</b> A tiltmeter is an instrument used to measure structural ground deformation and the slope of a volcano.<br>
+    <b>Statement II:</b> Changes in the slope of a volcano can indicate the accumulation of magma beneath the surface.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>5. <b>Assertion (A):</b> Myopia or nearsightedness can be systematically corrected by using a concave lens.<br>
+    <b>Reason (R):</b> A concave lens diverges incoming light rays, allowing the image to focus properly on the retina instead of in front of it.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>6. <b>Statement I:</b> The 'Annual Financial Statement' (Union Budget) is presented to the Parliament under Article 112.<br>
+    <b>Statement II:</b> The Money Bill provisions are detailed under Article 360 of the Indian Constitution.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>7. <b>Assertion (A):</b> The Smooth Endoplasmic Reticulum (SER) is the primary site for structural lipid synthesis and drug detoxification.<br>
+    <b>Reason (R):</b> Unlike the Rough Endoplasmic Reticulum, the SER lacks attached ribosomes on its outer surface.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>8. <b>Statement I:</b> Stagflation is an economic phenomenon where high inflation coexists with stagnant economic growth.<br>
+    <b>Statement II:</b> Stagflation is typically accompanied by low levels of unemployment in the market.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>9. <b>Assertion (A):</b> The famous 'Dhuandhar Falls' is located on the Narmada River in Madhya Pradesh.<br>
+    <b>Reason (R):</b> The Narmada River flows through a rift valley between the Vindhya and Satpura ranges, creating dramatic drops over marble rocks.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>10. <b>Statement I:</b> The dynamic Vernacular Press Act was repealed in the year 1882 by Lord Ripon.<br>
+    <b>Statement II:</b> Lord Lytton was the Viceroy who originally introduced the Vernacular Press Act in 1878.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>11. <b>Assertion (A):</b> Pearl oysters produce pearls composed primarily of calcium carbonate.<br>
+    <b>Reason (R):</b> The mantle tissue of the oyster secretes layers of nacre, which consists of aragonite crystals of calcium carbonate held together by organic compounds.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>12. <b>Statement I:</b> The Fourth Schedule of the Indian Constitution deals with the allocation of seats in the Rajya Sabha.<br>
+    <b>Statement II:</b> The Third Schedule details the provision of official languages recognized by the Constitution.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>13. <b>Assertion (A):</b> Edward Jenner is recognized as a pioneer of vaccination for his work on the smallpox vaccine.<br>
+    <b>Reason (R):</b> He observed that milkmaids who contracted cowpox were immune to the deadlier smallpox virus.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>14. <b>Statement I:</b> The masterwork 'Ashtadhyayi' on ancient Sanskrit grammar structure was composed by Panini.<br>
+    <b>Statement II:</b> Patanjali authored the Mahabhasya, which is a commentary on Panini's Ashtadhyayi.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>15. <b>Assertion (A):</b> Mercury possesses the shortest structural orbital period around the Sun in our solar system.<br>
+    <b>Reason (R):</b> According to Kepler's Third Law, the square of the orbital period is directly proportional to the cube of the semi-major axis of its orbit, and Mercury is closest to the Sun.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>16. <b>Statement I:</b> Bernoulli's Principle states that the pressure of a fluid decreases as its speed increases.<br>
+    <b>Statement II:</b> This principle is derived directly from the law of conservation of momentum in fluid mechanics.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>17. <b>Assertion (A):</b> Under Article 263, the President of India can establish an Inter-State Council.<br>
+    <b>Reason (R):</b> The Inter-State Council is a permanent legislative organ that can override state legislation to handle coordination.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>18. <b>Statement I:</b> The absence or defective production of melanin pigment causes the genetic condition known as Albinism.<br>
+    <b>Statement II:</b> Melanin is produced by specialized cells called melanocytes located in the epidermis.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>19. <b>Assertion (A):</b> The Permanent Settlement revenue system was introduced in Bengal by Lord Cornwallis in 1793.<br>
+    <b>Reason (R):</b> The East India Company wanted to fix the land revenue collection permanently to secure a stable income pattern.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>20. <b>Statement I:</b> The Tropic of Cancer passes almost halfway through the geographical territorial layout of India.<br>
+    <b>Statement II:</b> The Tropic of Cancer passes through a total of ten Indian states.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>21. <b>Assertion (A):</b> Filtration is used to separate insoluble solid particles from a fluid mixture.<br>
+    <b>Reason (R):</b> Insoluble solid particles are larger than the pore size of the filter membrane, causing them to be retained as residue.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>22. <b>Statement I:</b> Repo Rate is the interest rate at which the RBI lends money to commercial banks against government securities.<br>
+    <b>Statement II:</b> An increase in Repo Rate typically increases the money supply in the banking system.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>23. <b>Assertion (A):</b> Charaka served as the royal court physician to King Kanishka.<br>
+    <b>Reason (R):</b> He authored the 'Charaka Samhita', a foundational text on ancient Indian medicine and Ayurveda.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>24. <b>Statement I:</b> Radiation is a mode of heat transfer that does not require any material medium.<br>
+    <b>Statement II:</b> Thermal radiation travels at the speed of sound through vacuum environments.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>25. <b>Assertion (A):</b> Article 21A provides free and compulsory education to children between 6 to 14 years of age.<br>
+    <b>Reason (R):</b> This article was inserted into the Indian Constitution by the 44th Constitutional Amendment Act.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>26. <b>Statement I:</b> Red Blood Cells (Erythrocytes) contain hemoglobin, which transports oxygen inside the mammalian body.<br>
+    <b>Statement II:</b> Mature mammalian Red Blood Cells typically lack a nucleus to maximize oxygen carrying capacity.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>27. <b>Assertion (A):</b> The Palk Strait separates the landmass of India from Sri Lanka.<br>
+    <b>Reason (R):</b> The strait connects the Bay of Bengal in the northeast with Palk Bay in the southwest.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>28. <b>Statement I:</b> Vegetable oil is converted into solid vanaspati ghee through the process of hydrogenation.<br>
+    <b>Statement II:</b> Hydrogenation involves adding hydrogen gas to unsaturated fats in the presence of a nickel catalyst.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>29. <b>Assertion (A):</b> Chittaranjan Das and Motilal Nehru founded the Swaraj Party in January 1923.<br>
+    <b>Reason (R):</b> They wanted to enter the legislative councils to wreck the British administrative machinery from within after the suspension of the Non-Cooperation Movement.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>30. <b>Statement I:</b> The concept of 'Procedure established by Law' in the Indian Constitution was adapted from Japan.<br>
+    <b>Statement II:</b> The principle of 'Due Process of Law' is explicitly borrowed from the British legal system.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>31. <b>Assertion (A):</b> A psychrometer is used to measure the relative humidity of the atmosphere.<br>
+    <b>Reason (R):</b> It works based on the temperature difference between a dry-bulb thermometer and a wet-bulb thermometer caused by evaporative cooling.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>32. <b>Statement I:</b> A mixed economy features properties of both private market enterprise and state economic planning.<br>
+    <b>Statement II:</b> India adopted a completely socialist economy immediately after gaining independence in 1947.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>33. <b>Assertion (A):</b> The Battle of Haldighati (1576) ended with the Mughal army, led by Raja Man Singh, confronting Maharana Pratap.<br>
+    <b>Reason (R):</b> Emperor Akbar preferred utilizing prominent Rajput generals to lead critical military campaigns against non-compliant regional Rajput rulers.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>34. <b>Statement I:</b> The Fovea Centralis (Macula) is the area of sharpest visual acuity inside the human eye.<br>
+    <b>Statement II:</b> The Fovea contains a high density of rod cells, which are responsible for color vision.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>35. <b>Assertion (A):</b> The principle of 'Judicial Review' incorporated into the Indian Constitution was modeled after the US Constitution.<br>
+    <b>Reason (R):</b> Both frameworks recognize the judiciary as an independent entity capable of validating the constitutional legality of legislative acts.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>36. <b>Statement I:</b> Hydrogen gas is liberated when an active metal reacts structurally with a dilute acid solution.<br>
+    <b>Statement II:</b> Metals displace hydrogen from dilute acids due to their lower reactivity compared to hydrogen in the reactivity series.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>37. <b>Assertion (A):</b> Anamudi is the highest mountain peak of the peninsular Indian plateau structure.<br>
+    <b>Reason (R):</b> It is situated within the Western Ghats mountain range system in Kerala.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>38. <b>Statement I:</b> The Governor of an Indian state can promulgate ordinances under Article 213 during the recess of the state legislature.<br>
+    <b>Statement II:</b> An ordinance promulgated by the Governor has the same force and effect as an Act of the State Legislature.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>39. <b>Assertion (A):</b> The epidermis forms the structural protective outer layer covering all plant organs.<br>
+    <b>Reason (R):</b> Epidermal cells secrete a waxy cuticle layer that assists in preventing excessive water loss through transpiration.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>40. <b>Statement I:</b> The Allahabad Pillar Inscription (Prayag Prashasti) details the military achievements of Samudragupta.<br>
+    <b>Statement II:</b> This famous historical inscription was originally composed by the scholar Kalidasa.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>41. <b>Assertion (A):</b> Density is defined as the actual quantity of mass contained inside a unit volume of a substance.<br>
+    <b>Reason (R):</b> The density of a substance varies depending on its temperature and external structural pressure factors.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>42. <b>Statement I:</b> The Lorenz Curve is a graphical representation used to show income or wealth inequality within an economy.<br>
+    <b>Statement II:</b> A perfectly straight diagonal line across the Lorenz diagram represents absolute income inequality.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>43. <b>Assertion (A):</b> Certain core elements of the Indian Constitution cannot be altered or destroyed by any constitutional amendment.<br>
+    <b>Reason (R):</b> The Supreme Court established the 'Basic Structure Doctrine' in the landmark Kesavananda Bharati case (1973).</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>44. <b>Statement I:</b> Prokaryotic cells lack a structural nuclear membrane and membrane-bound internal organelles.<br>
+    <b>Statement II:</b> Bacteria and Blue-green algae are common examples of prokaryotic organisms.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>45. <b>Assertion (A):</b> Loktak Lake in Manipur is well-known for its unique floating structural masses called phumdis.<br>
+    <b>Reason (R):</b> Phumdis are heterogeneous masses of vegetation, soil, and organic matter in various stages of decomposition floating over the lake surface.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>46. <b>Statement I:</b> Acetic acid is the chief chemical component present inside common vinegar solutions.<br>
+    <b>Statement II:</b> Vinegar typically contains an acetic acid concentration of roughly 40% to 50% by volume.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>47. <b>Assertion (A):</b> Sidhu and Kanhu Murmu led the historical Santhal Rebellion against British oppression in 1855.<br>
+    <b>Reason (R):</b> The Santhal community rose to defend their traditional lands against exploitative land revenue revenue practices introduced by the British administration.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>48. <b>Statement I:</b> A rheostat is a variable resistor used to change the amount of resistance in an electrical circuit.<br>
+    <b>Statement II:</b> By adjusting the rheostat, one can dynamically control the current flowing through a circuit without breaking it.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>49. <b>Assertion (A):</b> The Seventh Schedule of the Indian Constitution details the Union, State, and Concurrent legislative lists.<br>
+    <b>Reason (R):</b> It establishes a clear division of federal legislative responsibilities to avoid jurisdiction conflicts between the Center and States.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>50. <b>Statement I:</b> Astigmatism is an optical defect corrected by using a specialized cylindrical lens.<br>
+    <b>Statement II:</b> Astigmatism happens due to the eye lens losing its structural capacity to adjust focal length for distant objects.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>51. <b>Assertion (A):</b> Beta cells of the pancreatic islets produce the structural biological fluid component insulin.<br>
+    <b>Reason (R):</b> Insulin plays an essential biological role in regulating and lowering blood glucose levels in mammalian systems.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>52. <b>Statement I:</b> The ancient historic layout of Taxila was geographically situated between the Indus and Jhelum rivers.<br>
+    <b>Statement II:</b> Taxila was an internationally renowned ancient center of higher education and Vedic-Buddhist learning.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>53. <b>Assertion (A):</b> The Mid-Atlantic Ridge is a massive submarine mountain chain located along the Atlantic Ocean floor.<br>
+    <b>Reason (R):</b> It is formed by a divergent tectonic plate boundary where upwelling magma creates new oceanic crust.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>54. <b>Statement I:</b> Sulfur is added to raw natural rubber during the chemical process of vulcanization.<br>
+    <b>Statement II:</b> Vulcanization reduces the elasticity of rubber, making it highly brittle at room temperatures.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>55. <b>Assertion (A):</b> An emergency declared under Article 352 is classified as a National Emergency.<br>
+    <b>Reason (R):</b> A National Emergency can be invoked on grounds of war, external aggression, or armed rebellion.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>56. <b>Statement I:</b> Sound waves are longitudinal mechanical waves that require a material medium to propagate.<br>
+    <b>Statement II:</b> Longitudinal waves propagate through alternating zones of structural compression and rarefaction.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>57. <b>Assertion (A):</b> The Consumer Price Index (CPI) tracks price changes of commodities from the perspective of retail buyers.<br>
+    <b>Reason (R):</b> In India, the Reserve Bank of India utilizes the Wholesale Price Index (WPI) as its key headline inflation anchor metric.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>58. <b>Statement I:</b> The formal partition of Bengal was executed by Lord Curzon in the year 1905.<br>
+    <b>Statement II:</b> The partition of Bengal was subsequently annulled in 1911 during the Delhi Durbar.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>59. <b>Assertion (A):</b> Lymphocytes play a key role in the human immune response against pathogens.<br>
+    <b>Reason (R):</b> B-lymphocytes are specialized white blood cells that produce specific target antibodies to neutralize antigen hazards.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>60. <b>Statement I:</b> The Parliament of India holds the power to create or abolish a State Legislative Council under Article 169.<br>
+    <b>Statement II:</b> The Parliament can act only if the respective State Assembly passes a resolution by a special majority.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>61. <b>Assertion (A):</b> Potassium chlorate is utilized as an active oxidizing chemical inside matchstick heads.<br>
+    <b>Reason (R):</b> Oxidizing agents decompose rapidly upon friction heating, releasing oxygen to sustain active combustion.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>62. <b>Statement I:</b> The Damodar River basin runs through the mineral-rich Chotanagpur Plateau region.<br>
+    <b>Statement II:</b> The Chotanagpur Plateau region is often termed the 'Ruhr of India' due to its vast mineral reserves.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>63. <b>Assertion (A):</b> Megasthenes authored the historical document 'Indica', describing the Mauryan capital.<br>
+    <b>Reason (R):</b> Megasthenes was sent as an administrative ambassador to the court of Chandragupta Maurya by Alexander the Great.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>64. <b>Statement I:</b> A glass prism splits white light into a composite rainbow spectrum due to dispersion.<br>
+    <b>Statement II:</b> Different wavelengths of light travel at different speeds in a refractive medium, causing them to bend at different angles.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>65. <b>Assertion (A):</b> The functional procedure for amending the Indian Constitution under Article 368 was adapted from South Africa.<br>
+    <b>Reason (R):</b> The South African constitutional setup mandated a completely flexible scheme requiring a simple majority for all structural revisions.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>66. <b>Statement I:</b> Phloem is the structural vascular tissue responsible for translocation of synthesized organic nutrients.<br>
+    <b>Statement II:</b> Translocation inside the phloem structure is a bidirectional process requiring cellular metabolic energy.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>67. <b>Assertion (A):</b> The Kyoto Protocol was designed as an international environmental framework to curb greenhouse gas emissions.<br>
+    <b>Reason (R):</b> Increasing greenhouse gases trap outgoing infrared thermal radiation, contributing to global warming metrics.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>68. <b>Statement I:</b> Vasudev Balwant Phadke organized the Ramosi Peasant Force in Maharashtra in 1879.<br>
+    <b>Statement II:</b> He wanted to capture political authority from the British by employing peaceful diplomatic constitutional petitions.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>69. <b>Assertion (A):</b> An altimeter is a critical device utilized inside aircraft to calculate height levels above a baseline surface.<br>
+    <b>Reason (R):</b> Atmospheric pressure decreases predictably as altitude increases, allowing a calibrated aneroid barometer to show elevation variations.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>70. <b>Statement I:</b> Articles 20 and 21 cannot be suspended even during a validly declared National Emergency.<br>
+    <b>Statement II:</b> The 44th Constitutional Amendment Act protected these provisions from suspension during an emergency.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>71. <b>Assertion (A):</b> Roasting is a metallurgical action used to convert raw sulfide ores into corresponding metal oxides.<br>
+    <b>Reason (R):</b> Sulfide minerals are heated intensely below their melting point in the presence of excess air during roasting.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>72. <b>Statement I:</b> The Kashmir Valley is situated structurally between the Great Himalayas and the Pir Panjal range.<br>
+    <b>Statement II:</b> The Kashmir Valley contains extensive lacustrine deposits known as Karewas, which are ideal for saffron cultivation.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>73. <b>Assertion (A):</b> Major Rock Edict XIII provides a comprehensive historical account of Ashoka's conversion following the Kalinga War.<br>
+    <b>Reason (R):</b> Ashoka abandoned 'Bherighosha' (military conquest) and adopted 'Dhammaghosha' (cultural/spiritual conquest) due to the immense war casualties.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>74. <b>Statement I:</b> Diffuse reflection occurs when a parallel beam of light falls on a rough or irregular surface structure.<br>
+    <b>Statement II:</b> In diffuse reflection, the laws of reflection fail completely for individual incident light rays.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>75. <b>Assertion (A):</b> Under parliamentary procedures, Zero Hour allows members to raise urgent public issues without prior notice.<br>
+    <b>Reason (R):</b> Zero Hour is a formal, legally codified segment listed explicitly in the rules of procedure documents of both Houses.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>76. <b>Statement I:</b> Osteoclasts are large, multinucleated cells responsible for bone resorption and breakdown.<br>
+    <b>Statement II:</b> Osteoblasts are specialized cells that synthesize bone matrix and participate in bone mineralization.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>77. <b>Assertion (A):</b> Deflation occurs when general commodity prices fall continuously along with a contraction in credit volume.<br>
+    <b>Reason (R):</b> A persistent decrease in aggregate demand often leads to falling prices and economic stagnation metrics.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>78. <b>Statement I:</b> The Ghadar Movement published its revolutionary weekly journal 'Ghadar' primarily in Urdu first.<br>
+    <b>Statement II:</b> The Ghadar Party was originally founded in Berlin, Germany, by Lala Hardayal.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>79. <b>Assertion (A):</b> Power measures the rate at which physical work is executed or energy converted.<br>
+    <b>Reason (R):</b> The SI unit of power is the Watt, which is equivalent to one Joule per second.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>80. <b>Statement I:</b> Article 16 of the Indian Constitution guarantees equality of opportunity in matters of public employment.<br>
+    <b>Statement II:</b> This right is available to both Indian citizens and foreign nationals residing in India.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>81. <b>Assertion (A):</b> Phenolphthalein indicator turns a distinctively bright pink when added to a basic solution.<br>
+    <b>Reason (R):</b> Phenolphthalein is a weak synthetic acid that undergoes structural rearrangement and ionization in alkaline media, altering its absorption spectrum.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>82. <b>Statement I:</b> The Lipulekh Pass is a critical high-altitude Himalayan mountain pass situated within Uttarakhand.<br>
+    <b>Statement II:</b> Lipulekh Pass serves as an active border trading and pilgrimage route connecting India with Tibet.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>83. <b>Assertion (A):</b> Alauddin Khalji introduced a strict market control and pricing regulatory mechanism during his reign.<br>
+    <b>Reason (R):</b> He wanted to maintain a massive standing army at low expenditure by ensuring cheap essential commodities.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<p>84. <b>Statement I:</b> A thin layer of oil floating on water displays brilliant iridescent color bands under sunlight due to interference.<br>
+    <b>Statement II:</b> Light waves reflecting from the upper and lower boundaries of the thin oil film interfere constructively or destructively depending on film thickness.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>85. <b>Assertion (A):</b> The Supreme Court and High Courts are recognized as the ultimate guardians of Fundamental Rights in India.<br>
+    <b>Reason (R):</b> Citizens can approach these courts directly via writ petitions under Articles 32 and 226 if their Fundamental Rights are violated.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>86. <b>Statement I:</b> Rennin is a proteolytic enzyme found in gastric juice that curdles milk casein proteins.<br>
+    <b>Statement II:</b> Rennin is highly active and produced in massive quantities within the adult human stomach.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>87. <b>Assertion (A):</b> The Phillips Curve models a historical inverse relationship between inflation and unemployment rates.<br>
+    <b>Reason (R):</b> According to macroeconomic theory, lower unemployment levels increase wage bargaining power, driving up inflation metrics.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>88. <b>Statement I:</b> The Chauri Chaura incident in February 1922 led Mahatma Gandhi to suspend the Non-Cooperation Movement.<br>
+    <b>Statement II:</b> Gandhi believed that the movement was turning violent, which violated his core principles of Satyagraha.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>89. <b>Assertion (A):</b> The Kilowatt-hour (kWh) is the commercial unit used to measure residential electrical energy usage.<br>
+    <b>Reason (R):</b> One Kilowatt-hour represents the total energy consumed by an electrical appliance rated at 1000 Watts working for one hour.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>90. <b>Statement I:</b> Under Article 275, the Union Government provides mandatory statutory grants-in-aid to specific states.<br>
+    <b>Statement II:</b> The allocation of these statutory grants-in-aid is decided solely by the Planning Commission.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>91. <b>Assertion (A):</b> Tungsten exhibits the highest melting point among all known pure elemental metals.<br>
+    <b>Reason (R):</b> Strong covalent bonds between its atoms within the crystalline lattice structure require immense thermal energy to break.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>92. <b>Statement I:</b> The Ten Degree Channel separates the Andaman archipelago from the Nicobar islands in the Bay of Bengal.<br>
+    <b>Statement II:</b> This channel is approximately 150 kilometers wide and lies along the 10°N latitude line.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>93. <b>Assertion (A):</b> Akbar constructed the Buland Darwaza at Fatehpur Sikri.<br>
+    <b>Reason (R):</b> He wanted to commemorate his successful military conquest of Gujarat in 1573.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>94. <b>Statement I:</b> The Law of Conservation of Mass states that total reactant mass equals total product mass in a closed chemical system.<br>
+    <b>Statement II:</b> Atoms are neither created nor destroyed during a standard chemical reaction, only rearranged.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>95. <b>Assertion (A):</b> The Speaker of the Lok Sabha holds the exclusive authority to certify whether a legislative bill is a 'Money Bill'.<br>
+    <b>Reason (R):</b> The decision of the Speaker on this matter cannot be questioned in any court of law or by either House of Parliament.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>96. <b>Statement I:</b> The glomerulus inside the nephron acts as the structural segment filtering metabolic urea waste out of the blood.<br>
+    <b>Statement II:</b> Ultrafiltration occurs across the glomerular membrane due to high hydrostatic pressure in the capillaries.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>97. <b>Assertion (A):</b> The monetary metric 'M3' is commonly referred to as Broad Money in macroeconomic tracking.<br>
+    <b>Reason (R):</b> M3 includes narrow money (M1) plus time deposits held with commercial banking institutions.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>98. <b>Statement I:</b> The Kakori Train Action (Conspiracy) was executed by members of the Hindustan Republican Association in August 1925.<br>
+    <b>Statement II:</b> Ram Prasad Bismil and Ashfaqullah Khan were prominent revolutionary figures involved in this operation.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>99. <b>Assertion (A):</b> Electrical resistivity is an intrinsic property that defines how strongly a material opposes current flow.<br>
+    <b>Reason (R):</b> It is defined as the resistance of a conductor possessing unit length and unit cross-sectional area at a constant temperature.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>100. <b>Statement I:</b> Article 355 states that it is the fundamental executive duty of the Union to protect states against external aggression.<br>
+    <b>Statement II:</b> This article also mandates the Union to ensure that the governance of every State is carried out in accordance with the provisions of the Constitution.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+       
+
+        
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>

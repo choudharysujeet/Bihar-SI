@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 100 MCQ :SI</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #2980b9;
+            --success: #27ae60;
+            --danger: #e74c3c;
+            --bg: #f4f7f6;
+        }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg); padding: 20px; }
+        .container { max-width: 900px; margin: 0 auto; background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; border-bottom: 3px solid var(--accent); display: inline-block; width: 100%; padding-bottom: 10px;}
+        
+        .question { margin-bottom: 30px; padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: 0.3s; }
+        .question p { font-weight: 600; font-size: 1.1rem; margin-bottom: 15px; }
+        
+        .options { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media (max-width: 600px) { .options { grid-template-columns: 1fr; } }
+        
+        .options li { background: #fff; border: 2px solid #ddd; padding: 12px; border-radius: 8px; cursor: pointer; transition: 0.2s; }
+        .options li:hover { border-color: var(--accent); background: #f0f7ff; }
+        
+        .correct { background: var(--success) !important; color: white; border-color: var(--success) !important; }
+        .incorrect { background: var(--danger) !important; color: white; border-color: var(--danger) !important; }
+        
+        .controls { position: sticky; bottom: 20px; background: var(--primary); color: white; padding: 15px; border-radius: 50px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1> Paper 5 SI: 100 MCQ Series</h1>
+
+    <div id="quiz-wrapper">
+       
+       <div class="question" data-answer="A">
+    <p>1. <b>Assertion (A):</b> The Harappans carried out extensive overseas trade with Mesopotamia.<br>
+    <b>Reason (R):</b> Harappan seals and material artifacts have been excavated at various Mesopotamian sites like Ur and Kish.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>2. <b>Statement I:</b> The Rigvedic society was primarily pastoral and patriarchal in nature.<br>
+    <b>Statement II:</b> The position of women during the Early Vedic period was relatively high, and they participated in assembly proceedings like Sabha and Samiti.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>3. <b>Assertion (A):</b> Magadha emerged as the most powerful Mahajanapada among the sixteen ancient states.<br>
+    <b>Reason (R):</b> Magadha was the only ancient Indian kingdom that completely rejected the varna system and Buddhist heterodox sects.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>4. <b>Statement I:</b> Gautama Buddha delivered his first sermon, known as the Dharma Chakra Pravartana, at Sarnath.<br>
+    <b>Statement II:</b> The symbolic expression of Buddha's first sermon in early Buddhist art is represented by a wheel.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>5. <b>Assertion (A):</b> Ashoka sent missions to Sri Lanka and Hellenistic kingdoms to propagate Dhamma.<br>
+    <b>Reason (R):</b> Ashokan Dhamma was a narrow religious policy dedicated exclusively to the promotion of Mahayana Buddhist rituals.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>6. <b>Statement I:</b> The Kushana ruler Kanishka organized the Fourth Buddhist Council in Kashmir.<br>
+    <b>Statement II:</b> Vasumitra presided over this council, where Buddhism split into Hinayana and Mahayana sects.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>7. <b>Assertion (A):</b> The Gupta period is often described by nationalistic historians as the 'Golden Age' of classical Indian art and literature.<br>
+    <b>Reason (R):</b> Royal patronage, peace, and prosperity under the Guptas led to the creation of masterpieces by figures like Kalidasa and the structural development of Hindu temples.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>8. <b>Statement I:</b> The Junagarh Rock Inscription of Rudradaman is the first long inscription written in chaste Sanskrit.<br>
+    <b>Statement II:</b> This inscription records the structural repair of Sudarshana Lake by a Greek governor named Tuphaspa.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>9. <b>Assertion (A):</b> Harsha shifted his political capital from Thanesar to Kannauj.<br>
+    <b>Reason (R):</b> Kannauj was strategically located in the fertile central Ganga heartland, making it easier to control northern India.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>10. <b>Statement I:</b> The Tripartite Struggle for control over Kannauj involved the Palas, Pratiharas, and Rashtrakutas.<br>
+    <b>Statement II:</b> The Rashtrakuta dynasty belonged natively to the Deccan region but frequently intervened in North Indian politics.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>11. <b>Assertion (A):</b> The Chola empire developed an exceptionally strong naval fleet and maritime trading infrastructure.<br>
+    <b>Reason (R):</b> Rajendra I led naval expeditions across the Bay of Bengal to counter the Sri Vijaya kingdom and secure Indian trade channels to China.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>12. <b>Statement I:</b> The Uttaramerur Inscription provides detailed information about the local rural administration of the Cholas.<br>
+    <b>Statement II:</b> It highlights that the members of the village committees (Ur and Sabha) were elected through a lottery system called Kudavolai.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>13. <b>Assertion (A):</b> Muhammad bin Tughlaq's introduction of a token currency system ended in total fiscal failure.<br>
+    <b>Reason (R):</b> The state failed to maintain a monopoly over coin minting, leading to massive scale illegal counterfeiting by citizens.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>14. <b>Statement I:</b> The Market Control Reforms of Alauddin Khalji were executed strictly through an official called the Shahna-i-Mandi.<br>
+    <b>Statement II:</b> These reforms were designed to reduce prices so that his massive standing army could be maintained with lower salaries.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>15. <b>Assertion (A):</b> The Iqta system under the Delhi Sultanate was an institutional framework for land revenue assignment.<br>
+    <b>Reason (R):</b> Iltutmish was the first ruler of the Slave Dynasty to rule from the capital city of Delhi.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>16. <b>Statement I:</b> Krishnadeva Raya, the ruler of Vijayanagara, belonged to the Tuluva dynasty.<br>
+    <b>Statement II:</b> He authored the famous Telugu work on statecraft titled 'Amuktamalyada'.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>17. <b>Assertion (A):</b> The Battle of Talikota (1565) marked the structural end of the political dominance of the Vijayanagara Empire.<br>
+    <b>Reason (R):</b> A combined alliance of the Deccan Sultanates (Bijapur, Golconda, Ahmadnagar, and Bidar) decisively defeated the forces led by Rama Raya.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>18. <b>Statement I:</b> Akbar introduced the Mansabdari system to organize his military and civil bureaucracy.<br>
+    <b>Statement II:</b> The rank of a Mansabdar was divided into two structural components: Zat, indicating personal status, and Sawar, indicating cavalry size.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>19. <b>Assertion (A):</b> Sher Shah Suri is remembered for laying down highly efficient land revenue and administrative frameworks.<br>
+    <b>Reason (R):</b> He introduced the land measurement system based on Sikandari Gaj and established the 'Rai' system for scheduling crop rates.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>20. <b>Statement I:</b> The Din-i-Ilahi was an eclectic religious socio-philosophical order promulgated by Akbar in 1582.<br>
+    <b>Statement II:</b> Din-i-Ilahi completely banned Islam and Hinduism across the entire Mughal empire, enforcing strict monotheistic rules.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>21. <b>Assertion (A):</b> The Mughal school of painting reached its zenith during the reign of Jahangir.<br>
+    <b>Reason (R):</b> Jahangir was a keen naturalist and art connoisseur who encouraged individual portraiture and realistic depictions of flora and fauna.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>22. <b>Statement I:</b> Shivaji organized a council of eight ministers known as the 'Ashtapradhan' to manage the Maratha administration.<br>
+    <b>Statement II:</b> The prime minister in this administrative setup was designated as the Peshwa.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>23. <b>Assertion (A):</b> The British East India Company secured the Diwani rights of Bengal, Bihar, and Odisha in 1765.<br>
+    <b>Reason (R):</b> The Treaty of Allahabad was signed between Robert Clive and Mughal Emperor Shah Alam II after the Battle of Buxar.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>24. <b>Statement I:</b> Lord Wellesley introduced the Subsidiary Alliance system to bring Indian princely states under British hegemony.<br>
+    <b>Statement II:</b> The Nizam of Hyderabad was the first Indian ruler to officially accept a Subsidiary Alliance with the British.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>25. <b>Assertion (A):</b> The Permanent Settlement of Bengal (1793) created a new class of loyal landlords called Zamindars.<br>
+    <b>Reason (R):</b> Lord Cornwallis wanted to fix the state land revenue permanently to ensure a stable financial income stream for the East India Company.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>26. <b>Statement I:</b> The Mahalwari land revenue system was introduced in parts of Central India, the North-West Provinces, and Punjab.<br>
+    <b>Statement II:</b> Under this system, the revenue settlement was structured directly with the entire village community (Mahal) collectively.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>27. <b>Assertion (A):</b> Raja Ram Mohan Roy founded the Brahmo Samaj in 1828.<br>
+    <b>Reason (R):</b> The primary ideological goal of the Brahmo Samaj was to popularize traditional polytheism and idol worship across Bengal.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>28. <b>Statement I:</b> The Wood’s Despatch of 1854 is referred to as the 'Magna Carta of English Education in India'.<br>
+    <b>Statement II:</b> It recommended a structured system of education from primary vernacular schools up to university levels.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>29. <b>Assertion (A):</b> The Revolt of 1857 broke out prematurely at Meerut on May 10, 1857.<br>
+    <b>Reason (R):</b> The introduction of the new Enfield rifle with greased cartridges hurt the religious sentiments of Hindu and Muslim sepoys.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>30. <b>Statement I:</b> The Government of India Act 1858 transferred the governance of India from the East India Company directly to the British Crown.<br>
+    <b>Statement II:</b> It created the office of the Secretary of State for India, who was to be a member of the British Cabinet.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>31. <b>Assertion (A):</b> Jyotirao Phule established the Satyashodhak Samaj in Maharashtra in 1873.<br>
+    <b>Reason (R):</b> He wanted to liberate lower castes from exploitation by Brahmins and counter orthodoxy.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>32. <b>Statement I:</b> The Indian National Congress was founded in December 1885 during its first session at Bombay.<br>
+    <b>Statement II:</b> Womesh Chandra Bonnerjee served as the first official president of this session.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>33. <b>Assertion (A):</b> Early nationalist leaders like Dadabhai Naoroji pioneered the 'Economic Drain Theory'.<br>
+    <b>Reason (R):</b> They wanted to show how British colonial policies were systematically extracting India's wealth without a proportionate economic return.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>34. <b>Statement I:</b> Lord Curzon executed the Partition of Bengal in October 1905.<br>
+    <b>Statement II:</b> The official administrative reason given by the British was that Bengal had become too large to govern effectively.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>35. <b>Assertion (A):</b> The Indian National Congress split into Moderates and Extremists during the Surat Session of 1907.<br>
+    <b>Reason (R):</b> There were deep ideological rifts regarding the scope and expansion of the Swadeshi and Boycott movements beyond Bengal.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>36. <b>Statement I:</b> The Morley-Minto Reforms of 1909 introduced the system of separate electorates for Muslims in India.<br>
+    <b>Statement II:</b> This legislative move institutionalized communal electorates and sowed deep divisions in Indian politics.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>37. <b>Assertion (A):</b> Mahatma Gandhi launched his first Satyagraha in India at Champaran in 1917.<br>
+    <b>Reason (R):</b> He wanted to protect the local peasants from being forced by European planters to cultivate Indigo under the exploitative Tinkathia system.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>38. <b>Statement I:</b> The Montagu-Chelmsford Reforms of 1919 introduced a system of executive governance called 'Dyarchy' in the provinces.<br>
+    <b>Statement II:</b> Under Dyarchy, provincial executive subjects were structured into two distinct classes: Transferred and Reserved.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>39. <b>Assertion (A):</b> Mahatma Gandhi withdrew the countrywide Non-Cooperation Movement in February 1922.<br>
+    <b>Reason (R):</b> A violent incident took place at Chauri Chaura, where an angry mob set fire to a police station, killing over twenty policemen.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>40. <b>Statement I:</b> The Simon Commission arrived in India in 1928 to look into the working of the Government of India Act 1919.<br>
+    <b>Statement II:</b> It was met with widespread public protests and black flags because it did not include a single Indian member.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>41. <b>Assertion (A):</b> The Lahore Session of the Indian National Congress in 1929 passed the historic resolution for 'Purna Swaraj'.<br>
+    <b>Reason (R):</b> Jawaharlal Nehru presided over this session, and the tricolor flag of independence was hoisted on the banks of the Ravi River.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>42. <b>Statement I:</b> Mahatma Gandhi broke the colonial salt laws by making salt at Dandi on April 6, 1330.<br>
+    <b>Statement II:</b> The Dandi March marked the official beginning of the Civil Disobedience Movement across the country.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>43. <b>Assertion (A):</b> The Poona Pact of 1932 rejected separate electorates for the depressed classes but increased their reserved seats.<br>
+    <b>Reason (R):</b> Mahatma Gandhi went on a fast unto death in Yerwada Jail to oppose the Communal Award announced by Ramsay MacDonald.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>44. <b>Statement I:</b> The Government of India Act 1935 proposed an All-India Federation comprising British Indian provinces and Princely States.<br>
+    <b>Statement II:</b> This Act completely abolished Dyarchy at the provincial level and introduced provincial autonomy.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>45. <b>Assertion (A):</b> The Congress Ministries across various provinces resigned collectively in late 1939.<br>
+    <b>Reason (R):</b> The British Viceroy unilaterally declared India a party to World War II without consulting the elected provincial legislatures.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>46. <b>Statement I:</b> Subhas Chandra Bose established the All India Forward Bloc in 1939.<br>
+    <b>Statement II:</b> He founded this faction after resigning from the presidency of the Indian National Congress following disagreements with Mahatma Gandhi at the Tripuri session.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>47. <b>Assertion (A):</b> The Quit India Movement of 1942 was a highly spontaneous, widespread mass uprising.<br>
+    <b>Reason (R):</b> Almost all top-tier Congress leaders were arrested overnight under Operation Blue Star immediately after the passing of the resolution.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>48. <b>Statement I:</b> The Cabinet Mission plan arrived in India in 1946 to negotiate the framework for the transfer of power.<br>
+    <b>Statement II:</b> The mission explicitly rejected the Muslim League's demand for a sovereign, completely separate state of Pakistan.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>49. <b>Assertion (A):</b> The Mountbatten Plan of June 3, 1947, laid down the final executive roadmap for the partition of British India.<br>
+    <b>Reason (R):</b> The political gridlock and communal violence between the Congress and the Muslim League had made a unified India impossible.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>50. <b>Statement I:</b> The French Revolution of 1789 deals with the absolute destruction of the Bourbon monarchy under Louis XVI.<br>
+    <b>Statement II:</b> The popular slogan of this revolution was 'Liberty, Equality, and Fraternity'.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>51. <b>Assertion (A):</b> The Indus Valley Civilization is categorized as a Bronze Age urban civilization.<br>
+    <b>Reason (R):</b> Bronze, an alloy of copper and tin, was widely used by Harappan craftsmen to manufacture tools, weapons, and statues.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>52. <b>Statement I:</b> The battle of ten kings (Dasrajan War) mentioned in the Rigveda was fought on the banks of the Parushni (Ravi) river.<br>
+    <b>Statement II:</b> Sudas, the king of the Bharata tribe, emerged victorious against an alliance of ten other tribal kingdoms.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>53. <b>Assertion (A):</b> Vardhamana Mahavira attained Kaivalya (supreme knowledge) at Jrimbhikagrama on the banks of the Rijupalika river.<br>
+    <b>Reason (R):</b> Mahavira was the original founder and the first historical Tirthankara of the Jain religious tradition.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>54. <b>Statement I:</b> Chanakya (Kautilya) served as the chief prime minister to the Mauryan Emperor Chandruagupta Maurya.<br>
+    <b>Statement II:</b> Chanakya authored the 'Arthashastra', a comprehensive Sanskrit treatise on statecraft, economic policy, and military strategy.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>55. <b>Assertion (A):</b> Megasthenes stated in his book 'Indica' that the Mauryan capital city of Pataliputra was managed by a complex municipal network.<br>
+    <b>Reason (R):</b> According to him, the urban municipal administration was split into six boards consisting of five members each.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>56. <b>Statement I:</b> The Gandhara school of art developed under Greek and Roman artistic influences, earning the name Greco-Buddhist art.<br>
+    <b>Statement II:</b> The Kushana rulers were notable patrons of both the Gandhara and Mathura schools of art.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>57. <b>Assertion (A):</b> Samudragupta is popularly labeled the 'Napoleon of India' by historian V.A. Smith.<br>
+    <b>Reason (R):</b> He followed an aggressive, uninterrupted policy of military expansion, defeating northern kings and matching south through Dakshinapatha.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>58. <b>Statement I:</b> The Chinese pilgrim Fa-Hien visited India during the imperial reign of Chandragupta II.<br>
+    <b>Statement II:</b> His travelogues provide descriptions of the socio-economic conditions of North India during the Gupta rule.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>59. <b>Assertion (A):</b> Pulakeshin II, the Chalukya king of Badami, successfully checked the southern march of Emperor Harsha.<br>
+    <b>Reason (R):</b> Pulakeshin II utilized sophisticated artillery and firearms purchased from Portuguese traders to panic Harsha's war elephants.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>60. <b>Statement I:</b> The Kailasanatha Temple at Ellora is a magnificent monlithic rock-cut structure executed from a single hillside.<br>
+    <b>Statement II:</b> This grand architectural temple was commissioned by the Rashtrakuta King Krishna I.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>61. <b>Assertion (A):</b> Mahmud of Ghazni plundered and destroyed the wealthy Somnath Temple in Gujarat in 1025 CE.<br>
+    <b>Reason (R):</b> His primary goal was to accumulate immense wealth to finance his Central Asian military campaigns rather than establishing an empire in India.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>62. <b>Statement I:</b> The Second Battle of Tarain (1192 CE) ended with Prithviraj Chauhan being defeated by Muhammad Ghori.<br>
+    <b>Statement II:</b> This battle is historically recognized as a pivotal event that laid the foundations of Turkish rule in northern India.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>63. <b>Assertion (A):</b> Qutb-ud-din Aibak was unable to expand his empire significantly beyond his immediate territories.<br>
+    <b>Reason (R):</b> His short reign of four years was cut short when he died suddenly from a fall while playing Chaugan (polo) in 1210 CE.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>64. <b>Statement I:</b> Sultan Balban introduced the strict court etiquettes of Sizda (prostration) and Paibos (kissing the Sultan's feet).<br>
+    <b>Statement II:</b> He adopted the political theory of 'Kingship', declaring himself the shadow of God on Earth (Zil-i-Ilahi) to elevate his authority.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>65. <b>Assertion (A):</b> Ibn Battuta visited India during the administrative rule of Sultan Ghiyasuddin Tughlaq.<br>
+    <b>Reason (R):</b> Ibn Battuta was a Moroccan traveler who recorded his journey in the famous travelogue titled 'Rihla'.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. (A) is false but (R) is true.</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'D')">D. (A) is true but (R) is false.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>66. <b>Statement I:</b> Harihara I and Bukka Raya founded the Vijayanagara Empire along the banks of the Tungabhadra River in 1336 CE.<br>
+    <b>Statement II:</b> They were inspired and spiritually guided by the famous sage Vidyaranya.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>67. <b>Assertion (A):</b> Guru Nanak Dev initiated the practice of 'Langar' (community kitchen) open to everyone regardless of caste.<br>
+    <b>Reason (R):</b> He wanted to break down institutional caste hierarchies and promote human equality through practical social action.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>68. <b>Statement I:</b> Babur won the First Battle of Panipat (1526 CE) against Ibrahim Lodi by using advanced field artillery.<br>
+    <b>Statement II:</b> He employed the specific tactical military formation known as the Rumi (Ottoman) method and Tulughma system.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>69. <b>Assertion (A):</b> Akbar established the Ibadat Khana (House of Worship) at Fatehpur Sikri in 1775.<br>
+    <b>Reason (R):</b> He wanted to gather scholars of different religions (Hinduism, Islam, Christianity, Zoroastrianism) to discuss spiritual philosophies.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>70. <b>Statement I:</b> Shah Jahan constructed the grand Pearl Mosque (Moti Masjid) inside the Red Fort complex in Delhi.<br>
+    <b>Statement II:</b> Moti Masjid inside Agra Fort was also constructed during the reign of Shah Jahan.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'B')">B. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'C')">C. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>71. <b>Assertion (A):</b> The Portuguese explorer Vasco da Gama discovered a direct sea route to India by sailing around Africa in 1498.<br>
+    <b>Reason (R):</b> The capture of Constantinople by the Ottoman Turks in 1453 had closed off traditional overland silk trade routes to Europeans.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>72. <b>Statement I:</b> The Battle of Plassey (1757) was fought between Siraj-ud-Daulah, the Nawab of Bengal, and the British forces under Robert Clive.<br>
+    <b>Statement II:</b> Mir Jafar, the commander of the Nawab's army, betrayed Siraj-ud-Daulah, leading to a British victory.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>73. <b>Assertion (A):</b> The Ryotwari land revenue system was implemented across the Madras and Bombay Presidencies by Thomas Munro.<br>
+    <b>Reason (R):</b> The British wanted to eliminate intermediate landlords and collect land revenue directly from individual cultivators (Ryots).</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>74. <b>Statement I:</b> Lord William Bentinck officially banned the practice of Sati through the Regulation XVII act of 1829.<br>
+    <b>Statement II:</b> Raja Ram Mohan Roy backed this move by writing essays against Sati using Hindu scriptural references.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>75. <b>Assertion (A):</b> Lord Dalhousie annexed the princely state of Awadh in 1856 under the pretext of misgovernment.<br>
+    <b>Reason (R):</b> Awadh could not be annexed under the provisions of the Doctrine of Lapse because Nawab Wajid Ali Shah had natural male heirs.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="B">
+    <p>76. <b>Statement I:</b> Swami Dayanand Saraswati founded the Arya Samaj in Bombay in 1875.<br>
+    <b>Statement II:</b> He gave the popular call 'Back to the Vedas' and completely rejected post-Vedic Puranic literature.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>77. <b>Assertion (A):</b> The Vernacular Press Act of 1878 was introduced by Lord Ripon to suppress criticism in regional newspapers.<br>
+    <b>Reason (R):</b> The Amrita Bazar Patrika overnight transformed its entire publication into English to escape this gagging law.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. (A) is false but (R) is true.</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'D')">D. (A) is true but (R) is false.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>78. <b>Statement I:</b> The Ilbert Bill Controversy took place in 1883 under the viceroyalty of Lord Ripon.<br>
+    <b>Statement II:</b> The bill wanted to give Indian magistrates the judicial power to try European offenders in criminal cases.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>79. <b>Assertion (A):</b> A.O. Hume played a primary instrumental role in organizing the Indian National Congress in 1885.<br>
+    <b>Reason (R):</b> Early nationalist historians argued he wanted to create a 'Safety Valve' to let Indian political discontent vent peacefully.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>80. <b>Statement I:</b> The All India Muslim League was founded at Dacca in December 1906.<br>
+    <b>Statement II:</b> Nawab Salimullah and Aga Khan were key figures involved in organizing the party.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>81. <b>Assertion (A):</b> The Ghadar Party was founded in San Francisco, USA, in 1913.<br>
+    <b>Reason (R):</b> Expatriate Indian revolutionaries like Lala Hardayal wanted to organize an armed rebellion to overthrow British rule in India.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>82. <b>Statement I:</b> The Lucknow Pact of 1916 brought an end to the rift between the Moderates and Extremists within the Congress.<br>
+    <b>Statement II:</b> Under the Lucknow Pact, the Congress and the Muslim League also signed a joint political agreement on constitutional reforms.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>83. <b>Assertion (A):</b> The Jallianwala Bagh massacre took place on April 13, 1919, in Amritsar.<br>
+    <b>Reason (R):</b> A peaceful crowd had gathered to protest the arrest of national leaders Dr. Saifuddin Kitchlew and Dr. Satyapal under the Rowlatt Act.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>84. <b>Statement I:</b> The Khilafat Movement was launched under the leadership of the Ali brothers (Shaukat Ali and Mohammad Ali).<br>
+    <b>Statement II:</b> The movement wanted to protest against the dismantling of the position of the Caliph of Turkey by the British after WWI.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>85. <b>Assertion (A):</b> Motilal Nehru and Chittaranjan Das founded the Swaraj Party in January 1923.<br>
+    <b>Reason (R):</b> They wanted to contest the upcoming legislative council elections and disrupt the colonial governance from within.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>86. <b>Statement I:</b> Bhagat Singh, Sukhdev, and Rajguru were executed by the British on March 23, 1331.<br>
+    <b>Statement II:</b> They were convicted in the Lahore Conspiracy Case for the assassination of British police official John Saunders.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>87. <b>Assertion (A):</b> Mahatma Gandhi attended only the Second Round Table Conference in London in 1931.<br>
+    <b>Reason (R):</b> The Gandhi-Irwin Pact was signed in March 1931, leading to the suspension of Civil Disobedience and Congress participation.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>88. <b>Statement I:</b> The Augusta Offer of 1340 was put forward by the British Viceroy Lord Linlithgow.<br>
+    <b>Statement II:</b> It promised the post-war setup of a constituent assembly and 'Dominion Status' for India to gain wartime support.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>89. <b>Assertion (A):</b> The Cripps Mission proposal of 1942 was rejected out of hand by Mahatma Gandhi as a 'post-dated cheque'.<br>
+    <b>Reason (R):</b> The proposal offered full, immediate independence and partition of India before the conclusion of World War II.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>90. <b>Statement I:</b> The Indian National Army (Azad Hind Fauj) was originally conceived by Captain Mohan Singh in Malaya.<br>
+    <b>Statement II:</b> Subhas Chandra Bose took over its command later in Singapore and reorganized it to launch a military strike against the British.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="C">
+    <p>91. <b>Assertion (A):</b> The Indus Valley Civilization lacked any standardized system of weights and measurements.<br>
+    <b>Reason (R):</b> Harappan trading networks relied completely on crude, variable stones to barter agricultural produce.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. (A) is false but (R) is true.</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'D')">D. Both (A) and (R) are false.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>92. <b>Statement I:</b> The Upnishads are ancient philosophical Sanskrit texts focused on the concepts of Brahman and Atman.<br>
+    <b>Statement II:</b> They mark a significant shift from ritualistic Vedic sacrifices toward speculative inner knowledge.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>93. <b>Assertion (A):</b> Alexander the Great invaded northwestern India in 326 BCE but had to halt his advance at the Beas River.<br>
+    <b>Reason (R):</b> His mutinous troops were exhausted by years of constant warfare and terrified of confronting the massive armies of the Nanda Empire.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>94. <b>Statement I:</b> Chandragupta II adopted the imperial title of 'Vikramaditya' following his military campaigns.<br>
+    <b>Statement II:</b> He successfully liquidated the Western Kshatrapa dynasty, ending Shaka rule in western India.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>95. <b>Assertion (A):</b> The temple architecture at Mahabalipuram is famous for its monolithic rock-cut 'Rathas'.<br>
+    <b>Reason (R):</b> This school of Dravidian architectural art developed under the active patronage of the Pallava kings.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>96. <b>Statement I:</b> The Sultanate ruler Firoz Shah Tughlaq is notable for building an extensive network of irrigation canals.<br>
+    <b>Statement II:</b> He established a dedicated state charity department known as the Diwan-i-Khairat to assist poor citizens.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>97. <b>Assertion (A):</b> Guru Gobind Singh organized the Sikh community into a martial fraternal order called the 'Khalsa' in 1699.<br>
+    <b>Reason (R):</b> The execution of Guru Tegh Bahadur by Aurangzeb and ongoing Mughal persecutions forced the community to militarily organize for self-defense.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>98. <b>Statement I:</b> The Regulating Act of 1773 was the first major legislative steps by the British Parliament to regulate the East India Company's affairs.<br>
+    <b>Statement II:</b> It designated the Governor of Bengal as the Governor-General of Bengal and set up a Supreme Court at Calcutta.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>99. <b>Assertion (A):</b> The Royal Indian Navy (RIN) Mutiny broke out in Bombay in February 1946.<br>
+    <b>Reason (R):</b> Indian ratings on the HMIS Talwar went on strike to protest against racial discrimination, poor food, and the ongoing trials of INA officers.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both (A) and (R) are true and (R) is the correct explanation of (A).</li>
+        <li onclick="check(this, 'B')">B. Both (A) and (R) are true but (R) is not the correct explanation of (A).</li>
+        <li onclick="check(this, 'C')">C. (A) is true but (R) is false.</li>
+        <li onclick="check(this, 'D')">D. (A) is false but (R) is true.</li>
+    </ul>
+</div>
+
+<div class="question" data-answer="A">
+    <p>100. <b>Statement I:</b> The Indian Independence Act 1347 received the British royal assent on July 18, 1947.<br>
+    <b>Statement II:</b> This legislative act formally brought an official end to British rule in India and created two independent dominions: India and Pakistan.</p>
+    <ul class="options">
+        <li onclick="check(this, 'A')">A. Both Statement I and Statement II are correct.</li>
+        <li onclick="check(this, 'B')">B. Statement I is correct but Statement II is incorrect.</li>
+        <li onclick="check(this, 'C')">C. Statement I is incorrect but Statement II is correct.</li>
+        <li onclick="check(this, 'D')">D. Both Statement I and Statement II are incorrect.</li>
+    </ul>
+</div>
+
+        
+    </div>
+
+    <div class="controls">
+        Score: <span id="current-score">0</span> | Questions Attempted: <span id="attempted">0</span> / 100
+    </div>
+</div>
+
+<script>
+    let score = 0;
+    let attempted = 0;
+
+    function check(element, choice) {
+        const parent = element.closest('.question');
+        const correct = parent.getAttribute('data-answer');
+        const options = parent.querySelectorAll('li');
+
+        // Prevent clicking again
+        if (parent.classList.contains('done')) return;
+        parent.classList.add('done');
+
+        attempted++;
+        document.getElementById('attempted').innerText = attempted;
+
+        if (choice === correct) {
+            element.classList.add('correct');
+            score++;
+            document.getElementById('current-score').innerText = score;
+        } else {
+            element.classList.add('incorrect');
+            // Show correct answer
+            options.forEach(opt => {
+                if (opt.innerText.startsWith(correct)) opt.classList.add('correct');
+            });
+        }
+    }
+</script>
+
+</body>
+</html>
